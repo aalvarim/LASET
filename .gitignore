@@ -5,4 +5,5 @@
 fp-info-cache
 *.tmp
 *.zip
+*.lck
 .history/

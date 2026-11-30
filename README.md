@@ -1,174 +1,120 @@
-# Underwater ROV Strobe — Power, Bank Charger & Control Module (`LASET`)
+# Underwater ROV Strobe (`LASET` Deep Unit — `600 bar / 6000 m`)
 
-Hardware schematic and engineering changelog for the main power-conversion, capacitor-bank charging, trigger-conditioning, and microcontroller module of an underwater ROV LED strobe (`600 bar` / `6000 m` rated cylinder architecture, see [main-1.pdf](main-1.pdf)).
+Complete hardware schematics, KiCad 10 PCB projects, custom component libraries, and engineering documentation for the **`LASET` Deep Unit** underwater ROV LED strobe (`600 bar` pressure housing, remote oil-compensated LED matrix).
 
-* **Main KiCad Schematic:** [`buck 23-3.3/buck/buck.kicad_sch`](buck%2023-3.3/buck/buck.kicad_sch)
-* **Design Specification:** [`main-1.pdf`](main-1.pdf)
-* **Custom Symbol / Footprint Libraries:** [`LIB_LM517701DCPR/`](LIB_LM517701DCPR), [`LIB_NVMFS6H836NLT1G/`](LIB_NVMFS6H836NLT1G), [`LIB_SMCJ60A/`](LIB_SMCJ60A)
+> **Current Status (`2026-11-30`):**
+> * **Main Board** (`esquematicos/retangular deep/main/`): **187 components**, **0 ERC errors/warnings**, all footprints verified & imported (`F8`) onto `buck.kicad_pcb` (**ready for component placement & routing**).
+> * **Capacitor Bank Board** (`esquematicos/retangular deep/banco/bank/`): **20 components** (`19 × 1000 µF / 50 V` + `J_BANK1`), **0 ERC errors/warnings**, all footprints verified & imported (`F8`) onto `bank.kicad_pcb` (**ready for component placement & routing**).
 
 ---
 
-## 1. System Architecture Summary
+## 1. Repository Map (Where Everything Lives)
 
-| Subsystem | Key Devices | Electrical Specification & Role |
+| Path | Description |
+| :--- | :--- |
+| [`esquematicos/retangular deep/main/`](esquematicos/retangular%20deep/main/) | **Main PCB KiCad 10 project** (`buck.kicad_pro`, `buck.kicad_sch`, `buck.kicad_pcb`, `buck_schematic.pdf`, `fp-lib-table`, `sym-lib-table`) — consolidates input protection, `LM51770` buck-boost charger, `5 V` + `3.3 V` aux power, `STM32G491` MCU, CAN / RS-485 / optical trigger, and the **4-channel linear LED driver** |
+| [`esquematicos/retangular deep/banco/bank/`](esquematicos/retangular%20deep/banco/bank/) | **Capacitor Bank PCB KiCad 10 project** (`bank.kicad_pro`, `bank.kicad_sch`, `bank.kicad_pcb`, `bank_schematic.pdf`) — `19 mF` pulse-energy storage bank (`19 × 1000 µF / 50 V`) + `J_BANK1` power interconnect |
+| [`LIB_LM517701DCPR/`](LIB_LM517701DCPR/), [`LIB_NVMFS6H836NLT1G/`](LIB_NVMFS6H836NLT1G/), [`LIB_SMCJ60A/`](LIB_SMCJ60A/) | Custom symbol/footprint libraries (`IC1`, `M1`–`M4`, `Q3_1`–`Q3_4`, `TVS1`), pre-linked via portable `${KIPRJMOD}` project tables in `main/` |
+| [`LASET_Deep_Unit_Project_Guide.pdf`](LASET_Deep_Unit_Project_Guide.pdf) | **Start here!** Printable end-to-end handover guide covering architecture, schematic blocks, connector pinouts, BOM alerts, and PCB layout rules |
+| [`Main_and_Bank_Footprints_Assignment_Guide.pdf`](Main_and_Bank_Footprints_Assignment_Guide.pdf) | Verified 1-to-1 footprint & BOM checklist for all `187` Main + `20` Bank components |
+| [`main-1.pdf`](main-1.pdf) | Full theoretical power calculations, thermal/SOA analysis, pressure cylinder mechanics, and LTspice sizing report *(in Portuguese)* |
+| [`PCB_Cylinder_Options_Comparison.pdf`](PCB_Cylinder_Options_Comparison.pdf) & [`ARCHITECTURE_AND_PCB_NOTES.md`](ARCHITECTURE_AND_PCB_NOTES.md) | Why we consolidated the 4-channel driver onto the Main board (`retangular deep`) inside the `Ø100 mm` ID tube (`Option C`) |
+| [`Modelo_LaSET-4-1.pdf`](Modelo_LaSET-4-1.pdf) | Initial requirements & optical/mechanical design specification |
+
+---
+
+## 2. How the Hardware Works (End-to-End Architecture)
+
+The underwater ROV strobe separates **slow average battery charging** (`~35 W` continuous) from **high-current millisecond light pulses** (`~500 W` / `~20.2 A` during `≤ 1 ms` flashes) using a `19 mF` electrolytic capacitor bank inside a dry `7075-T6` aluminum cylinder (`Ø100 mm` ID, `600 bar` rated), feeding an external oil-filled `4 × 4S` `XFLC20` LED matrix.
+
+```text
+ROV Tether (10-60 V DC, CAN, RS-485, TRIG)
+   │
+   ▼  J1 (Molex Micro-Fit 1x8)
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ MAIN PCB (esquematicos/retangular deep/main/)  — 187 Components              │
+│                                                                              │
+│  [1. Input Protection] CB61F15A-TR1 (15A/125VDC) -> Q_REV1 (IRF5210S)        │
+│                        -> TVS1 (SMCJ60A) + Cbulk1 (100uF) + Cin1..3          │
+│                                                                              │
+│  [2. Buck-Boost Charger] IC1 (LM517701DCPR, 410 kHz) + M1..M4 + L2 (10 uH)   │
+│                          -> Rcs1 (4 mΩ) -> RISNS1 (25 mΩ, 2.0A CC / 29.1V CV)│
+│                                                                              │
+│  [3. Aux Rails] VOUT_SW -> U_5V1 (LM5164DDA, 5.00 V) -> U_3V3 (3.3 V LDO)    │
+│                                                                              │
+│  [4. Hardware Trigger] TRIG_A/B -> U_TRIG1 (THVD1450V) -> U_SCHMITT1         │
+│                        -> ~1 ms RC limiter (C_PULSE1/R_PULSE1/D_PULSE1)      │
+│                        -> U_AND1 -> FLASH_FIRE (bypasses MCU!)               │
+│                                                                              │
+│  [5. MCU & Comms] U_MCU1 (STM32G491CCTx, 24 MHz HSE, J_SWD1, 6 status LEDs)  │
+│                   U_CAN1 (TJA1051T-3) + U_RS485 (THVD1450V) + VSET/EN1..EN4  │
+│                                                                              │
+│  [6. 4-Ch Linear LED Drivers] U_CH_AND1 (SN74LVC08ADR) -> U_CH_SW1 (ADG734)  │
+│                               -> U_OP1/U_OP2 (TLV9062) + Q3_1..4 + R_S1..4   │
+└──────────────┬───────────────────────────────────────────┬───────────────────┘
+               │ J_BANK1 (2x3 Header: BANK+ / GND)         │ J_LED_OUT1 (1x8 Molex)
+               ▼                                           ▼
+┌─────────────────────────────────────────┐   ┌────────────────────────────────┐
+│ BANK PCB (.../banco/bank/) — 20 Parts   │   │ Remote Oil-Filled LED Matrix   │
+│  CB1..CB19 (19 x 1000 uF / 50 V, 19 mF) │   │  4 x 4S XFLC20 LEDs + NTC_LED  │
+└─────────────────────────────────────────┘   └────────────────────────────────┘
+```
+
+### Subsystem Breakdown
+
+| Block | Key Components | Electrical Specs & Role |
 | :--- | :--- | :--- |
-| **Input & Protection** | `J1`, `F1`, `Q_REV` (`IRF5210S`), `D_REV` (`12V`), `R_REV`, `TVS1` (`SMCJ60A`), `Cbulk1`, `Cin1`–`Cin3` | `10–60 V DC` ROV tether supply (`12/24/48 V` nominal) via Molex Micro-Fit `1×8`; `15 A / 72 V` fuse, high-side P-MOSFET reverse-polarity protection, `60 V` TVS surge clamping. |
-| **Main Buck-Boost Charger** | `IC1` (`LM517701DCPR`), `M1`–`M4` (`NVMFS6H836NLT1G`), `L2` (`10 µH`), `Rcs1` (`4 mΩ`), `RISNS1` (`25 mΩ`) | 4-switch synchronous buck-boost (`410 kHz`). Charges the storage bank in **`2.0 A` Constant-Current (CC)** mode up to **`29.1 V` Constant-Voltage (CV)** (`R_FBT = 158 kΩ`, `R_FBB = 5.62 kΩ`). |
-| **Energy Storage Bank** | `CB1`–`CB19` (`19 × 1000 µF / 50 V`) | `19 mF` electrolytic capacitor bank delivering high-current `≤ 1 ms` flash pulses (`~20.2 A` in 4-chain mode, `~40.3 A` in 8-chain mode). |
-| **Auxiliary `5 V` Buck** | `U_5V` (`LM5164DDA`), `L_5V` (`47 µH`), `COUT1_5V`/`COUT2_5V` (`22 µF / 16 V`) | Steps `VOUT_SW` (`29.1 V` nominal, `8.5 V` UVLO) down to **`5.00 V`** (`R_FBT_5V = 174 kΩ`, `R_FBB_5V = 54.9 kΩ`) for CAN, RS-485, and trigger transceivers. |
-| **Logic `3.3 V` LDO** | `U_3V3` (`TLV75533PDBV`), `CIN_3V3` / `COUT_3V3` (`1 µF`) | Regulates `5.0 V → 3.3 V` for the STM32 MCU, `I/O` rails (`VIO`), Schmitt trigger, and AND gate. |
-| **MCU & Telemetry** | `U_MCU` (`STM32G491CCTx`, LQFP-48), `Y_MCU` (`24 MHz`), `J_SWD`, `J_SIG` (`2×8`) | Monitors `ADC_VIN`, `ADC_VBANK`, `nFLT`, `NTC_SENSE`, `FAULT_SENSE`; sets LED current reference `VSET` (`PA4`) and channel enables `EN1`–`EN8`; handles CAN & RS-485 telemetry. |
-| **Comms & Trigger Path** | `U_CAN` (`TJA1051T-3`), `U_RS485` (`THVD1450V`), `U_TRIG` (`THVD1450V`), `U_SCHMITT` (`74LVC1G17`), `U_AND` (`74LVC1G08`) | Differential `CAN` and `RS-485` with `120 Ω` jumper-selectable termination (`JP_CAN`, `JP_RS`, `JP_TRG`). Differential optical trigger runs **purely in hardware** through a Schmitt buffer and `~1 ms` RC pulse limiter (`C_PULSE` + `R_PULSE` + `D_PULSE`) directly to `FLASH_FIRE`. |
+| **1. Input & Protection** | `J1`, `CB61F15A-TR1` (`F1`), `Q_REV1` (`IRF5210S`), `D_REV1` (`12 V`), `R_REV1` (`100 kΩ`), `TVS1` (`SMCJ60A`), `Cbulk1` (`100 µF/100 V`), `Cin1`–`Cin3` (`3 × 4.7 µF/100 V`), `C_VIN_HF1` (`100 nF/100 V`) | Accepts `10–60 V DC` (`12/24/48 V` ROVs). `15 A / 125 V DC` ceramic SMD fuse protects against shorts; high-side P-MOSFET (`Q_REV1`) blocks reverse polarity up to `-100 V` with Zener-clamped `|V_GS| = 12 V`; `SMCJ60A` clamps inductive hot-plug surges downstream of `Q_REV1`. |
+| **2. Buck-Boost Charger** | `IC1` (`LM517701DCPR`), `M1`–`M4` (`NVMFS6H836NLT1G`, `80 V`), `L2` (`10 µH` `XAL1010`), `Rcs1` (`4 mΩ`), `RISNS1` (`25 mΩ`), `Cout1_1..2` (`2 × 68 µF/50 V`), `Cout2_1..3` (`3 × 15 µF/100 V`) | `410 kHz` 4-switch synchronous buck-boost (`R_Rt1 = 73.2 kΩ`). Recharges the bank in **`2.0 A` Constant-Current** mode (via `RISNS1`) up to **`29.11 V` Constant-Voltage** (`R_FBT1 = 158 kΩ`, `R_FBB1 = 5.62 kΩ`). UVLO divider `R_UV1` (`16.9 kΩ`, **`0805`**) / `R_UV2` (`2.67 kΩ`) sets `~9.4 V` / `8.5 V`. Four `NetTie_2` bridges isolate Kelvin sense pairs (`NT_CSA1`, `NT_CSB1`, `NT_ISNSP1`, `NT_ISNSN1`) and anchor `AGND` $\leftrightarrow$ `GND` at one star point (`NT_GND1`). Snubbers (`R_SNB1..2` / `C_SNB1..2`) are marked `DNP` as layout placeholders. |
+| **3. Capacitor Bank (`bank`)** | `CB1`–`CB19` (`19 × 1000 µF / 50 V` `EEU-FR1H102`), `J_BANK1` (`2×3`) | `19 mF` low-ESR storage bank supplying up to `20.2 A` (`4 × 5.04 A`) for `≤ 1 ms` flashes with `< 1.5 V` droop, keeping battery draw smooth (`0.6–3.6 A` avg). |
+| **4. Auxiliary Power Rails** | `U_5V1` (`LM5164DDA`), `L_5V1` (`47 µH` `LPS5030`), `U_3V3` (`TLV75533PDBV`) | Taps `VOUT_SW` (upstream of `RISNS1`, so logic draw doesn't eat into bank CC current) to generate **`5.00 V`** (`R_FBT_5V1 = 174 kΩ`, `R_FBB_5V1 = 54.9 kΩ`) for op-amps & bus transceivers, followed by a `3.3 V` LDO (`U_3V3`) for the STM32 and CMOS logic. |
+| **5. Optical Trigger Limiter** | `U_TRIG1` (`THVD1450V`), `U_SCHMITT1` (`74LVC1G17`), `C_PULSE1` (`100 nF`), `R_PULSE1` (`15 kΩ`), `D_PULSE1` (`BAT54WS`), `U_AND1` (`74LVC1G08`) | Differential `TRIG_A/B` trigger travels **strictly through hardware** (never delayed by MCU software/CAN) and is capped at **`~1 ms` max** by the RC differentiator + `BAT54WS` clamp + `U_AND1` (`FLASH_FIRE`), preventing LED burnout even if the camera trigger gets stuck high. Listen-only default (`R_PP1 = 10 kΩ` pull-down on `DE`), with `PA8`/`PA9` available for master trigger mode. |
+| **6. 4-Ch LED Current Sinks** | `U_CH_AND1` (`SN74LVC08ADR`), `U_CH_SW1` (`ADG734`), `R_VSET_T1`/`B1` (`121 kΩ`/`10 kΩ`), `U_OP1`/`U_OP2` (`TLV9062`), `Q3_1`–`Q3_4` (`NVMFS6H836NLT1G`), `R_S1`–`R_S4` (`50 mΩ`, `2512`), `C_OUT_CH1`–`4` (`22 µF / 50 V X7R`) | `DAC` `VSET` (`0–3.3 V`) is divided `÷13.1` to `VREF_CH` (`0–0.252 V`). When `FLASH_FIRE` AND channel enable `EN1`–`EN4` are both high, `ADG734` switches `OP_INk+` to `VREF_CH`; each `TLV9062` + `Q3_k` linear sink regulates **`I_LED,k = VREF_CH / 50 mΩ`** (`5.04 A` max per channel). Outside flashes, `R_PD1`–`R_PD4` (`100 kΩ`) hold `OP_INk+` at `0 V`. |
+| **7. MCU, Comms & LEDs** | `U_MCU1` (`STM32G491CCTx`), `Y_MCU1` (`24 MHz`), `J_SWD1`, `U_CAN1` (`TJA1051T-3`), `U_RS485` (`THVD1450V`), `JP_CAN1`/`JP_RS1`/`JP_TRG1`, `LED_*` | Sets current (`VSET`) & active channels (`EN1`–`EN4`), monitors `ADC_VIN`, `ADC_VBANK`, `nFLT`, `NTC_SENSE` (board), and `NTC_LED` (oil head), and reports telemetry over `5 V` CAN/RS-485 (`3.3 V VIO`) with jumper-selectable `120 Ω` terminations. |
 
 ---
 
-## 2. Detailed Schematic Changelog & Design Rationale
+## 3. Connector Pinouts & STM32G491 Pin Map
 
-This section documents every schematic modification made from the initial baseline (`2026-11-24`, git commit `04432f28`) through the electrical-review iterations (`2026-11-26`), explaining **what changed** and **why each change was required**.
+### Connectors (`Main` & `Bank`)
+* **`J1` (`Molex_Micro-Fit_3.0_43650-0815_1x08` — ROV Input Bulkhead):**
+  `1: GND` | `2: V_BAT_RAW (to fuse)` | `3: CAN_H` | `4: CAN_L` | `5: RS485_A` | `6: RS485_B` | `7: TRIG_A` | `8: TRIG_B`
+* **`J_LED_OUT1` (`Molex_Micro-Fit_3.0_43650-0815_1x08` — Oil LED Head):**
+  `1: BANK+` | `2: BANK+` | `3: LED1-` | `4: LED2-` | `5: LED3-` | `6: LED4-` | `7: NTC_LED` | `8: GND`
+* **`J_BANK1` (`PinHeader_2x03_P2.54mm_Vertical` — Main ↔ Bank Interconnect):**
+  `1, 3, 5: BANK+` | `2, 4, 6: GND`
+* **`J_SWD1` (`PinHeader_1x04_P2.54mm_Vertical` — ST-Link Debug):**
+  `1: +3.3V` | `2: SWDIO` | `3: SWCLK` | `4: GND`
 
----
-
-### 2.1 Input Protection & Reverse-Polarity Stage
-
-* **What changed:**
-  * Added a series `15 A / 72 V` fuse specification on `F1` (previously an unrated `Fuse`).
-  * Added high-side **P-MOSFET reverse-polarity protection** (`Q_REV` / `Q2` = `IRF5210S`, `-100 V / -40 A`) in series between `F1` and `Vin`, biased by a `12 V` Zener clamp (`D_REV` / `D1`, cathode on `Vin`, anode on gate) and a `100 kΩ` pull-down resistor (`R_REV` / `R1`, gate to `GND`).
-  * Kept `TVS1` (`SMCJ60A`) downstream of `Q_REV` on the `Vin` rail.
-* **Why:**
-  * The initial schematic had **no reverse-polarity protection** — reversing the `10–60 V` ROV battery leads at `J1` would have destroyed `IC1` (`LM51770`), `Cbulk1`, and `U_5V` (`LM5164`).
-  * A P-MOSFET conducts cleanly through its low `R_DS(on)` channel under normal polarity (unlike a high-loss Schottky diode at `6–15 A`) and blocks negative voltage up to `100 V` when polarity is inverted.
-  * Because `Vin` can reach `60 V` while MOSFET gates are typically rated to `±20 V`, `D_REV` (`12 V`) clamps `|V_GS|` safely at `12 V`.
-  * Placing `TVS1` downstream of `Q_REV` prevents the unidirectional TVS diode from forward-conducting and blowing the fuse/burning traces under reverse-battery faults, while still clamping positive hot-plug inductive transients on `Vin`.
-
----
-
-### 2.2 Main `LM51770` Buck-Boost Converter & Power Stage
-
-#### 1. Fixed Polymer Output Capacitors `Cout1_1` / `Cout1_2` (`68 µF / 50 V`) Placement
-* **What changed:** Moved the positive terminals of `Cout1_1` and `Cout1_2` (`2 × 68 µF / 50 V` polymer bulk capacitors) from `BANK+` (downstream of `RISNS1`) back to **`VOUT_SW`** (upstream of `RISNS1`), alongside the ceramic output capacitors `Cout2_1`–`Cout2_3` (`3 × 15 µF / 100 V`).
-* **Why:** As specified in `main-1.pdf` (p. 3), both the ceramic HF output capacitors and the polymer damping capacitors must sit directly at the boost switch stage **before** the `25 mΩ` shunt `RISNS1`. Placing bulk polymer capacitance after `RISNS1` shifts ripple/damping away from `M3`/`M4` and disturbs the `ISNSP`/`ISNSN` average-current control loop.
-
-#### 2. Eliminated Duplicate / Conflicting `FB` Voltage Divider (`RFBT1`/`RFBB1` vs. `R_FBT`/`R_FBB`)
-* **What changed:**
-  * Initially, the schematic contained **two** parallel feedback dividers attached to `IC1.19` (`FB`): `RFBT1` (`158 kΩ`) / `RFBB1` (`5.62 kΩ`) referenced to `BANK-`, **plus** `R_FBT` (`158 kΩ`) / `R_FBB` (`5.62 kΩ`) referenced to `AGND`.
-  * After removing a conflicting vertical bridge (which briefly left `FB` floating), the duplicate `RFBT1`/`RFBB1` pair was deleted completely, leaving **only** `R_FBT` (`158 kΩ`, from `BANK+`) and `R_FBB` (`5.62 kΩ`, to `AGND`) connected cleanly to `IC1.19` (`FB`).
-* **Why:**
-  * Two dividers in parallel halved the effective divider impedance (`79 kΩ / 2.81 kΩ`), increased quiescent drain on the bank, and **shorted `AGND` directly to `BANK-`/`PGND` through the `FB` node**, defeating ground separation.
-  * Keeping only `R_FBT`/`R_FBB` referenced to clean `AGND` sets the factory `CV` regulation target accurately:
-    $$V_{\text{OUT}} = 1.00\,\text{V} \cdot \left(1 + \frac{158\,\text{k}\Omega}{5.62\,\text{k}\Omega}\right) = 29.11\,\text{V}$$
-
-#### 3. Fixed `ISNSP` / `ISNSN` Differential Current-Sense RC Filter (`R_100_P`, `R_100_N`, `C_ISNS1`)
-* **What changed:** Rewired `C_ISNS1` (`1 µF`, originally `C_ISNS`) from sitting directly across the power buses (`ISNSP` ↔ `BANK+`) to sitting **across the filtered IC sense pins** (`IC1.23 ISNSP` ↔ `IC1.22 ISNSN`), downstream of the two `100 Ω` series resistors (`R_100_P` and `R_100_N`).
-* **Why:** Putting `1 µF` directly across a `25 mΩ` shunt gives negligible filtering (`τ = R_shunt × C ≈ 25 ns`) and bypasses the purpose of `R_100_P`/`R_100_N`. Placing `C_ISNS1` after `2 × 100 Ω` creates a proper low-pass differential filter (`f_c ≈ 796 Hz`), suppressing high-frequency switching spikes on the small `50 mV` (`2.0 A × 25 mΩ`) current-limit signal.
-
-#### 4. Added 4-Wire Kelvin `NetTie_2` Bridges (`NT1`–`NT4`) & Analog Ground Star Tie (`NT_GND`)
-* **What changed:**
-  * Inserted dedicated `NetTie_2` components to physically separate high-current power pours from Kelvin sense traces in PCB layout:
-    * **`NT1`**: `VOUT_SW` (power) ↔ `ISNSP` (Kelvin trace to `R_100_P.1` & `TP8`)
-    * **`NT2`**: `BANK+` (power) ↔ `ISNSN` (Kelvin trace to `R_100_N.1`)
-    * **`NT3`**: `SW1` (power) ↔ `CSA` (Kelvin trace to `R_10CSA.2` & `Cdiff.1`)
-    * **`NT4`**: `CSB_PWR` (`Rcs1.1` ↔ `L2.1` power node) ↔ `CSB` (Kelvin trace to `R_10CSB.2` & `Cdiff.2`)
-    * **`NT_GND`**: `AGND` ↔ `GND`
-  * Fixed intermediate net-label collisions along the way (removed duplicate `ISNSP`, `ISNSN`, `CSA`, `CSB`, and `VBANK` labels from the power buses, corrected `NT2` pin 2 from `ISNSP` to `ISNSN` so it wouldn't short across `RISNS1`, corrected `NT4` pin 1 from `SW2` to `CSB_PWR` so it wouldn't short across inductor `L2`, and unified `BANK-` into `GND`).
-* **Why:**
-  * Both `Rcs1` (`4 mΩ`) and `RISNS1` (`25 mΩ`) drop only tens of millivolts (`~50 mV` at limit). Even `1–2 mΩ` of shared PCB copper resistance in series with sense traces would shift current limits significantly and couple `di/dt` noise into the `LM51770` sense amplifiers.
-  * `NetTie_2` guarantees KiCad treats power (`VOUT_SW`, `BANK+`, `SW1`, `CSB_PWR`) and sense (`ISNSP`, `ISNSN`, `CSA`, `CSB`) as distinct nets routed separately right up to the resistor pads, while eliminating ERC short errors.
-  * `NT_GND` anchors `IC1`'s quiet analog ground (`AGND` — pin 39 `EP`, pin 17 `AGND`, `DTRK`, `MODE`, `R_FBB`, `Rcomp`/`Ccomp`, `Rimon`/`Cimon`, `Css`, `R_Rt`, `Rcfg`, `Rslope`, `R_UV2`/`C_UV`) at one star point to `GND`/`PGND` (pin 30).
-
-#### 5. Added `IC1.VIN` HF Decoupling, Reserve DNP Snubbers, & Test Points
-* **What changed:**
-  * Added **`C_VIN_HF` (`C16`, `100 nF / 100 V`)** directly at `IC1` pin 3 (`VIN`) to `GND`.
-  * Added reserve **RC snubbers** (`R_SNB1` `3 Ω` + `C_SNB1` `680 pF` on `SW1`; `R_SNB2` `3 Ω` + `C_SNB2` `680 pF` on `SW2`), flagged with KiCad's `(dnp yes)` property.
-  * Added test points **`TP1`–`TP10`** (`TP_SW1`, `TP_SW2`, `TP3` `COMP`, `TP4` `IMONOUT`, `TP5` `SS/ATRK`, `TP6` `FB`, `TP7` `BANK+`, `TP8` `ISNSP`, `TP9` `Vin`, `TP10` `GND`).
-  * Standardized `Rimon` formatting from `43,2k` to `43.2k`.
-* **Why:**
-  * `C_VIN_HF` provides an ultra-low-inductance bypass path right at `LM51770` `VIN` (matching `main-1.pdf` p. 3).
-  * Marking the snubbers `DNP` ensures PCB pads exist if bench testing reveals `SW1`/`SW2` ringing above MOSFET ratings, without costing BOM parts or idle losses by default.
-  * `TP1`–`TP10` cover every critical probe point recommended in `main-1.pdf` (p. 14).
+### STM32G491CCTx (`U_MCU1`) Pin Map & Status LEDs
+* **ADC / Analog:** `PA0` (`ADC_VIN`, `÷20.14`), `PA1` (`ADC_VBANK`, `÷13.43`), `PA2` (`NTC_SENSE` PCB), `PA3` (`NTC_LED` remote), `PA4` (`DAC1_OUT1` $\to$ `VSET`), `PA5` (`nFLT` from `LM51770` with `10 kΩ` pull-up)
+* **LED Indicators (`LED_*`):** `PA6` (`LED_HB1` Blue), `PA7` (`LED_ACT1` Yellow), `PB0` (`LED_ERR1` Red), plus hardware indicators `LED_3V3` (Green on `+3.3V`), `LED_FLASH1` (Yellow on `FLASH_FIRE`), `LED_BANK1` (Red on `BANK+` via `15 kΩ` `0805` — stays lit whenever bank holds `> ~2 V`)
+* **Comms / Trigger / Channels:** `PA11/PA12` (`CAN_RX/TX`), `PB10/PB11/PB12` (`RS485_TX/RX/DE`), `PA8/PA9` (`TRIG_TX / TRIG_DIR`), `PB4/PB5/PB6/PB7` (`EN1`–`EN4`), `PA13/PA14` (`SWDIO/SWCLK`), `PF0/PF1` (`24 MHz HSE`), `PB8` (`BOOT0` pulled down via `10 kΩ` `R_boot0`)
 
 ---
 
-### 2.3 Auxiliary `5 V` Buck (`U_5V`) & `3.3 V` LDO (`U_3V3`)
+## 4. Opening the Project in KiCad 10 (Zero Extra Setup)
 
-* **What changed:**
-  1. Moved `U_5V` (`LM5164DDA`, pin 2 `VIN` + `CIN1_5V`/`CIN2_5V` + `RUV1_5V`) from **`BANK+`** (after `RISNS1`) to **`VOUT_SW`** (before `RISNS1`).
-  2. Verified and explicitly labeled input caps `CIN1_5V`/`CIN2_5V` as **`2.2u/50V`** and output caps `COUT1_5V`/`COUT2_5V` as **`22u/16V`** (moving the loose `"16V"` text note inside the capacitor values).
-  3. **Fixed broken `U_3V3` (`TLV75533PDBV`) output wiring:** Previously, `COUT_3V3` (`1 µF`, originally `C9`) was wired **in series** between `U_3V3` pin 5 (`OUT`) and the `+3.3V` net. Rewired pin 5 directly to `+3.3V` and connected `COUT_3V3` in parallel from `+3.3V` to `GND`.
-  4. Added a KiCad `No-Connect (X)` flag on unused `U_5V.6` (`PGOOD`).
-* **Why:**
-  * Sourcing `U_5V` from `BANK+` would have caused transceiver and MCU supply current to count against the `2.0 A` constant-current recharge limit across `RISNS1` and exposed the `5 V` converter to bank discharge droop. Sourcing from `VOUT_SW` keeps logic power decoupled from bank charging.
-  * A series capacitor (`C9`) on the `3.3 V` LDO output completely blocked DC voltage (`+3.3V` would remain unpowered at `0 V`!). Shunting `COUT_3V3` to `GND` delivers regulated `3.3 V` while meeting `TLV75533` output-stability ESR/capacitance requirements.
+1. Custom libraries (`LM517701DCPR`, `NVMFS6H836NLT1G`, `SMCJ60A`) are registered automatically via **project-specific tables** in [`main/fp-lib-table`](esquematicos/retangular%20deep/main/fp-lib-table) and [`main/sym-lib-table`](esquematicos/retangular%20deep/main/sym-lib-table) using `${KIPRJMOD}/../../../LIB_*` relative paths — **do not move `esquematicos/` away from `LIB_*` without updating those paths**.
+2. Open [`esquematicos/retangular deep/main/buck.kicad_pro`](esquematicos/retangular%20deep/main/buck.kicad_pro) and [`esquematicos/retangular deep/banco/bank/bank.kicad_pro`](esquematicos/retangular%20deep/banco/bank/bank.kicad_pro) in **KiCad 10**.
+3. Both schematics have already been updated (`F8`) into `buck.kicad_pcb` (`187` footprints, `147` nets) and `bank.kicad_pcb` (`20` footprints, `2` nets) and pass ERC with **0 errors**.
 
 ---
 
-### 2.4 CAN, RS-485 & Optical Flash Trigger (`TRIGGER`)
+## 5. Critical BOM & PCB Layout Notes Before Fabrication
 
-* **What changed:**
-  1. **Replaced over-volted `3.3 V` transceivers (`TCAN330` & `MAX3485`):**
-     * `U4` (`TCAN330`, max `3.6 V` supply, wired to `+5V` with pins 5/8 grounded) → replaced with **`U_CAN` (`TJA1051T-3`)** (`VCC = +5V`, `VIO = +3.3V`, `S = GND`).
-     * `U5` (`MAX3485`, `3.3 V` transceiver wired to `+5V`) → replaced with **`U_RS485` (`THVD1450V`)** (`VCC = +5V`, `VIO = +3.3V`).
-     * `U6` (`MAX3485`, `3.3 V` transceiver wired to `+5V` with mismatched `RO`/`RE`/`DE` routing) → replaced with **`U_TRIG` (`THVD1450V`)** (`VCC = +5V`, `VIO = +3.3V`, `~RE = GND`, `DE = TRIG_DIR` via `PA9` with `10 kΩ` pull-down `R_PP`, `DI = PA8`, `10 kΩ` pull-up `R_TRIG_RO` on `RO`).
-  2. **Added jumper-selectable `120 Ω` bus terminations:** Placed `JP_CAN`, `JP_RS`, and `JP_TRG` jumpers in series with `R_CAN`, `R_RS485`, and `R_TRIG` (`120 Ω`) instead of hard-wiring them across `CAN_H`/`CAN_L`, `RS485_A`/`B`, and `TRIG_A`/`B`.
-  3. **Upgraded `TRIGGER` logic & hardware pulse limiter:**
-     * Replaced quad TTL `7408` (`U8`, `5 V` family with unused gates floating) with a single-gate `3.3 V` CMOS **`U_AND` (`74LVC1G08`)**.
-     * Upgraded `D_PULSE` from `1N4148` to a **`BAT54` Schottky diode** across `R_PULSE` (`15 kΩ`) on `U_AND` pin 2.
-     * Removed the stray global label `LIMIT_EN` on the RC pulse-limiter node (`U_AND.2`).
-  4. **Added local `100 nF` supply decoupling capacitors** across every comms/trigger supply pin (`C_CAN_5V`, `C_CAN_3V3`, `C_RS_5V`, `C_RS_3V3`, `C_TRG_5V`, `C_TRG_3V3`, `C_SCH`, `C_AND`).
-* **Why:**
-  * Powering `3.3 V`-only transceivers (`TCAN330` / `MAX3485`) from `+5V` exceeded absolute maximum ratings and risked immediate silicon failure. `TJA1051T-3` and `THVD1450V` use separate **`+5V` bus transceivers (`VCC`)** and **`+3.3V` MCU logic interfaces (`VIO`)**, giving full `5 V` differential noise margin over long wet-mate ROV cables without needing external level shifters.
-  * Series termination jumpers (`JP_*`) allow nodes on a multi-drop ROV bus to enable `120 Ω` termination only at physical cable endpoints.
-  * The `74LVC1G17` Schmitt trigger + `C_PULSE` (`100 nF`) / `R_PULSE` (`15 kΩ`) differentiator + `74LVC1G08` AND gate caps maximum `FLASH_FIRE` duration at `≤ ~1 ms` **strictly in hardware**, protecting LED chains and linear driver MOSFETs (`Q3`) even if firmware hangs or the camera trigger stays stuck high. Replacing `1N4148` with `BAT54` clamps negative falling-edge undershoot at `U_AND` pin 2 within the `74LVC` `-0.5 V` input spec.
-  * `R_PP` (`10 kΩ` pull-down on `DE`) guarantees the trigger transceiver defaults to **listen/receive** during MCU reset; `PA8`/`PA9` allow firmware-driven master mode when configured over CAN (`main-1.pdf` p. 14).
-  * Local `100 nF` bypass caps prevent ground/rail bounce during fast RS-485/CAN transitions and `74LVC1G` switching edges.
+### BOM / Purchasing Cautions
+1. **Input Fuse (`CB61F15A-TR1`, originally `F1`):**
+   * *Note:* The schematic reference designator was edited to `CB61F15A-TR1` (Value `15A / 125V`). Order **Eaton Bussmann `CB61F15A-TR1`** (`15 A / 125 V DC`, `2410` SMD, footprint `Fuse_Littelfuse-NANO2-451_453`). Do **not** substitute Littelfuse `0453015` (`65 V` max) or `154x` OMNI-BLOK (`10 A` max).
+2. **`D_PULSE1` (Value `BAT54`, footprint `D_SOD-323`):** Order the **2-pin SOD-323** part (**`BAT54WS`** or `1N4148WS`), **not** standard `BAT54` (which is SOT-23 3-pin).
+3. **`TVS1` (`SMCJ60A`):** Unidirectional TVS (`60 V` standoff). [`DIONM7959X262N.kicad_mod`](LIB_SMCJ60A/SMCJ60A/SMCJ60A/DIONM7959X262N.kicad_mod) was fixed to include a left **`[` cathode silkscreen bar around Pad `1` (`Vin`)** — verify diode band matches Pad `1` during assembly.
+4. **`U_RS485` & `U_TRIG1` (Value `THVD1450V`, footprint `MSOP-10_3x3mm_P0.5mm`):** Before BOM order, verify your exact 10-pin VSSOP/MSOP TI MPN pinout matches `1=VIO, 2=RO, 3=~RE, 4=DE, 5=DI, 6=GND, 7=NC, 8=A, 9=B, 10=VCC` (standard `THVD1450` is 8-pin without `VIO`).
+5. **`Q_REV1` (`IRF5210S`, `TO-263-2`):** Footprint assumes a cropped middle pin-2 tab (`1=G`, `2=D` tab, `3=S`).
+6. **Capacitor Voltage Ratings:** `Cin1..3`, `Cbulk1`, `C_VIN_HF1`, `Cout2_1..3` must be **`100 V`**; `C_OUT_CH1..4`, `Cout1_1..2`, `CIN1..2_5V1`, `CBias1`, `CB1..19` must be **`50 V`** X7R / polymer / low-ESR electrolytic.
 
----
-
-### 2.5 STM32G491 Microcontroller, Telemetry & `J_SIG` Connector
-
-* **What changed:**
-  1. **Fixed `SWD` and `CAN` pinout errors:**
-     * Moved `SWDIO`/`SWCLK` from incorrect pins `34`/`37` (`PA12`/`PA13`) to true hardware SWD pins **`37` (`PA13`) and `38` (`PA14`)**, connected to `J_SWD`.
-     * Moved `CAN_RX`/`CAN_TX` from `PB8`/`PB9` (pins `45`/`46`) to `FDCAN1` pins **`33` (`PA11`) and `34` (`PA12`)**.
-     * Wired `RS485_TX` (`PB10`, pin 22), `RS485_RX` (`PB11`, pin 25), and `RS485_DE` (`PB12`, pin 26).
-  2. **Connected `VREF+`, HSE Crystal, `NRST` Filter, & `BOOT0` Pull-Down:**
-     * Tied `VREF+` (pin 20) to `+3.3V` and decoupled with `C_VREF` (`100 nF`).
-     * Added **`24 MHz` HSE crystal (`Y_MCU` / `Crystal_ext`)** with `18 pF` load capacitors (`C_XTAL1`, `C_XTAL2`) on `PF0`/`PF1`.
-     * Added **`100 nF` reset capacitor (`C_NRST`)** on `PG10` (`NRST`).
-     * Added **`10 kΩ` pull-down resistor (`R_boot0`)** on `PB8` (`BOOT0`, pin 45) — also resolving an initial `R_pp` vs. `R_PP` case-collision.
-  3. **Added & fixed `Vin` and `BANK+` ADC Sensing Dividers:**
-     * Added `R_VIN_T` (`97.6 kΩ`) / `R_VIN_B` (`5.1 kΩ`) + `C_ADC_VIN` (`100 nF`) on `PA0` (`ADC_VIN`).
-     * Added `R_VBK_T` (`63.4 kΩ`) / `R_VBK_B` (`5.1 kΩ`) + `C_ADC_BANK` (`100 nF`) on `PA1` (`ADC_VBANK`).
-     * Fixed an intermediate wiring bug where `C_ADC_VIN` and `C_ADC_BANK` were connected **in series** on the ADC trace rather than shunted in parallel to `GND` (also corrected `R4` `VBANK` → `BANK+`).
-  4. **Expanded Inter-Board Signal Header (`J_SIG` / `J2`: `1×4` → `2×8`):**
-     * Replaced the initial 4-pin header (`VSET`, `FLASH_FIRE`, 2 floating/GND pins) with a `16-pin` (`Conn_02x08_Counter_Clockwise`) inter-board signal header carrying:
-       * Power: `+5V` (pin 1), `+3.3V` (pin 2), `GND` (pin 3)
-       * Analog / Trigger / Status: `VSET` (`PA4`, pin 4), `FLASH_FIRE` (pin 5), `nFLT` (`PA5` with `10 kΩ` `Rnflt` pull-up, pin 6), `NTC_SENSE` (`PA2`, pin 7), `FAULT_SENSE` (`PA3`, pin 8)
-       * Per-channel enables: `EN8`–`EN1` (`PB15`, `PB14`, `PB13`, `PB9`, `PB7`, `PB6`, `PB5`, `PB4`, pins 9–16).
-* **Why:**
-  * With `SWD` shifted onto `PA12`/`PA13`, programming and debugging the STM32 would have been impossible (`PA12` is `FDCAN1_TX`, not `SWDIO`), and `CAN` on `PB8`/`PB9` conflicted with `BOOT0` (`PB8`).
-  * STM32G4 enables hardware `BOOT0` (`PB8`) by default (`nSWBOOT0 = 1`) without an active internal pull-down before option bytes load; leaving `PB8` floating risks random boots into the ROM bootloader instead of application Flash.
-  * The `24 MHz` HSE crystal provides strict clock tolerance for `CAN` (`FDCAN`) and `RS-485` baud generation.
-  * Scaling `Vin` (`60 V max → 2.98 V`) and `BANK+` (`29.1 V nom → 2.17 V`, `44.3 V max < 3.3 V`) with `100 nF` parallel RC filters protects STM32 ADC pins and stabilizes SAR sampling.
-  * Expanding `J_SIG` to `2×8` supports both the 4-chain (`A4`) and 8-chain (`A8`) stacked channel-board configurations, per-channel firmware thermal/fault throttling (`NTC_SENSE`, `FAULT_SENSE`, `EN1`–`EN8`), and `BANK_OK` (`nFLT`) interlocks (`main-1.pdf` p. 14).
-
----
-
-### 2.6 Schematic ERC Cleanup & Naming Standardization
-
-* **What changed:**
-  * Placed `3` **`PWR_FLAG`** symbols on `+5V`, `VOUT_SW`, and `GND`.
-  * Added **`No-Connect (X)`** markers on all intentionally unused pins (`U_MCU` spare GPIOs, `U_5V.6 PGOOD`, `IC1` `NC_1..6`, `HO1_LL`, `HO2_LL`).
-  * Deleted an off-sheet stray dangling `EN4` label.
-  * Updated `COUT1_5V`/`COUT2_5V` value strings (`22u → 22u/16V`) and `Rimon` (`43,2k → 43.2k`).
-  * Replaced generic `R#`/`C#`/`U#` designators across all newly added blocks with descriptive names (`Q_REV`, `D_REV`, `R_REV`, `Y_MCU`, `C_XTAL1`/`2`, `C_NRST`, `C_ADC_*`, `R_VIN_*`, `R_VBK_*`, `R_SNB1`/`2`, `C_SNB1`/`2`, `J_SIG`, `TP_SW1`/`2`, `C_CAN_*`, `C_RS_*`, `C_TRIG_*`, `C_SCH`, `C_AND`, `C_VIN_HF`).
-* **Why:**
-  * Clearing all electrical-rule (`ERC`) errors (`34+ → 0`) and single-pin nets verifies that no power rails, feedback loops, net-ties, or MCU signals are silently broken before moving on to footprint assignment and PCB layout.
-
----
-
-## 3. Current Status & Final Pre-Footprint Checklist (`2026-11-26 13:29`)
-
-
-1. **Next milestone (PCB / Layout Phase):**
-   * Assign & verify footprints for every symbol (including high-current inter-board `BANK+` (`CANAIS`) and `GND` connectors between stacked `Ø96 mm` boards).
-   * Respect the `96 mm` circular board layout constraints in `main-1.pdf` (p. 10–11): keep switching nodes (`SW1`, `SW2`) compact, route `NT1`–`NT4` Kelvin pairs differentially up to the `RISNS1`/`Rcs1` pads, isolate `AGND` under `IC1` to `NT_GND`, and place `C6`–`C16` right at their respective IC pins.
+### PCB Layout & Routing Rules (`buck.kicad_pcb` & `bank.kicad_pcb`)
+* **Enclosure Geometry:** Fits inside a `Ø100 mm` ID `7075-T6` aluminum tube (`~75 mm` PCB width allows `> 40 mm` vertical chord clearance for `25 mm`-tall `CB1`–`CB19` caps on `bank.kicad_pcb` and `10 mm`-tall `L2` / `Cbulk1` on `buck.kicad_pcb`; keep `Q3_1`–`Q3_4` thermally coupled via dense thermal vias + electrically insulating thermal pad to the aluminum heatsink/tube wall because Q3 drain tabs sit at `LEDk-`, **not** `GND`).
+* **Switching Loop & Grounding:** Keep `M1`–`M4` + `Cin1..3` + `Cout2_1..3` + `L2` tight with short wide polygons; route `IC1` `AGND` components on a quiet island tied to `GND`/`PGND` **only** at `NT_GND1`.
+* **Kelvin Sensing:** Route `NT_CSA1`/`NT_CSB1` (`Rcs1` `4 mΩ`) and `NT_ISNSP1`/`NT_ISNSN1` (`RISNS1` `25 mΩ`) as tight differential pairs directly to the inner resistor pads, and tap `VSNS_1`–`VSNS_4` cleanly from the Kelvin side of `R_S1`–`R_S4` (`50 mΩ`).
+* **High-Current Copper (`2 oz / 70 µm` recommended):** Use wide copper pours (not thin necked traces) into `CB61F15A-TR1` (`F1`), `Q_REV1`, `Vin`, `BANK+`, `LED1-`–`LED4-`, and `GND`, plus thermal via arrays under `U_5V1` (`EP`), `IC1` (`Pin 39 EP` $\to$ `AGND`), `M1`–`M4`, and `Q3_1`–`Q3_4`.
+* **Signal Integrity:** Keep `U_MCU1`, `Y_MCU1`, and `ADG734`/`TLV9062` away from `SW1`/`SW2` and `L2`; keep `J1` (`43650-0815`), `J_LED_OUT1` (`43650-0815`), and `J_BANK1` accessible at board ends with clearance for mating plugs.

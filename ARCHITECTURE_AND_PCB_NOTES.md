@@ -1,5 +1,7 @@
 # PCB Architecture Decisions, Improvements & Single-PCB Tradeoff Analysis (`LASET`)
 
+> **Status Update (`2026-11-30`):** After comparing Options A/B/C below (see also [`PCB_Cylinder_Options_Comparison.pdf`](PCB_Cylinder_Options_Comparison.pdf)), the team consolidated the **4-Channel LED Driver** onto the **Main Converter + MCU board** (`esquematicos/retangular deep/main/`) paired with the dedicated **Capacitor Bank board** (`esquematicos/retangular deep/banco/bank/`). **Both schematics, all footprints (`187` Main + `20` Bank), and PCB netlist imports (`buck.kicad_pcb`, `bank.kicad_pcb`) are now complete.** See [`README.md`](README.md) and [`LASET_Deep_Unit_Project_Guide.pdf`](LASET_Deep_Unit_Project_Guide.pdf) for the current build reference; the notes below are kept for historical design context.
+
 This note summarizes the recommended PCB engineering adjustments, alignment notes between the initial requirements report ([`Modelo_LaSET-4-1.pdf`](Modelo_LaSET-4-1.pdf)) and the detailed power design ([`main-1.pdf`](main-1.pdf)), and the engineering answer to **"Why aren't the Capacitor Bank, Converter, MCU, and LED Drivers all on a single PCB?"**
 
 ---

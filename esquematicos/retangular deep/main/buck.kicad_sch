@@ -24617,7 +24617,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "008c976e-2c2a-4df3-bc73-38e8cb6316d2")
-		(property "Reference" "U_SCHMITT"
+		(property "Reference" "U_SCHMITT1"
 			(at 556.26 123.3168 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24637,7 +24637,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 			(at 544.83 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -24689,7 +24689,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_SCHMITT")
+					(reference "U_SCHMITT1")
 					(unit 1)
 				)
 			)
@@ -24980,7 +24980,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 154.6352 386.08 0)
 			(hide yes)
 			(show_name no)
@@ -25121,7 +25121,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "054d20e9-8fd3-47d5-8419-96153f5172c6")
-		(property "Reference" "R_100_N"
+		(property "Reference" "R_100_N1"
 			(at 167.64 383.794 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25141,7 +25141,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 167.64 384.302 90)
 			(hide yes)
 			(show_name no)
@@ -25183,7 +25183,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_100_N")
+					(reference "R_100_N1")
 					(unit 1)
 				)
 			)
@@ -25277,7 +25277,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "075f0b7c-2d1d-40d6-9f88-98a70e6d763f")
-		(property "Reference" "U_CH_SW"
+		(property "Reference" "U_CH_SW1"
 			(at 340.36 320.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25397,7 +25397,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_CH_SW")
+					(reference "U_CH_SW1")
 					(unit 3)
 				)
 			)
@@ -25494,7 +25494,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "07e0f1d5-00ab-49b9-bf86-23d806fd04ef")
-		(property "Reference" "U_MCU"
+		(property "Reference" "U_MCU1"
 			(at 422.5133 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25697,7 +25697,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_MCU")
+					(reference "U_MCU1")
 					(unit 1)
 				)
 			)
@@ -25969,7 +25969,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 734.06 118.618 90)
 			(hide yes)
 			(show_name no)
@@ -26028,7 +26028,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ada8afc-e9f7-4fb3-b860-61eecde03e48")
-		(property "Reference" "Rcomp"
+		(property "Reference" "Rcomp1"
 			(at 81.28 381.508 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26048,7 +26048,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 81.28 381.762 90)
 			(hide yes)
 			(show_name no)
@@ -26090,7 +26090,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "Rcomp")
+					(reference "Rcomp1")
 					(unit 1)
 				)
 			)
@@ -26127,7 +26127,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 722.63 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -26276,7 +26276,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f08d324-794a-42bc-be32-a263e981fdf3")
-		(property "Reference" "U_CH_SW"
+		(property "Reference" "U_CH_SW1"
 			(at 388.112 275.336 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26340,63 +26340,63 @@
 			(uuid "059df87c-af2b-471e-a14d-b13ce58dcca6")
 		)
 		(pin "19"
-			(uuid "df3e6a52-39e1-4a7e-881b-dd0ed915acf7")
+			(uuid "df3e6a52-39e1-4a7e-881b-dd0ed915acf8")
 		)
 		(pin "4"
-			(uuid "e3a1daeb-d673-4ed7-953f-21c4e164ecd7")
+			(uuid "e3a1daeb-d673-4ed7-953f-21c4e164ecd8")
 		)
 		(pin "1"
-			(uuid "6c0489e7-c0f3-4f5c-b284-75f186f1cc6e")
+			(uuid "6c0489e7-c0f3-4f5c-b284-75f186f1cc6f")
 		)
 		(pin "2"
-			(uuid "3c3eda6d-a08b-4c30-9697-2840443cd040")
+			(uuid "3c3eda6d-a08b-4c30-9697-2840443cd041")
 		)
 		(pin "20"
-			(uuid "5b207e8c-8fcb-4a14-bbcc-0177b6d6b643")
+			(uuid "5b207e8c-8fcb-4a14-bbcc-0177b6d6b644")
 		)
 		(pin "5"
-			(uuid "b98a7afb-0ab1-4d3f-bad2-d73a7e7c14fe")
+			(uuid "b98a7afb-0ab1-4d3f-bad2-d73a7e7c14ff")
 		)
 		(pin "18"
-			(uuid "8fe4f592-9906-4a20-bd07-025df742f1df")
+			(uuid "8fe4f592-9906-4a20-bd07-025df742f1e0")
 		)
 		(pin "10"
 			(uuid "15c538fd-5e4a-4235-b9df-1091c8e62d8e")
 		)
 		(pin "6"
-			(uuid "55cd9b80-4298-4398-a201-b1e9f19d8e3a")
+			(uuid "55cd9b80-4298-4398-a201-b1e9f19d8e3b")
 		)
 		(pin "16"
-			(uuid "ef95a816-9b92-4b80-b981-bd5c4e54b6d6")
+			(uuid "ef95a816-9b92-4b80-b981-bd5c4e54b6d7")
 		)
 		(pin "3"
-			(uuid "30c4d35a-4d82-4a63-929e-f9fa0a2f5c13")
+			(uuid "30c4d35a-4d82-4a63-929e-f9fa0a2f5c14")
 		)
 		(pin "8"
 			(uuid "430d33d7-1fa3-4c20-9634-df9712b24962")
 		)
 		(pin "14"
-			(uuid "7bc9cef4-37c7-492c-87b1-d1d65f97580c")
+			(uuid "7bc9cef4-37c7-492c-87b1-d1d65f97580d")
 		)
 		(pin "15"
-			(uuid "872782b4-65d8-4687-bef4-c036ed4f799f")
+			(uuid "872782b4-65d8-4687-bef4-c036ed4f79a0")
 		)
 		(pin "17"
-			(uuid "2745a916-24c0-42f7-b21b-a24c3a286bff")
+			(uuid "2745a916-24c0-42f7-b21b-a24c3a286c00")
 		)
 		(pin "12"
-			(uuid "9d668173-ff08-4b20-92f4-d93f3f3e7ba5")
+			(uuid "9d668173-ff08-4b20-92f4-d93f3f3e7ba6")
 		)
 		(pin "13"
-			(uuid "68ff5dbb-031c-4a53-97c6-f454b8370300")
+			(uuid "68ff5dbb-031c-4a53-97c6-f454b8370301")
 		)
 		(pin "11"
-			(uuid "a0e455f3-fef9-4fa4-b8d9-fea86be470d9")
+			(uuid "a0e455f3-fef9-4fa4-b8d9-fea86be470da")
 		)
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_CH_SW")
+					(reference "U_CH_SW1")
 					(unit 2)
 				)
 			)
@@ -26413,7 +26413,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0fe3b0df-137e-43e9-b7f4-5b75d5fbd9b2")
-		(property "Reference" "R_NTC_PU"
+		(property "Reference" "R_NTC_PU1"
 			(at 496.57 406.654 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26433,7 +26433,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 496.57 413.258 90)
 			(hide yes)
 			(show_name no)
@@ -26475,7 +26475,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_NTC_PU")
+					(reference "R_NTC_PU1")
 					(unit 1)
 				)
 			)
@@ -26650,7 +26650,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "121d77a1-c5c5-4181-a582-4930a03690ef")
-		(property "Reference" "RON_5V"
+		(property "Reference" "RON_5V1"
 			(at 64.77 76.708 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26670,7 +26670,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 64.77 80.518 90)
 			(hide yes)
 			(show_name no)
@@ -26712,7 +26712,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "RON_5V")
+					(reference "RON_5V1")
 					(unit 1)
 				)
 			)
@@ -27125,7 +27125,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "182ad8eb-335b-4450-bcca-7183c13ad428")
-		(property "Reference" "C_RIP"
+		(property "Reference" "C_RIP1"
 			(at 123.698 74.676 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27145,7 +27145,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 123.19 75.2348 0)
 			(hide yes)
 			(show_name no)
@@ -27187,7 +27187,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_RIP")
+					(reference "C_RIP1")
 					(unit 1)
 				)
 			)
@@ -27224,7 +27224,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 41.91 342.138 90)
 			(hide yes)
 			(show_name no)
@@ -27284,7 +27284,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1984a7d6-898b-45e7-91ef-b1dfde8a572d")
-		(property "Reference" "U_TRIG"
+		(property "Reference" "U_TRIG1"
 			(at 597.7733 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27306,7 +27306,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm"
 			(at 595.63 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -27372,7 +27372,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_TRIG")
+					(reference "U_TRIG1")
 					(unit 1)
 				)
 			)
@@ -27466,7 +27466,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bd4e15a-d46c-4999-ad5e-b47c6c488fa5")
-		(property "Reference" "Css"
+		(property "Reference" "Css1"
 			(at 55.118 377.19 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27486,7 +27486,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 55.88 377.4948 0)
 			(hide yes)
 			(show_name no)
@@ -27528,7 +27528,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "Css")
+					(reference "Css1")
 					(unit 1)
 				)
 			)
@@ -27545,7 +27545,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c863710-f3f3-43bf-ad5c-a42ffd259165")
-		(property "Reference" "RUV1_5V"
+		(property "Reference" "RUV1_5V1"
 			(at 64.77 64.008 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27565,7 +27565,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 64.77 64.262 90)
 			(hide yes)
 			(show_name no)
@@ -27607,7 +27607,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "RUV1_5V")
+					(reference "RUV1_5V1")
 					(unit 1)
 				)
 			)
@@ -27706,7 +27706,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f1a4f07-11bd-4dc2-9b60-400a49714e24")
-		(property "Reference" "R_PP"
+		(property "Reference" "R_PP1"
 			(at 572.77 133.858 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27728,7 +27728,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 580.898 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -27770,7 +27770,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_PP")
+					(reference "R_PP1")
 					(unit 1)
 				)
 			)
@@ -27787,7 +27787,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f70fe79-6c1f-4c43-8741-d7ff2585f648")
-		(property "Reference" "C_SCH"
+		(property "Reference" "C_SCH1"
 			(at 539.496 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27807,7 +27807,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 545.7952 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -27849,7 +27849,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_SCH")
+					(reference "C_SCH1")
 					(unit 1)
 				)
 			)
@@ -27867,7 +27867,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f7f37b8-84f7-4c96-9318-5139ce7c5ecb")
-		(property "Reference" "L_5V"
+		(property "Reference" "L_5V1"
 			(at 118.11 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27887,7 +27887,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Coilcraft_LPS5030"
 			(at 118.11 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -27929,7 +27929,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "L_5V")
+					(reference "L_5V1")
 					(unit 1)
 				)
 			)
@@ -27966,7 +27966,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 734.06 83.058 90)
 			(hide yes)
 			(show_name no)
@@ -28281,7 +28281,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 44.45 254.508 90)
 			(hide yes)
 			(show_name no)
@@ -28362,7 +28362,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 139.7 361.442 90)
 			(hide yes)
 			(show_name no)
@@ -28519,7 +28519,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 585.47 112.0648 0)
 			(hide yes)
 			(show_name no)
@@ -28578,7 +28578,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29a3da9b-c115-4a8d-b4e3-86a3017cd8f3")
-		(property "Reference" "C_BST5V"
+		(property "Reference" "C_BST5V1"
 			(at 104.14 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28598,7 +28598,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 100.33 67.0052 0)
 			(hide yes)
 			(show_name no)
@@ -28640,7 +28640,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_BST5V")
+					(reference "C_BST5V1")
 					(unit 1)
 				)
 			)
@@ -28657,7 +28657,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b163fb6-d01d-42a1-ac8b-5e310257bc12")
-		(property "Reference" "Rnflt"
+		(property "Reference" "Rnflt1"
 			(at 86.868 359.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28681,7 +28681,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 85.09 357.632 90)
 			(hide yes)
 			(show_name no)
@@ -28723,7 +28723,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "Rnflt")
+					(reference "Rnflt1")
 					(unit 1)
 				)
 			)
@@ -28740,7 +28740,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c05ecdc-6b9b-4973-816b-0c4e73c5112f")
-		(property "Reference" "TP_GND"
+		(property "Reference" "TP_GND1"
 			(at 251.46 333.502 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28763,7 +28763,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 242.57 330.2 0)
 			(hide yes)
 			(show_name no)
@@ -28802,7 +28802,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "TP_GND")
+					(reference "TP_GND1")
 					(unit 1)
 				)
 			)
@@ -28819,7 +28819,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2d453104-35af-4036-867f-4055d2fc8a14")
-		(property "Reference" "TP_VIN"
+		(property "Reference" "TP_VIN1"
 			(at 198.628 234.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28842,7 +28842,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 194.31 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -28881,7 +28881,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "TP_VIN")
+					(reference "TP_VIN1")
 					(unit 1)
 				)
 			)
@@ -28899,7 +28899,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2da120ca-2519-4fd5-9ca4-fc7ef597a1bc")
-		(property "Reference" "R_REV"
+		(property "Reference" "R_REV1"
 			(at 168.91 256.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28921,7 +28921,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 164.592 257.81 90)
 			(hide yes)
 			(show_name no)
@@ -28963,7 +28963,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_REV")
+					(reference "R_REV1")
 					(unit 1)
 				)
 			)
@@ -28981,7 +28981,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2e849b7e-a319-4da7-a2eb-7f71a8bcd066")
-		(property "Reference" "U_5V"
+		(property "Reference" "U_5V1"
 			(at 86.36 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29086,7 +29086,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_5V")
+					(reference "U_5V1")
 					(unit 1)
 				)
 			)
@@ -29103,7 +29103,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "328a6fc0-68a1-49b8-aa68-8e17753b3f3b")
-		(property "Reference" "C_MCU_BLK"
+		(property "Reference" "C_MCU_BLK1"
 			(at 322.58 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29123,7 +29123,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_ACDC:Converter_ACDC_Murata_BAC05SxxDC_THT"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 322.58 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -29165,7 +29165,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_MCU_BLK")
+					(reference "C_MCU_BLK1")
 					(unit 1)
 				)
 			)
@@ -29202,7 +29202,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 782.32 276.5552 0)
 			(hide yes)
 			(show_name no)
@@ -29340,7 +29340,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "36c55dce-dc67-475d-93b9-ef4b5421f997")
-		(property "Reference" "F1"
+		(property "Reference" "CB61F15A-TR1"
 			(at 148.59 235.712 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29350,7 +29350,7 @@
 				)
 			)
 		)
-		(property "Value" "15A / 72V"
+		(property "Value" "15A / 125V"
 			(at 148.59 242.316 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29360,7 +29360,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_LCC:PLCC-84_29.3x29.3mm_P1.27mm"
+		(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453"
 			(at 148.59 240.538 90)
 			(hide yes)
 			(show_name no)
@@ -29402,7 +29402,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "F1")
+					(reference "CB61F15A-TR1")
 					(unit 1)
 				)
 			)
@@ -29497,7 +29497,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "391711fb-7d77-421e-a741-2240e1d88712")
-		(property "Reference" "R_NTC_LED_PU"
+		(property "Reference" "R_NTC_LED_PU1"
 			(at 591.82 407.67 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29517,7 +29517,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 591.82 414.528 90)
 			(hide yes)
 			(show_name no)
@@ -29559,7 +29559,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_NTC_LED_PU")
+					(reference "R_NTC_LED_PU1")
 					(unit 1)
 				)
 			)
@@ -29576,7 +29576,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3aefb69b-f640-42fd-b0e3-6ef4a11144f3")
-		(property "Reference" "C_AND"
+		(property "Reference" "C_AND1"
 			(at 564.134 151.384 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29596,7 +29596,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 565.15 152.7048 0)
 			(hide yes)
 			(show_name no)
@@ -29638,7 +29638,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_AND")
+					(reference "C_AND1")
 					(unit 1)
 				)
 			)
@@ -29675,7 +29675,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 690.118 245.11 90)
 			(hide yes)
 			(show_name no)
@@ -29813,7 +29813,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3cb3c05f-2179-48cd-bcc3-31129c31cde4")
-		(property "Reference" "R_10CSA"
+		(property "Reference" "R_10CSA1"
 			(at 161.29 340.614 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29833,7 +29833,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 344.678 90)
 			(hide yes)
 			(show_name no)
@@ -29875,7 +29875,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_10CSA")
+					(reference "R_10CSA1")
 					(unit 1)
 				)
 			)
@@ -29970,7 +29970,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e366ad5-8501-4c90-aa62-6218bf4b7a12")
-		(property "Reference" "D_REV"
+		(property "Reference" "D_REV1"
 			(at 178.308 244.348 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29992,7 +29992,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 176.53 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -30034,7 +30034,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "D_REV")
+					(reference "D_REV1")
 					(unit 1)
 				)
 			)
@@ -30210,7 +30210,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "436ea84e-5b92-449c-90eb-3b71c9fbd166")
-		(property "Reference" "D_PULSE"
+		(property "Reference" "D_PULSE1"
 			(at 547.624 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30230,7 +30230,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 547.37 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -30294,7 +30294,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "D_PULSE")
+					(reference "D_PULSE1")
 					(unit 1)
 				)
 			)
@@ -30311,7 +30311,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "44915a7d-d379-42b6-b181-12f485ed3dd6")
-		(property "Reference" "U_CH_SW"
+		(property "Reference" "U_CH_SW1"
 			(at 388.366 319.786 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30375,63 +30375,63 @@
 			(uuid "34616d44-1373-4709-afe2-e07a01901f10")
 		)
 		(pin "19"
-			(uuid "df3e6a52-39e1-4a7e-881b-dd0ed915acf7")
+			(uuid "df3e6a52-39e1-4a7e-881b-dd0ed915acf9")
 		)
 		(pin "4"
-			(uuid "e3a1daeb-d673-4ed7-953f-21c4e164ecd7")
+			(uuid "e3a1daeb-d673-4ed7-953f-21c4e164ecd9")
 		)
 		(pin "1"
-			(uuid "6c0489e7-c0f3-4f5c-b284-75f186f1cc6e")
+			(uuid "6c0489e7-c0f3-4f5c-b284-75f186f1cc70")
 		)
 		(pin "2"
-			(uuid "3c3eda6d-a08b-4c30-9697-2840443cd040")
+			(uuid "3c3eda6d-a08b-4c30-9697-2840443cd042")
 		)
 		(pin "20"
-			(uuid "5b207e8c-8fcb-4a14-bbcc-0177b6d6b643")
+			(uuid "5b207e8c-8fcb-4a14-bbcc-0177b6d6b645")
 		)
 		(pin "5"
-			(uuid "b98a7afb-0ab1-4d3f-bad2-d73a7e7c14fe")
+			(uuid "b98a7afb-0ab1-4d3f-bad2-d73a7e7c1500")
 		)
 		(pin "18"
-			(uuid "8fe4f592-9906-4a20-bd07-025df742f1df")
+			(uuid "8fe4f592-9906-4a20-bd07-025df742f1e1")
 		)
 		(pin "10"
 			(uuid "61ce6f40-b667-44f7-b949-52f53ff8a638")
 		)
 		(pin "6"
-			(uuid "55cd9b80-4298-4398-a201-b1e9f19d8e3a")
+			(uuid "55cd9b80-4298-4398-a201-b1e9f19d8e3c")
 		)
 		(pin "16"
-			(uuid "ef95a816-9b92-4b80-b981-bd5c4e54b6d6")
+			(uuid "ef95a816-9b92-4b80-b981-bd5c4e54b6d8")
 		)
 		(pin "3"
-			(uuid "30c4d35a-4d82-4a63-929e-f9fa0a2f5c13")
+			(uuid "30c4d35a-4d82-4a63-929e-f9fa0a2f5c15")
 		)
 		(pin "8"
 			(uuid "fdfc4a85-04cf-4e8f-bf14-bb8dda3b2f8c")
 		)
 		(pin "14"
-			(uuid "7bc9cef4-37c7-492c-87b1-d1d65f97580c")
+			(uuid "7bc9cef4-37c7-492c-87b1-d1d65f97580e")
 		)
 		(pin "15"
-			(uuid "872782b4-65d8-4687-bef4-c036ed4f799f")
+			(uuid "872782b4-65d8-4687-bef4-c036ed4f79a1")
 		)
 		(pin "17"
-			(uuid "2745a916-24c0-42f7-b21b-a24c3a286bff")
+			(uuid "2745a916-24c0-42f7-b21b-a24c3a286c01")
 		)
 		(pin "12"
-			(uuid "9d668173-ff08-4b20-92f4-d93f3f3e7ba5")
+			(uuid "9d668173-ff08-4b20-92f4-d93f3f3e7ba7")
 		)
 		(pin "13"
-			(uuid "68ff5dbb-031c-4a53-97c6-f454b8370300")
+			(uuid "68ff5dbb-031c-4a53-97c6-f454b8370302")
 		)
 		(pin "11"
-			(uuid "a0e455f3-fef9-4fa4-b8d9-fea86be470d9")
+			(uuid "a0e455f3-fef9-4fa4-b8d9-fea86be470db")
 		)
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_CH_SW")
+					(reference "U_CH_SW1")
 					(unit 4)
 				)
 			)
@@ -30526,7 +30526,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "462c801c-c898-4081-8e62-1375fa23b308")
-		(property "Reference" "R_VBK_T"
+		(property "Reference" "R_VBK_T1"
 			(at 419.1 168.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30546,7 +30546,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 419.1 177.038 90)
 			(hide yes)
 			(show_name no)
@@ -30588,7 +30588,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_VBK_T")
+					(reference "R_VBK_T1")
 					(unit 1)
 				)
 			)
@@ -30683,7 +30683,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47106c49-11ba-465c-8caa-2a92c3fa3535")
-		(property "Reference" "R_NTC"
+		(property "Reference" "R_NTC1"
 			(at 553.974 405.638 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30703,7 +30703,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 553.72 413.258 90)
 			(hide yes)
 			(show_name no)
@@ -30745,7 +30745,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_NTC")
+					(reference "R_NTC1")
 					(unit 1)
 				)
 			)
@@ -30763,7 +30763,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4778a2c4-146e-4a09-aa1d-157b422f8ccb")
-		(property "Reference" "J_SWD"
+		(property "Reference" "J_SWD1"
 			(at 309.245 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30783,7 +30783,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 			(at 308.61 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -30831,7 +30831,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "J_SWD")
+					(reference "J_SWD1")
 					(unit 1)
 				)
 			)
@@ -30871,7 +30871,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_DPDT_Schrack-RT2-FormC_RM5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 39.37 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -30948,7 +30948,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 44.45 243.078 90)
 			(hide yes)
 			(show_name no)
@@ -31027,7 +31027,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 157.48 351.4852 0)
 			(hide yes)
 			(show_name no)
@@ -31106,7 +31106,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 617.22 375.158 90)
 			(hide yes)
 			(show_name no)
@@ -31185,7 +31185,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 63.5 251.7648 0)
 			(hide yes)
 			(show_name no)
@@ -31639,7 +31639,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4d4c899f-bd4e-4679-aae1-1d55e2799085")
-		(property "Reference" "NT_ISNSN"
+		(property "Reference" "NT_ISNSN1"
 			(at 247.65 345.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31659,7 +31659,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
 			(at 247.65 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -31701,7 +31701,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "NT_ISNSN")
+					(reference "NT_ISNSN1")
 					(unit 1)
 				)
 			)
@@ -31718,7 +31718,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f8ed7fd-581a-47ee-ac63-2c3cd3bcc335")
-		(property "Reference" "R_3ohm"
+		(property "Reference" "R_3ohm4"
 			(at 139.7 350.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31740,7 +31740,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 139.7 348.742 90)
 			(hide yes)
 			(show_name no)
@@ -31782,7 +31782,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_3ohm")
+					(reference "R_3ohm4")
 					(unit 1)
 				)
 			)
@@ -31799,7 +31799,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f9fa2d7-1ede-46cf-a5e3-063ee70ed83b")
-		(property "Reference" "R_FBB"
+		(property "Reference" "R_FBB1"
 			(at 78.232 392.176 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31819,7 +31819,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 75.438 393.7 90)
 			(hide yes)
 			(show_name no)
@@ -31861,7 +31861,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_FBB")
+					(reference "R_FBB1")
 					(unit 1)
 				)
 			)
@@ -31878,7 +31878,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "506fdc35-7c97-4f98-a91e-e6040abb4d9d")
-		(property "Reference" "C_VCC"
+		(property "Reference" "C_VCC1"
 			(at 177.292 361.442 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31940,7 +31940,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_VCC")
+					(reference "C_VCC1")
 					(unit 1)
 				)
 			)
@@ -31958,7 +31958,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5148c96c-98d2-40d6-bde3-20231b69d896")
-		(property "Reference" "R_TRIG_RO"
+		(property "Reference" "R_TRIG_RO1"
 			(at 574.04 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31980,7 +31980,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 569.722 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -32022,7 +32022,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_TRIG_RO")
+					(reference "R_TRIG_RO1")
 					(unit 1)
 				)
 			)
@@ -32039,7 +32039,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "529b03b6-9493-4ad4-8bab-1e588ff23cf4")
-		(property "Reference" "LED_BANK"
+		(property "Reference" "LED_BANK1"
 			(at 722.63 86.868 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32059,7 +32059,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 722.63 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -32112,7 +32112,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "LED_BANK")
+					(reference "LED_BANK1")
 					(unit 1)
 				)
 			)
@@ -32129,7 +32129,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53341cf9-14a4-4b9a-ab28-ee858952b210")
-		(property "Reference" "TP_BANK"
+		(property "Reference" "TP_BANK1"
 			(at 274.828 136.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32151,7 +32151,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 262.89 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -32190,7 +32190,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "TP_BANK")
+					(reference "TP_BANK1")
 					(unit 1)
 				)
 			)
@@ -32227,7 +32227,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 690.118 320.04 90)
 			(hide yes)
 			(show_name no)
@@ -32286,7 +32286,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5535cbe3-48e6-43da-a6ae-f30d15f9e2a1")
-		(property "Reference" "U_CH_SW"
+		(property "Reference" "U_CH_SW1"
 			(at 341.376 275.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32344,13 +32344,13 @@
 			)
 		)
 		(pin "7"
-			(uuid "46fcc393-64ae-4607-8008-92c565672a6c")
+			(uuid "46fcc393-64ae-4607-8008-92c565672a6d")
 		)
 		(pin "9"
-			(uuid "059df87c-af2b-471e-a14d-b13ce58dcca6")
+			(uuid "059df87c-af2b-471e-a14d-b13ce58dcca7")
 		)
 		(pin "19"
-			(uuid "df3e6a52-39e1-4a7e-881b-dd0ed915acf7")
+			(uuid "df3e6a52-39e1-4a7e-881b-dd0ed915acfa")
 		)
 		(pin "4"
 			(uuid "6059f609-c85e-423a-aa2c-3a97ce495444")
@@ -32362,51 +32362,51 @@
 			(uuid "c2687705-ddbc-475f-8356-45b816409983")
 		)
 		(pin "20"
-			(uuid "5b207e8c-8fcb-4a14-bbcc-0177b6d6b643")
+			(uuid "5b207e8c-8fcb-4a14-bbcc-0177b6d6b646")
 		)
 		(pin "5"
-			(uuid "b98a7afb-0ab1-4d3f-bad2-d73a7e7c14fe")
+			(uuid "b98a7afb-0ab1-4d3f-bad2-d73a7e7c1501")
 		)
 		(pin "18"
-			(uuid "8fe4f592-9906-4a20-bd07-025df742f1df")
+			(uuid "8fe4f592-9906-4a20-bd07-025df742f1e2")
 		)
 		(pin "10"
-			(uuid "15c538fd-5e4a-4235-b9df-1091c8e62d8e")
+			(uuid "15c538fd-5e4a-4235-b9df-1091c8e62d8f")
 		)
 		(pin "6"
-			(uuid "55cd9b80-4298-4398-a201-b1e9f19d8e3a")
+			(uuid "55cd9b80-4298-4398-a201-b1e9f19d8e3d")
 		)
 		(pin "16"
-			(uuid "ef95a816-9b92-4b80-b981-bd5c4e54b6d6")
+			(uuid "ef95a816-9b92-4b80-b981-bd5c4e54b6d9")
 		)
 		(pin "3"
 			(uuid "ed637873-0b1c-448b-8567-ff056eaf780f")
 		)
 		(pin "8"
-			(uuid "430d33d7-1fa3-4c20-9634-df9712b24962")
+			(uuid "430d33d7-1fa3-4c20-9634-df9712b24963")
 		)
 		(pin "14"
-			(uuid "7bc9cef4-37c7-492c-87b1-d1d65f97580c")
+			(uuid "7bc9cef4-37c7-492c-87b1-d1d65f97580f")
 		)
 		(pin "15"
-			(uuid "872782b4-65d8-4687-bef4-c036ed4f799f")
+			(uuid "872782b4-65d8-4687-bef4-c036ed4f79a2")
 		)
 		(pin "17"
-			(uuid "2745a916-24c0-42f7-b21b-a24c3a286bff")
+			(uuid "2745a916-24c0-42f7-b21b-a24c3a286c02")
 		)
 		(pin "12"
-			(uuid "9d668173-ff08-4b20-92f4-d93f3f3e7ba5")
+			(uuid "9d668173-ff08-4b20-92f4-d93f3f3e7ba8")
 		)
 		(pin "13"
-			(uuid "68ff5dbb-031c-4a53-97c6-f454b8370300")
+			(uuid "68ff5dbb-031c-4a53-97c6-f454b8370303")
 		)
 		(pin "11"
-			(uuid "a0e455f3-fef9-4fa4-b8d9-fea86be470d9")
+			(uuid "a0e455f3-fef9-4fa4-b8d9-fea86be470dc")
 		)
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_CH_SW")
+					(reference "U_CH_SW1")
 					(unit 1)
 				)
 			)
@@ -32445,7 +32445,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 240.9952 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -32583,7 +32583,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "58db5e9a-f117-4a08-ab28-cadf6f050deb")
-		(property "Reference" "TP_SS"
+		(property "Reference" "TP_SS1"
 			(at 89.662 377.19 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32606,7 +32606,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 93.98 372.11 0)
 			(hide yes)
 			(show_name no)
@@ -32645,7 +32645,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "TP_SS")
+					(reference "TP_SS1")
 					(unit 1)
 				)
 			)
@@ -32683,7 +32683,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 604.52 295.91 0)
 			(hide yes)
 			(show_name no)
@@ -32915,7 +32915,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5cb5e860-5b0e-4ed0-9192-2b2c7818b19a")
-		(property "Reference" "C_CAN_5V"
+		(property "Reference" "C_CAN_5V1"
 			(at 528.574 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32935,7 +32935,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 528.32 40.9448 0)
 			(hide yes)
 			(show_name no)
@@ -32977,7 +32977,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_CAN_5V")
+					(reference "C_CAN_5V1")
 					(unit 1)
 				)
 			)
@@ -33014,7 +33014,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 618.49 297.688 90)
 			(hide yes)
 			(show_name no)
@@ -33073,7 +33073,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d919b50-8e38-4478-ad0a-25361d9d9d58")
-		(property "Reference" "R_PULSE"
+		(property "Reference" "R_PULSE1"
 			(at 547.37 175.768 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33093,7 +33093,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Array_SIP4"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 547.37 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -33135,7 +33135,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_PULSE")
+					(reference "R_PULSE1")
 					(unit 1)
 				)
 			)
@@ -33152,7 +33152,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e621425-4328-47c7-8f93-28ebcdab6a66")
-		(property "Reference" "C_ADC_BANK"
+		(property "Reference" "C_ADC_BANK1"
 			(at 444.246 178.308 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33172,7 +33172,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 437.1848 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -33214,7 +33214,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_ADC_BANK")
+					(reference "C_ADC_BANK1")
 					(unit 1)
 				)
 			)
@@ -33475,7 +33475,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "60543f6b-62f9-4089-a6f1-43b98c7a2196")
-		(property "Reference" "LED_HB"
+		(property "Reference" "LED_HB1"
 			(at 722.63 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33495,7 +33495,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 722.63 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -33548,7 +33548,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "LED_HB")
+					(reference "LED_HB1")
 					(unit 1)
 				)
 			)
@@ -33565,7 +33565,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "60ab09fb-6be7-48e5-8e2c-f1eaaffe8150")
-		(property "Reference" "R_FBT_5V"
+		(property "Reference" "R_FBT_5V1"
 			(at 119.634 81.534 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33585,7 +33585,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 119.38 85.598 90)
 			(hide yes)
 			(show_name no)
@@ -33627,7 +33627,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_FBT_5V")
+					(reference "R_FBT_5V1")
 					(unit 1)
 				)
 			)
@@ -33801,7 +33801,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62a75f99-5d77-4465-93a2-1460ea5c4024")
-		(property "Reference" "TP_COMP"
+		(property "Reference" "TP_COMP1"
 			(at 88.138 382.778 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33824,7 +33824,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 92.71 383.54 0)
 			(hide yes)
 			(show_name no)
@@ -33863,7 +33863,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "TP_COMP")
+					(reference "TP_COMP1")
 					(unit 1)
 				)
 			)
@@ -33979,7 +33979,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 139.7 353.822 90)
 			(hide yes)
 			(show_name no)
@@ -34039,7 +34039,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63c05817-c498-4ba1-ad23-33061ea1a550")
-		(property "Reference" "U_AND"
+		(property "Reference" "U_AND1"
 			(at 568.96 157.4098 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34059,7 +34059,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 			(at 557.53 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -34110,7 +34110,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_AND")
+					(reference "U_AND1")
 					(unit 1)
 				)
 			)
@@ -34228,7 +34228,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 143.51 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -34284,7 +34284,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65de3451-45b0-4367-830a-917a343cbcef")
-		(property "Reference" "R_10CSB"
+		(property "Reference" "R_10CSB1"
 			(at 161.29 329.184 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34304,7 +34304,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 333.248 90)
 			(hide yes)
 			(show_name no)
@@ -34346,7 +34346,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_10CSB")
+					(reference "R_10CSB1")
 					(unit 1)
 				)
 			)
@@ -34383,7 +34383,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_ACDC:Converter_ACDC_Murata_BAC05SxxDC_THT"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 322.58 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -34540,7 +34540,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 63.5 240.3348 0)
 			(hide yes)
 			(show_name no)
@@ -34619,7 +34619,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 734.06 100.838 90)
 			(hide yes)
 			(show_name no)
@@ -34761,7 +34761,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c502932-42ae-4a5d-8558-5dda3ac58c60")
-		(property "Reference" "NT_ISNSP"
+		(property "Reference" "NT_ISNSP1"
 			(at 247.65 337.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34781,7 +34781,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
 			(at 247.65 342.9 0)
 			(hide yes)
 			(show_name no)
@@ -34823,7 +34823,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "NT_ISNSP")
+					(reference "NT_ISNSP1")
 					(unit 1)
 				)
 			)
@@ -34840,7 +34840,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e09ec8f-cb23-4476-82e2-69bd5f2231a0")
-		(property "Reference" "C_VREF"
+		(property "Reference" "C_VREF1"
 			(at 392.43 54.864 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34860,7 +34860,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_ACDC:Converter_ACDC_Murata_BAC05SxxDC_THT"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 392.43 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -34902,7 +34902,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_VREF")
+					(reference "C_VREF1")
 					(unit 1)
 				)
 			)
@@ -34998,7 +34998,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e3073f7-8696-4866-a63f-77fe64bbe1ba")
-		(property "Reference" "Rcfg"
+		(property "Reference" "Rcfg1"
 			(at 52.07 360.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35018,7 +35018,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 52.07 362.458 90)
 			(hide yes)
 			(show_name no)
@@ -35060,7 +35060,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "Rcfg")
+					(reference "Rcfg1")
 					(unit 1)
 				)
 			)
@@ -35233,7 +35233,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6fa4f942-ec8d-495c-9b71-9a58d43ba265")
-		(property "Reference" "R_Rt"
+		(property "Reference" "R_Rt1"
 			(at 52.07 372.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35253,7 +35253,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 52.07 373.888 90)
 			(hide yes)
 			(show_name no)
@@ -35295,7 +35295,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_Rt")
+					(reference "R_Rt1")
 					(unit 1)
 				)
 			)
@@ -35412,7 +35412,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 362.712 283.21 90)
 			(hide yes)
 			(show_name no)
@@ -35549,7 +35549,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75322566-dd67-4419-822c-9fbd7fbc9cc2")
-		(property "Reference" "Q_REV"
+		(property "Reference" "Q_REV1"
 			(at 166.37 232.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35569,7 +35569,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_SMD:TO-263-2"
 			(at 163.83 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -35614,7 +35614,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "Q_REV")
+					(reference "Q_REV1")
 					(unit 1)
 				)
 			)
@@ -35730,7 +35730,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 603.25 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -35764,22 +35764,22 @@
 			)
 		)
 		(pin "5"
-			(uuid "d2a90341-a659-4578-ae54-ab169368dc3d")
+			(uuid "d2a90341-a659-4578-ae54-ab169368dc3e")
 		)
 		(pin "1"
 			(uuid "f5b8ecad-d2bb-428f-ab89-7c1704293258")
 		)
 		(pin "8"
-			(uuid "30963968-545b-4511-92d7-a592726e7990")
+			(uuid "30963968-545b-4511-92d7-a592726e7991")
 		)
 		(pin "4"
-			(uuid "b3518918-8f7e-4b17-8a3c-bf13b5470e49")
+			(uuid "b3518918-8f7e-4b17-8a3c-bf13b5470e4a")
 		)
 		(pin "7"
-			(uuid "1f993251-17bd-4319-884e-590b8f817bb1")
+			(uuid "1f993251-17bd-4319-884e-590b8f817bb2")
 		)
 		(pin "6"
-			(uuid "f6daad67-8c7c-4e9d-aca6-7fa91bfb660c")
+			(uuid "f6daad67-8c7c-4e9d-aca6-7fa91bfb660d")
 		)
 		(pin "2"
 			(uuid "d6087aa9-92e2-4433-ba51-3af67eaadd72")
@@ -35986,7 +35986,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 553.72 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -36020,22 +36020,22 @@
 			)
 		)
 		(pin "5"
-			(uuid "d2a90341-a659-4578-ae54-ab169368dc3d")
+			(uuid "d2a90341-a659-4578-ae54-ab169368dc3f")
 		)
 		(pin "1"
 			(uuid "a7064fb0-2e4a-4090-b176-365e1b401301")
 		)
 		(pin "8"
-			(uuid "30963968-545b-4511-92d7-a592726e7990")
+			(uuid "30963968-545b-4511-92d7-a592726e7992")
 		)
 		(pin "4"
-			(uuid "b3518918-8f7e-4b17-8a3c-bf13b5470e49")
+			(uuid "b3518918-8f7e-4b17-8a3c-bf13b5470e4b")
 		)
 		(pin "7"
-			(uuid "1f993251-17bd-4319-884e-590b8f817bb1")
+			(uuid "1f993251-17bd-4319-884e-590b8f817bb3")
 		)
 		(pin "6"
-			(uuid "f6daad67-8c7c-4e9d-aca6-7fa91bfb660c")
+			(uuid "f6daad67-8c7c-4e9d-aca6-7fa91bfb660e")
 		)
 		(pin "2"
 			(uuid "49666512-d91a-4ed3-8c55-a07c0772261f")
@@ -36239,7 +36239,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 734.06 91.948 90)
 			(hide yes)
 			(show_name no)
@@ -36298,7 +36298,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ac8d80c-a61e-4346-9df4-0f1a0029bb03")
-		(property "Reference" "Y_MCU"
+		(property "Reference" "Y_MCU1"
 			(at 369.57 72.644 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36320,7 +36320,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
 			(at 373.38 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -36390,7 +36390,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "Y_MCU")
+					(reference "Y_MCU1")
 					(unit 1)
 				)
 			)
@@ -36507,7 +36507,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_DPDT_Schrack-RT2-FormC_RM5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 675.64 335.28 0)
 			(hide yes)
 			(show_name no)
@@ -36726,7 +36726,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c784bd2-fa61-4629-882e-f414368e3039")
-		(property "Reference" "C_VIN_HF"
+		(property "Reference" "C_VIN_HF1"
 			(at 83.312 342.138 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36748,7 +36748,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 81.28 342.9 0)
 			(hide yes)
 			(show_name no)
@@ -36790,7 +36790,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_VIN_HF")
+					(reference "C_VIN_HF1")
 					(unit 1)
 				)
 			)
@@ -36807,7 +36807,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7cc5a1c6-eab2-4d78-8bc9-4e45edc1398b")
-		(property "Reference" "C_NRST"
+		(property "Reference" "C_NRST1"
 			(at 392.43 64.516 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36827,7 +36827,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 392.43 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -36869,7 +36869,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_NRST")
+					(reference "C_NRST1")
 					(unit 1)
 				)
 			)
@@ -36908,7 +36908,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 498.8052 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -36990,7 +36990,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 409.702 283.21 90)
 			(hide yes)
 			(show_name no)
@@ -37148,7 +37148,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 734.06 127.508 90)
 			(hide yes)
 			(show_name no)
@@ -37443,7 +37443,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89227ee5-5f58-4a9f-b6e0-ed3dac95768f")
-		(property "Reference" "C_TRIG_5V"
+		(property "Reference" "C_TRIG_5V1"
 			(at 605.536 108.204 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37463,7 +37463,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 605.79 109.5248 0)
 			(hide yes)
 			(show_name no)
@@ -37505,7 +37505,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_TRIG_5V")
+					(reference "C_TRIG_5V1")
 					(unit 1)
 				)
 			)
@@ -37522,7 +37522,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89404ff7-a899-4e19-bb0a-6e47ec1dc34d")
-		(property "Reference" "TP_IMON"
+		(property "Reference" "TP_IMON1"
 			(at 94.742 348.996 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37545,7 +37545,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 99.06 353.06 0)
 			(hide yes)
 			(show_name no)
@@ -37584,7 +37584,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "TP_IMON")
+					(reference "TP_IMON1")
 					(unit 1)
 				)
 			)
@@ -37602,7 +37602,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "89ea3d03-0a80-4898-b84e-5eea76296f0d")
-		(property "Reference" "NT_CSB"
+		(property "Reference" "NT_CSB1"
 			(at 247.65 360.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37622,7 +37622,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
 			(at 247.65 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -37664,7 +37664,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "NT_CSB")
+					(reference "NT_CSB1")
 					(unit 1)
 				)
 			)
@@ -37781,7 +37781,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 603.25 373.38 0)
 			(hide yes)
 			(show_name no)
@@ -37815,22 +37815,22 @@
 			)
 		)
 		(pin "5"
-			(uuid "d2a90341-a659-4578-ae54-ab169368dc3d")
+			(uuid "d2a90341-a659-4578-ae54-ab169368dc40")
 		)
 		(pin "1"
 			(uuid "60200113-e76f-4a55-ba8d-aafebdb650f5")
 		)
 		(pin "8"
-			(uuid "30963968-545b-4511-92d7-a592726e7990")
+			(uuid "30963968-545b-4511-92d7-a592726e7993")
 		)
 		(pin "4"
-			(uuid "b3518918-8f7e-4b17-8a3c-bf13b5470e49")
+			(uuid "b3518918-8f7e-4b17-8a3c-bf13b5470e4c")
 		)
 		(pin "7"
-			(uuid "1f993251-17bd-4319-884e-590b8f817bb1")
+			(uuid "1f993251-17bd-4319-884e-590b8f817bb4")
 		)
 		(pin "6"
-			(uuid "f6daad67-8c7c-4e9d-aca6-7fa91bfb660c")
+			(uuid "f6daad67-8c7c-4e9d-aca6-7fa91bfb660f")
 		)
 		(pin "2"
 			(uuid "9c8cda0e-576c-4577-a0f3-38e6434420f0")
@@ -37880,7 +37880,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 139.7 366.522 90)
 			(hide yes)
 			(show_name no)
@@ -37960,7 +37960,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 604.52 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -37994,22 +37994,22 @@
 			)
 		)
 		(pin "5"
-			(uuid "d2a90341-a659-4578-ae54-ab169368dc3d")
+			(uuid "d2a90341-a659-4578-ae54-ab169368dc41")
 		)
 		(pin "1"
 			(uuid "030d4520-0923-4a61-b916-a2743beaedc7")
 		)
 		(pin "8"
-			(uuid "30963968-545b-4511-92d7-a592726e7990")
+			(uuid "30963968-545b-4511-92d7-a592726e7994")
 		)
 		(pin "4"
-			(uuid "b3518918-8f7e-4b17-8a3c-bf13b5470e49")
+			(uuid "b3518918-8f7e-4b17-8a3c-bf13b5470e4d")
 		)
 		(pin "7"
-			(uuid "1f993251-17bd-4319-884e-590b8f817bb1")
+			(uuid "1f993251-17bd-4319-884e-590b8f817bb5")
 		)
 		(pin "6"
-			(uuid "f6daad67-8c7c-4e9d-aca6-7fa91bfb660c")
+			(uuid "f6daad67-8c7c-4e9d-aca6-7fa91bfb6610")
 		)
 		(pin "2"
 			(uuid "88da1a17-7de5-4850-8504-73026e1112a7")
@@ -38037,7 +38037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "90accfe8-10eb-4950-a191-0b050a0a8832")
-		(property "Reference" "CIN1_5V"
+		(property "Reference" "CIN1_5V1"
 			(at 58.42 41.656 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38057,7 +38057,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 62.23 46.0248 0)
 			(hide yes)
 			(show_name no)
@@ -38099,7 +38099,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "CIN1_5V")
+					(reference "CIN1_5V1")
 					(unit 1)
 				)
 			)
@@ -38485,7 +38485,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 383.54 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -38544,7 +38544,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "92d47212-e2a0-4993-82d9-9a2cf3d6cc8f")
-		(property "Reference" "R_VSET_T"
+		(property "Reference" "R_VSET_T1"
 			(at 364.49 240.284 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38564,7 +38564,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 364.49 244.348 90)
 			(hide yes)
 			(show_name no)
@@ -38606,7 +38606,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_VSET_T")
+					(reference "R_VSET_T1")
 					(unit 1)
 				)
 			)
@@ -38787,7 +38787,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "95159deb-149b-4a83-a83a-5d8c4aaeeed8")
-		(property "Reference" "NT_GND"
+		(property "Reference" "NT_GND1"
 			(at 243.84 325.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38807,7 +38807,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad2.0mm"
 			(at 243.84 330.2 0)
 			(hide yes)
 			(show_name no)
@@ -38849,7 +38849,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "NT_GND")
+					(reference "NT_GND1")
 					(unit 1)
 				)
 			)
@@ -39023,7 +39023,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "996c458d-f3ea-4372-8d84-714d0a861d6c")
-		(property "Reference" "LED_ERR"
+		(property "Reference" "LED_ERR1"
 			(at 722.63 122.174 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39043,7 +39043,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 722.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -39096,7 +39096,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "LED_ERR")
+					(reference "LED_ERR1")
 					(unit 1)
 				)
 			)
@@ -39195,7 +39195,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9a5d1daf-b8d5-4f10-9f36-d3664d56aa90")
-		(property "Reference" "Rslope"
+		(property "Reference" "Rslope1"
 			(at 52.07 365.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39215,7 +39215,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 52.07 367.538 90)
 			(hide yes)
 			(show_name no)
@@ -39257,7 +39257,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "Rslope")
+					(reference "Rslope1")
 					(unit 1)
 				)
 			)
@@ -39274,7 +39274,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b2db438-5b86-4e24-ab79-cbea1fe80228")
-		(property "Reference" "JP_CAN"
+		(property "Reference" "JP_CAN1"
 			(at 545.338 61.976 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39294,7 +39294,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 539.75 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -39336,7 +39336,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "JP_CAN")
+					(reference "JP_CAN1")
 					(unit 1)
 				)
 			)
@@ -39432,7 +39432,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9b409b6b-9b7c-4936-8b05-bacb635a8d31")
-		(property "Reference" "U_CH_AND"
+		(property "Reference" "U_CH_AND1"
 			(at 486.4017 297.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39452,7 +39452,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 486.41 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -39530,7 +39530,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_CH_AND")
+					(reference "U_CH_AND1")
 					(unit 3)
 				)
 			)
@@ -39705,7 +39705,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c7c80d4-85d5-4fce-82a2-e14aa2a89da9")
-		(property "Reference" "NT_CSA"
+		(property "Reference" "NT_CSA1"
 			(at 247.65 353.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39725,7 +39725,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
 			(at 247.65 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -39767,7 +39767,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "NT_CSA")
+					(reference "NT_CSA1")
 					(unit 1)
 				)
 			)
@@ -39784,7 +39784,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9cff4cbf-0b5f-4e73-b17d-a653d7bb6f14")
-		(property "Reference" "C_UV"
+		(property "Reference" "C_UV1"
 			(at 60.96 345.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39806,7 +39806,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 59.3852 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -39848,7 +39848,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_UV")
+					(reference "C_UV1")
 					(unit 1)
 				)
 			)
@@ -39866,7 +39866,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9dfa4b4c-009d-4beb-b59f-b83d64b883dc")
-		(property "Reference" "U_CAN"
+		(property "Reference" "U_CAN1"
 			(at 520.3033 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39949,7 +39949,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_CAN")
+					(reference "U_CAN1")
 					(unit 1)
 				)
 			)
@@ -40044,7 +40044,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a2855f87-eb85-45f1-8e32-9d8b87f643e1")
-		(property "Reference" "R_VIN_B"
+		(property "Reference" "R_VIN_B1"
 			(at 370.84 168.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40064,7 +40064,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 370.84 177.038 90)
 			(hide yes)
 			(show_name no)
@@ -40106,7 +40106,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_VIN_B")
+					(reference "R_VIN_B1")
 					(unit 1)
 				)
 			)
@@ -40146,7 +40146,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_DPDT_Schrack-RT2-FormC_RM5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 675.64 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -40279,7 +40279,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6ae18ab-23e4-4668-b1ad-9a1263095c53")
-		(property "Reference" "JP_TRG"
+		(property "Reference" "JP_TRG1"
 			(at 629.412 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40299,7 +40299,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 624.84 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -40341,7 +40341,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "JP_TRG")
+					(reference "JP_TRG1")
 					(unit 1)
 				)
 			)
@@ -40359,7 +40359,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a7201904-31ad-4f30-a960-fdb53ee49305")
-		(property "Reference" "R_VBK_B"
+		(property "Reference" "R_VBK_B1"
 			(at 430.53 168.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40379,7 +40379,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 430.53 177.038 90)
 			(hide yes)
 			(show_name no)
@@ -40421,7 +40421,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_VBK_B")
+					(reference "R_VBK_B1")
 					(unit 1)
 				)
 			)
@@ -40438,7 +40438,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a73521b4-b8a2-4340-b5af-1179b4698fc7")
-		(property "Reference" "C_ADC_VIN"
+		(property "Reference" "C_ADC_VIN1"
 			(at 382.27 179.578 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40458,7 +40458,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 376.2248 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -40500,7 +40500,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_ADC_VIN")
+					(reference "C_ADC_VIN1")
 					(unit 1)
 				)
 			)
@@ -40538,7 +40538,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOP50P640X120-39N"
+		(property "Footprint" "LM517701DCPR:SOP50P640X120-39N"
 			(at 129.54 435.28 0)
 			(hide yes)
 			(show_name no)
@@ -40771,7 +40771,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a75830ca-f00f-48df-9cd1-3dd0fe7a3849")
-		(property "Reference" "R_VIN_T"
+		(property "Reference" "R_VIN_T1"
 			(at 358.14 168.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40791,7 +40791,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 358.14 177.038 90)
 			(hide yes)
 			(show_name no)
@@ -40833,7 +40833,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_VIN_T")
+					(reference "R_VIN_T1")
 					(unit 1)
 				)
 			)
@@ -40851,7 +40851,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a7630abb-d671-41d1-b819-864eed9b22c8")
-		(property "Reference" "U_CH_SW"
+		(property "Reference" "U_CH_SW1"
 			(at 375.92 350.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40913,63 +40913,63 @@
 			(uuid "c93d5b65-7f47-401c-8b31-43c544a956d7")
 		)
 		(pin "19"
-			(uuid "df3e6a52-39e1-4a7e-881b-dd0ed915acf7")
+			(uuid "df3e6a52-39e1-4a7e-881b-dd0ed915acfb")
 		)
 		(pin "4"
-			(uuid "e3a1daeb-d673-4ed7-953f-21c4e164ecd7")
+			(uuid "e3a1daeb-d673-4ed7-953f-21c4e164ecda")
 		)
 		(pin "1"
-			(uuid "6c0489e7-c0f3-4f5c-b284-75f186f1cc6e")
+			(uuid "6c0489e7-c0f3-4f5c-b284-75f186f1cc71")
 		)
 		(pin "2"
-			(uuid "3c3eda6d-a08b-4c30-9697-2840443cd040")
+			(uuid "3c3eda6d-a08b-4c30-9697-2840443cd043")
 		)
 		(pin "20"
-			(uuid "5b207e8c-8fcb-4a14-bbcc-0177b6d6b643")
+			(uuid "5b207e8c-8fcb-4a14-bbcc-0177b6d6b647")
 		)
 		(pin "5"
-			(uuid "b98a7afb-0ab1-4d3f-bad2-d73a7e7c14fe")
+			(uuid "b98a7afb-0ab1-4d3f-bad2-d73a7e7c1502")
 		)
 		(pin "18"
-			(uuid "8fe4f592-9906-4a20-bd07-025df742f1df")
+			(uuid "8fe4f592-9906-4a20-bd07-025df742f1e3")
 		)
 		(pin "10"
 			(uuid "a792c838-d640-48c2-866e-05ef66974c83")
 		)
 		(pin "6"
-			(uuid "55cd9b80-4298-4398-a201-b1e9f19d8e3a")
+			(uuid "55cd9b80-4298-4398-a201-b1e9f19d8e3e")
 		)
 		(pin "16"
-			(uuid "ef95a816-9b92-4b80-b981-bd5c4e54b6d6")
+			(uuid "ef95a816-9b92-4b80-b981-bd5c4e54b6da")
 		)
 		(pin "3"
-			(uuid "30c4d35a-4d82-4a63-929e-f9fa0a2f5c13")
+			(uuid "30c4d35a-4d82-4a63-929e-f9fa0a2f5c16")
 		)
 		(pin "8"
 			(uuid "ea1fda3b-7006-4bcc-8e7f-54b597daefbc")
 		)
 		(pin "14"
-			(uuid "7bc9cef4-37c7-492c-87b1-d1d65f97580c")
+			(uuid "7bc9cef4-37c7-492c-87b1-d1d65f975810")
 		)
 		(pin "15"
-			(uuid "872782b4-65d8-4687-bef4-c036ed4f799f")
+			(uuid "872782b4-65d8-4687-bef4-c036ed4f79a3")
 		)
 		(pin "17"
-			(uuid "2745a916-24c0-42f7-b21b-a24c3a286bff")
+			(uuid "2745a916-24c0-42f7-b21b-a24c3a286c03")
 		)
 		(pin "12"
-			(uuid "9d668173-ff08-4b20-92f4-d93f3f3e7ba5")
+			(uuid "9d668173-ff08-4b20-92f4-d93f3f3e7ba9")
 		)
 		(pin "13"
-			(uuid "68ff5dbb-031c-4a53-97c6-f454b8370300")
+			(uuid "68ff5dbb-031c-4a53-97c6-f454b8370304")
 		)
 		(pin "11"
-			(uuid "a0e455f3-fef9-4fa4-b8d9-fea86be470d9")
+			(uuid "a0e455f3-fef9-4fa4-b8d9-fea86be470dd")
 		)
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_CH_SW")
+					(reference "U_CH_SW1")
 					(unit 5)
 				)
 			)
@@ -41241,7 +41241,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 618.49 260.858 90)
 			(hide yes)
 			(show_name no)
@@ -41379,7 +41379,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ac8e8193-bced-450a-87bb-f03ee48c3bd4")
-		(property "Reference" "CIN2_5V"
+		(property "Reference" "CIN2_5V1"
 			(at 58.42 56.896 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41399,7 +41399,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 62.23 52.3748 0)
 			(hide yes)
 			(show_name no)
@@ -41441,7 +41441,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "CIN2_5V")
+					(reference "CIN2_5V1")
 					(unit 1)
 				)
 			)
@@ -41557,7 +41557,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 782.32 318.4652 0)
 			(hide yes)
 			(show_name no)
@@ -41693,7 +41693,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b16a203c-9ea4-46f6-ac8a-9b9975a096b2")
-		(property "Reference" "Ccomp"
+		(property "Reference" "Ccomp1"
 			(at 71.628 382.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41713,7 +41713,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 71.12 382.5748 0)
 			(hide yes)
 			(show_name no)
@@ -41755,7 +41755,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "Ccomp")
+					(reference "Ccomp1")
 					(unit 1)
 				)
 			)
@@ -41948,7 +41948,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_ACDC:Converter_ACDC_Murata_BAC05SxxDC_THT"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 322.58 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -42027,7 +42027,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 565.4548 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -42086,7 +42086,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b70e6704-c21d-483b-b5a8-79ae4d40dbe3")
-		(property "Reference" "C_RS_5V"
+		(property "Reference" "C_RS_5V1"
 			(at 613.156 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42106,7 +42106,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 613.41 39.6748 0)
 			(hide yes)
 			(show_name no)
@@ -42148,7 +42148,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_RS_5V")
+					(reference "C_RS_5V1")
 					(unit 1)
 				)
 			)
@@ -42185,7 +42185,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 629.92 51.562 90)
 			(hide yes)
 			(show_name no)
@@ -42244,7 +42244,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7ff9520-7de7-4fd2-8afc-66ab175c9601")
-		(property "Reference" "U_CH_AND"
+		(property "Reference" "U_CH_AND1"
 			(at 476.758 331.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42266,7 +42266,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 483.87 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -42300,10 +42300,10 @@
 			)
 		)
 		(pin "8"
-			(uuid "fbfa7f50-0534-4ee2-bb03-83391bbba796")
+			(uuid "fbfa7f50-0534-4ee2-bb03-83391bbba797")
 		)
 		(pin "6"
-			(uuid "6e0a5760-99e6-4331-92d7-d65ec192fdb4")
+			(uuid "6e0a5760-99e6-4331-92d7-d65ec192fdb5")
 		)
 		(pin "2"
 			(uuid "40c8da8d-65a9-4777-ab8c-809e530982f7")
@@ -42312,10 +42312,10 @@
 			(uuid "c9267526-bb23-4608-9aa0-8ccb0761fcbc")
 		)
 		(pin "9"
-			(uuid "8420952e-499d-428c-83ae-15f618f5f172")
+			(uuid "8420952e-499d-428c-83ae-15f618f5f173")
 		)
 		(pin "7"
-			(uuid "4542bddc-e60c-4923-97fd-732d10121c9a")
+			(uuid "4542bddc-e60c-4923-97fd-732d10121c9b")
 		)
 		(pin "12"
 			(uuid "912d39f5-249c-45ab-8df0-79732663ac5b")
@@ -42324,19 +42324,19 @@
 			(uuid "78e754de-ce1a-418b-ba9d-6fcba52a6b90")
 		)
 		(pin "5"
-			(uuid "e9d6e040-38c1-4149-95b9-49e932079677")
+			(uuid "e9d6e040-38c1-4149-95b9-49e932079678")
 		)
 		(pin "10"
-			(uuid "717e2575-9522-445e-b854-602355b074bc")
+			(uuid "717e2575-9522-445e-b854-602355b074bd")
 		)
 		(pin "11"
 			(uuid "fa395a54-ca9a-44b0-94f6-53b87014e6e2")
 		)
 		(pin "4"
-			(uuid "a1ee4e18-d6fb-4440-9501-34c10d093179")
+			(uuid "a1ee4e18-d6fb-4440-9501-34c10d09317a")
 		)
 		(pin "14"
-			(uuid "5dc2d7ce-fe4d-4988-85a4-a63937779f42")
+			(uuid "5dc2d7ce-fe4d-4988-85a4-a63937779f43")
 		)
 		(pin "1"
 			(uuid "1c5a92ec-731f-4ae0-aebd-bcf1f2110976")
@@ -42344,7 +42344,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_CH_AND")
+					(reference "U_CH_AND1")
 					(unit 5)
 				)
 			)
@@ -42620,7 +42620,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 50.038 346.71 90)
 			(hide yes)
 			(show_name no)
@@ -42679,7 +42679,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ba9bf6ab-9950-455e-85a2-6788544bf901")
-		(property "Reference" "R_FBT"
+		(property "Reference" "R_FBT1"
 			(at 52.07 386.334 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42699,7 +42699,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 52.07 390.398 90)
 			(hide yes)
 			(show_name no)
@@ -42741,7 +42741,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_FBT")
+					(reference "R_FBT1")
 					(unit 1)
 				)
 			)
@@ -42758,7 +42758,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb0c1038-5e3a-48de-9acc-24a7eb763654")
-		(property "Reference" "C_PULSE"
+		(property "Reference" "C_PULSE1"
 			(at 533.146 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42780,7 +42780,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Converter_ACDC:Converter_ACDC_Murata_BAC05SxxDC_THT"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 530.86 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -42822,7 +42822,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_PULSE")
+					(reference "C_PULSE1")
 					(unit 1)
 				)
 			)
@@ -42941,7 +42941,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 409.702 327.66 90)
 			(hide yes)
 			(show_name no)
@@ -43000,7 +43000,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bf2b2102-0d2b-483e-8b62-f75d231cd88b")
-		(property "Reference" "LED_FLASH"
+		(property "Reference" "LED_FLASH1"
 			(at 722.63 95.504 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43020,7 +43020,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 722.63 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -43073,7 +43073,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "LED_FLASH")
+					(reference "LED_FLASH1")
 					(unit 1)
 				)
 			)
@@ -43110,7 +43110,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_ACDC:Converter_ACDC_Murata_BAC05SxxDC_THT"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 322.58 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -43169,7 +43169,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c0bd7a61-89c7-44e5-ac88-8e252ecc7670")
-		(property "Reference" "C_NTC_LED"
+		(property "Reference" "C_NTC_LED1"
 			(at 606.044 419.354 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43189,7 +43189,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 599.1352 424.18 0)
 			(hide yes)
 			(show_name no)
@@ -43231,7 +43231,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_NTC_LED")
+					(reference "C_NTC_LED1")
 					(unit 1)
 				)
 			)
@@ -43248,7 +43248,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c0dd926e-b5fe-4491-8e48-4180011b33e7")
-		(property "Reference" "Rimon"
+		(property "Reference" "Rimon1"
 			(at 85.09 353.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43270,7 +43270,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 85.09 351.282 90)
 			(hide yes)
 			(show_name no)
@@ -43312,7 +43312,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "Rimon")
+					(reference "Rimon1")
 					(unit 1)
 				)
 			)
@@ -43329,7 +43329,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c150d70d-a32d-4bf0-b190-0d3c4e6cfdd4")
-		(property "Reference" "COUT2_5V"
+		(property "Reference" "COUT2_5V1"
 			(at 135.89 73.406 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43349,7 +43349,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 139.7 68.8848 0)
 			(hide yes)
 			(show_name no)
@@ -43391,7 +43391,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "COUT2_5V")
+					(reference "COUT2_5V1")
 					(unit 1)
 				)
 			)
@@ -43487,7 +43487,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4a957bd-4833-4555-a19b-541623a0b174")
-		(property "Reference" "R_FBB_5V"
+		(property "Reference" "R_FBB_5V1"
 			(at 119.38 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43507,7 +43507,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 119.38 90.678 90)
 			(hide yes)
 			(show_name no)
@@ -43549,7 +43549,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_FBB_5V")
+					(reference "R_FBB_5V1")
 					(unit 1)
 				)
 			)
@@ -44146,7 +44146,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 216.2048 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -44388,7 +44388,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 480.06 351.4852 0)
 			(hide yes)
 			(show_name no)
@@ -44546,7 +44546,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 617.22 335.788 90)
 			(hide yes)
 			(show_name no)
@@ -45004,7 +45004,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_ACDC:Converter_ACDC_Murata_BAC05SxxDC_THT"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 322.58 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -45063,7 +45063,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d2df66ad-df0b-40a4-ac05-77cdb3bfe281")
-		(property "Reference" "CAC_5V"
+		(property "Reference" "CAC_5V1"
 			(at 104.14 79.502 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45083,7 +45083,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 107.95 75.2348 0)
 			(hide yes)
 			(show_name no)
@@ -45125,7 +45125,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "CAC_5V")
+					(reference "CAC_5V1")
 					(unit 1)
 				)
 			)
@@ -45241,7 +45241,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 782.32 290.5252 0)
 			(hide yes)
 			(show_name no)
@@ -45320,7 +45320,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 782.32 304.4952 0)
 			(hide yes)
 			(show_name no)
@@ -45380,7 +45380,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d4ca069b-2d91-44a0-81ae-066d28df564c")
-		(property "Reference" "U_CH_AND"
+		(property "Reference" "U_CH_AND1"
 			(at 486.4017 281.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45400,7 +45400,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 486.41 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -45434,10 +45434,10 @@
 			)
 		)
 		(pin "8"
-			(uuid "fbfa7f50-0534-4ee2-bb03-83391bbba796")
+			(uuid "fbfa7f50-0534-4ee2-bb03-83391bbba798")
 		)
 		(pin "6"
-			(uuid "6e0a5760-99e6-4331-92d7-d65ec192fdb4")
+			(uuid "6e0a5760-99e6-4331-92d7-d65ec192fdb6")
 		)
 		(pin "2"
 			(uuid "eb8f86b2-bc1c-4b0e-bae7-bb70a4642bd7")
@@ -45446,31 +45446,31 @@
 			(uuid "b3752cfc-72cd-493d-a8ff-eb6469a548d2")
 		)
 		(pin "9"
-			(uuid "8420952e-499d-428c-83ae-15f618f5f172")
+			(uuid "8420952e-499d-428c-83ae-15f618f5f174")
 		)
 		(pin "7"
-			(uuid "4542bddc-e60c-4923-97fd-732d10121c9a")
+			(uuid "4542bddc-e60c-4923-97fd-732d10121c9c")
 		)
 		(pin "12"
-			(uuid "69f8e9f3-e251-4b77-98e9-bbb930992ce3")
+			(uuid "69f8e9f3-e251-4b77-98e9-bbb930992ce4")
 		)
 		(pin "13"
-			(uuid "c2f490df-bd7e-4c7f-9536-1812276b323a")
+			(uuid "c2f490df-bd7e-4c7f-9536-1812276b323b")
 		)
 		(pin "5"
-			(uuid "e9d6e040-38c1-4149-95b9-49e932079677")
+			(uuid "e9d6e040-38c1-4149-95b9-49e932079679")
 		)
 		(pin "10"
-			(uuid "717e2575-9522-445e-b854-602355b074bc")
+			(uuid "717e2575-9522-445e-b854-602355b074be")
 		)
 		(pin "11"
-			(uuid "e7db3753-4060-4906-b5a4-00cf7711aa82")
+			(uuid "e7db3753-4060-4906-b5a4-00cf7711aa83")
 		)
 		(pin "4"
-			(uuid "a1ee4e18-d6fb-4440-9501-34c10d093179")
+			(uuid "a1ee4e18-d6fb-4440-9501-34c10d09317b")
 		)
 		(pin "14"
-			(uuid "5dc2d7ce-fe4d-4988-85a4-a63937779f42")
+			(uuid "5dc2d7ce-fe4d-4988-85a4-a63937779f44")
 		)
 		(pin "1"
 			(uuid "17f1be48-cb5e-4ab4-bc4f-71bb2b387692")
@@ -45478,7 +45478,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_CH_AND")
+					(reference "U_CH_AND1")
 					(unit 2)
 				)
 			)
@@ -45574,7 +45574,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d54f44f6-3d0f-42d8-a611-386caa963843")
-		(property "Reference" "COUT1_5V"
+		(property "Reference" "COUT1_5V1"
 			(at 135.89 56.388 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45594,7 +45594,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 139.7 61.2648 0)
 			(hide yes)
 			(show_name no)
@@ -45636,7 +45636,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "COUT1_5V")
+					(reference "COUT1_5V1")
 					(unit 1)
 				)
 			)
@@ -45654,7 +45654,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d803b6a4-b292-4316-9bb8-27358c862c80")
-		(property "Reference" "U_CH_AND"
+		(property "Reference" "U_CH_AND1"
 			(at 486.4017 312.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45674,7 +45674,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 486.41 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -45708,51 +45708,51 @@
 			)
 		)
 		(pin "8"
-			(uuid "fbfa7f50-0534-4ee2-bb03-83391bbba796")
+			(uuid "fbfa7f50-0534-4ee2-bb03-83391bbba799")
 		)
 		(pin "6"
-			(uuid "6e0a5760-99e6-4331-92d7-d65ec192fdb4")
+			(uuid "6e0a5760-99e6-4331-92d7-d65ec192fdb7")
 		)
 		(pin "2"
-			(uuid "40c8da8d-65a9-4777-ab8c-809e530982f7")
+			(uuid "40c8da8d-65a9-4777-ab8c-809e530982f8")
 		)
 		(pin "3"
-			(uuid "c9267526-bb23-4608-9aa0-8ccb0761fcbc")
+			(uuid "c9267526-bb23-4608-9aa0-8ccb0761fcbd")
 		)
 		(pin "9"
-			(uuid "8420952e-499d-428c-83ae-15f618f5f172")
+			(uuid "8420952e-499d-428c-83ae-15f618f5f175")
 		)
 		(pin "7"
-			(uuid "4542bddc-e60c-4923-97fd-732d10121c9a")
+			(uuid "4542bddc-e60c-4923-97fd-732d10121c9d")
 		)
 		(pin "12"
-			(uuid "69f8e9f3-e251-4b77-98e9-bbb930992ce3")
+			(uuid "69f8e9f3-e251-4b77-98e9-bbb930992ce5")
 		)
 		(pin "13"
-			(uuid "c2f490df-bd7e-4c7f-9536-1812276b323a")
+			(uuid "c2f490df-bd7e-4c7f-9536-1812276b323c")
 		)
 		(pin "5"
-			(uuid "e9d6e040-38c1-4149-95b9-49e932079677")
+			(uuid "e9d6e040-38c1-4149-95b9-49e93207967a")
 		)
 		(pin "10"
-			(uuid "717e2575-9522-445e-b854-602355b074bc")
+			(uuid "717e2575-9522-445e-b854-602355b074bf")
 		)
 		(pin "11"
-			(uuid "e7db3753-4060-4906-b5a4-00cf7711aa82")
+			(uuid "e7db3753-4060-4906-b5a4-00cf7711aa84")
 		)
 		(pin "4"
-			(uuid "a1ee4e18-d6fb-4440-9501-34c10d093179")
+			(uuid "a1ee4e18-d6fb-4440-9501-34c10d09317c")
 		)
 		(pin "14"
-			(uuid "5dc2d7ce-fe4d-4988-85a4-a63937779f42")
+			(uuid "5dc2d7ce-fe4d-4988-85a4-a63937779f45")
 		)
 		(pin "1"
-			(uuid "1c5a92ec-731f-4ae0-aebd-bcf1f2110976")
+			(uuid "1c5a92ec-731f-4ae0-aebd-bcf1f2110977")
 		)
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_CH_AND")
+					(reference "U_CH_AND1")
 					(unit 4)
 				)
 			)
@@ -45848,7 +45848,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "da232180-f15a-4848-a26e-158c92b0e572")
-		(property "Reference" "LED_ACT"
+		(property "Reference" "LED_ACT1"
 			(at 722.63 113.538 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45868,7 +45868,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 722.63 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -45921,7 +45921,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "LED_ACT")
+					(reference "LED_ACT1")
 					(unit 1)
 				)
 			)
@@ -46018,7 +46018,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db638493-2d90-40fd-87d6-5b6558f9c0b0")
-		(property "Reference" "J_LED_OUT"
+		(property "Reference" "J_LED_OUT1"
 			(at 795.02 355.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46040,7 +46040,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0815_1x08_P3.00mm_Vertical"
 			(at 792.48 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -46100,7 +46100,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "J_LED_OUT")
+					(reference "J_LED_OUT1")
 					(unit 1)
 				)
 			)
@@ -46216,7 +46216,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 157.48 371.8052 0)
 			(hide yes)
 			(show_name no)
@@ -46276,7 +46276,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df09cd6b-1657-41e5-9102-4cf7be35daf3")
-		(property "Reference" "C_VSET"
+		(property "Reference" "C_VSET1"
 			(at 386.08 250.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46298,7 +46298,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 383.2352 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -46340,7 +46340,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_VSET")
+					(reference "C_VSET1")
 					(unit 1)
 				)
 			)
@@ -46380,7 +46380,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_DPDT_Schrack-RT2-FormC_RM5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 675.64 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -46436,7 +46436,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e17b15da-6e26-4f0e-9541-3a78be7f1f22")
-		(property "Reference" "R_VSET_B"
+		(property "Reference" "R_VSET_B1"
 			(at 367.284 249.936 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46456,7 +46456,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 375.158 251.46 90)
 			(hide yes)
 			(show_name no)
@@ -46498,7 +46498,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_VSET_B")
+					(reference "R_VSET_B1")
 					(unit 1)
 				)
 			)
@@ -46516,7 +46516,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e2130239-3217-4a8d-a6c2-433f87f85a66")
-		(property "Reference" "U_CH_AND"
+		(property "Reference" "U_CH_AND1"
 			(at 486.4017 266.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46536,7 +46536,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 486.41 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -46570,10 +46570,10 @@
 			)
 		)
 		(pin "8"
-			(uuid "fbfa7f50-0534-4ee2-bb03-83391bbba796")
+			(uuid "fbfa7f50-0534-4ee2-bb03-83391bbba79a")
 		)
 		(pin "6"
-			(uuid "6e0a5760-99e6-4331-92d7-d65ec192fdb4")
+			(uuid "6e0a5760-99e6-4331-92d7-d65ec192fdb8")
 		)
 		(pin "2"
 			(uuid "64ec8141-891b-44d5-8268-ba11c01e468d")
@@ -46582,31 +46582,31 @@
 			(uuid "916726fd-01ca-4fef-acd3-cca7d89a65fd")
 		)
 		(pin "9"
-			(uuid "8420952e-499d-428c-83ae-15f618f5f172")
+			(uuid "8420952e-499d-428c-83ae-15f618f5f176")
 		)
 		(pin "7"
-			(uuid "4542bddc-e60c-4923-97fd-732d10121c9a")
+			(uuid "4542bddc-e60c-4923-97fd-732d10121c9e")
 		)
 		(pin "12"
-			(uuid "69f8e9f3-e251-4b77-98e9-bbb930992ce3")
+			(uuid "69f8e9f3-e251-4b77-98e9-bbb930992ce6")
 		)
 		(pin "13"
-			(uuid "c2f490df-bd7e-4c7f-9536-1812276b323a")
+			(uuid "c2f490df-bd7e-4c7f-9536-1812276b323d")
 		)
 		(pin "5"
-			(uuid "e9d6e040-38c1-4149-95b9-49e932079677")
+			(uuid "e9d6e040-38c1-4149-95b9-49e93207967b")
 		)
 		(pin "10"
-			(uuid "717e2575-9522-445e-b854-602355b074bc")
+			(uuid "717e2575-9522-445e-b854-602355b074c0")
 		)
 		(pin "11"
-			(uuid "e7db3753-4060-4906-b5a4-00cf7711aa82")
+			(uuid "e7db3753-4060-4906-b5a4-00cf7711aa85")
 		)
 		(pin "4"
-			(uuid "a1ee4e18-d6fb-4440-9501-34c10d093179")
+			(uuid "a1ee4e18-d6fb-4440-9501-34c10d09317d")
 		)
 		(pin "14"
-			(uuid "5dc2d7ce-fe4d-4988-85a4-a63937779f42")
+			(uuid "5dc2d7ce-fe4d-4988-85a4-a63937779f46")
 		)
 		(pin "1"
 			(uuid "777c3d77-3cfa-4609-8ecb-b3fbf24233f6")
@@ -46614,7 +46614,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "U_CH_AND")
+					(reference "U_CH_AND1")
 					(unit 1)
 				)
 			)
@@ -46812,7 +46812,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 553.72 354.33 0)
 			(hide yes)
 			(show_name no)
@@ -46846,22 +46846,22 @@
 			)
 		)
 		(pin "5"
-			(uuid "d2a90341-a659-4578-ae54-ab169368dc3d")
+			(uuid "d2a90341-a659-4578-ae54-ab169368dc42")
 		)
 		(pin "1"
 			(uuid "e07d5671-aa43-41cf-b0e3-9928e15221d6")
 		)
 		(pin "8"
-			(uuid "30963968-545b-4511-92d7-a592726e7990")
+			(uuid "30963968-545b-4511-92d7-a592726e7995")
 		)
 		(pin "4"
-			(uuid "b3518918-8f7e-4b17-8a3c-bf13b5470e49")
+			(uuid "b3518918-8f7e-4b17-8a3c-bf13b5470e4e")
 		)
 		(pin "7"
-			(uuid "1f993251-17bd-4319-884e-590b8f817bb1")
+			(uuid "1f993251-17bd-4319-884e-590b8f817bb6")
 		)
 		(pin "6"
-			(uuid "f6daad67-8c7c-4e9d-aca6-7fa91bfb660c")
+			(uuid "f6daad67-8c7c-4e9d-aca6-7fa91bfb6611")
 		)
 		(pin "2"
 			(uuid "5f7e81ef-d17a-4bb5-87c3-109e2c201072")
@@ -46968,7 +46968,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e41b59ce-5739-4907-bb9d-826226ec93ab")
-		(property "Reference" "RUV2_5V"
+		(property "Reference" "RUV2_5V1"
 			(at 49.53 69.088 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46988,7 +46988,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 49.53 72.898 90)
 			(hide yes)
 			(show_name no)
@@ -47030,7 +47030,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "RUV2_5V")
+					(reference "RUV2_5V1")
 					(unit 1)
 				)
 			)
@@ -47047,7 +47047,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e448e7cd-083b-4e5c-8a12-4baa79fb83e0")
-		(property "Reference" "R_CAN"
+		(property "Reference" "R_CAN1"
 			(at 545.592 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47067,7 +47067,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 539.75 54.102 90)
 			(hide yes)
 			(show_name no)
@@ -47109,7 +47109,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_CAN")
+					(reference "R_CAN1")
 					(unit 1)
 				)
 			)
@@ -47205,7 +47205,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e55419dc-ddf5-41f1-a9fa-22acb53e03af")
-		(property "Reference" "Cimon"
+		(property "Reference" "Cimon1"
 			(at 68.58 349.758 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47225,7 +47225,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 72.39 352.0948 0)
 			(hide yes)
 			(show_name no)
@@ -47267,7 +47267,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "Cimon")
+					(reference "Cimon1")
 					(unit 1)
 				)
 			)
@@ -47362,7 +47362,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e78a8aad-b2d4-4c5a-b875-1aefebf900a7")
-		(property "Reference" "R_RIP5V"
+		(property "Reference" "R_RIP5V1"
 			(at 116.84 70.104 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47382,7 +47382,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 113.538 71.12 90)
 			(hide yes)
 			(show_name no)
@@ -47424,7 +47424,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_RIP5V")
+					(reference "R_RIP5V1")
 					(unit 1)
 				)
 			)
@@ -47441,7 +47441,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e88f1de5-65f2-4df5-bdd8-3e5593223f9b")
-		(property "Reference" "R_TRIG"
+		(property "Reference" "R_TRIG1"
 			(at 630.936 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47461,7 +47461,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 624.84 122.682 90)
 			(hide yes)
 			(show_name no)
@@ -47503,7 +47503,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_TRIG")
+					(reference "R_TRIG1")
 					(unit 1)
 				)
 			)
@@ -47622,7 +47622,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_DPDT_Schrack-RT2-FormC_RM5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 675.64 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -47756,7 +47756,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ebdb0df4-84a8-4570-838c-0a5f7c5b3471")
-		(property "Reference" "Cdiff"
+		(property "Reference" "Cdiff1"
 			(at 172.466 335.788 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47778,7 +47778,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 169.2148 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -47820,7 +47820,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "Cdiff")
+					(reference "Cdiff1")
 					(unit 1)
 				)
 			)
@@ -48000,7 +48000,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec0808bf-615c-401a-97c4-daea32a4978e")
-		(property "Reference" "TP_FB"
+		(property "Reference" "TP_FB1"
 			(at 95.758 390.144 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48023,7 +48023,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 91.44 386.08 0)
 			(hide yes)
 			(show_name no)
@@ -48062,7 +48062,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "TP_FB")
+					(reference "TP_FB1")
 					(unit 1)
 				)
 			)
@@ -48158,7 +48158,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee744f1c-3071-4532-a5b0-bff2d754aa21")
-		(property "Reference" "C_NTC"
+		(property "Reference" "C_NTC1"
 			(at 553.72 422.402 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48178,7 +48178,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 557.53 416.8648 0)
 			(hide yes)
 			(show_name no)
@@ -48220,7 +48220,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_NTC")
+					(reference "C_NTC1")
 					(unit 1)
 				)
 			)
@@ -48257,7 +48257,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 734.06 109.728 90)
 			(hide yes)
 			(show_name no)
@@ -48336,7 +48336,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 392.43 115.062 90)
 			(hide yes)
 			(show_name no)
@@ -48556,7 +48556,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3f80ae4-ecfb-45df-9e55-43c51194d330")
-		(property "Reference" "C_CH_SW"
+		(property "Reference" "C_CH_SW1"
 			(at 375.92 374.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48576,7 +48576,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 379.73 369.8748 0)
 			(hide yes)
 			(show_name no)
@@ -48618,7 +48618,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_CH_SW")
+					(reference "C_CH_SW1")
 					(unit 1)
 				)
 			)
@@ -48655,7 +48655,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 565.4548 346.71 0)
 			(hide yes)
 			(show_name no)
@@ -48714,7 +48714,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4d36494-594a-4bff-b8c7-81d8a2c2ab28")
-		(property "Reference" "TP_ISNSP"
+		(property "Reference" "TP_ISNSP1"
 			(at 178.308 381.254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48737,7 +48737,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 168.91 378.46 0)
 			(hide yes)
 			(show_name no)
@@ -48776,7 +48776,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "TP_ISNSP")
+					(reference "TP_ISNSP1")
 					(unit 1)
 				)
 			)
@@ -48793,7 +48793,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f5236d0c-d21b-45d8-8de3-37bdde6ab62f")
-		(property "Reference" "JP_RS"
+		(property "Reference" "JP_RS1"
 			(at 635 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48813,7 +48813,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 629.92 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -48855,7 +48855,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "JP_RS")
+					(reference "JP_RS1")
 					(unit 1)
 				)
 			)
@@ -48892,7 +48892,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 690.118 281.94 90)
 			(hide yes)
 			(show_name no)
@@ -48951,7 +48951,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f585c568-9c84-4ee9-9ed2-630c4648ab1c")
-		(property "Reference" "CBias"
+		(property "Reference" "CBias1"
 			(at 88.9 333.756 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48971,7 +48971,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 92.71 339.3948 0)
 			(hide yes)
 			(show_name no)
@@ -49013,7 +49013,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "CBias")
+					(reference "CBias1")
 					(unit 1)
 				)
 			)
@@ -49031,7 +49031,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f5f27882-558f-4a9b-ad33-6f4a5af98508")
-		(property "Reference" "J_BANK"
+		(property "Reference" "J_BANK1"
 			(at 251.46 215.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49051,7 +49051,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical"
 			(at 250.19 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -49105,7 +49105,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "J_BANK")
+					(reference "J_BANK1")
 					(unit 1)
 				)
 			)
@@ -49379,7 +49379,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 361.442 327.66 90)
 			(hide yes)
 			(show_name no)
@@ -49536,7 +49536,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 690.118 359.41 90)
 			(hide yes)
 			(show_name no)
@@ -49595,7 +49595,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9eb3d37-a40c-451b-aea4-ed014da644c9")
-		(property "Reference" "Rsync"
+		(property "Reference" "Rsync1"
 			(at 85.09 365.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49617,7 +49617,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 85.09 367.538 90)
 			(hide yes)
 			(show_name no)
@@ -49659,7 +49659,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "Rsync")
+					(reference "Rsync1")
 					(unit 1)
 				)
 			)
@@ -49676,7 +49676,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa615922-e5a5-486e-bc39-7b821e0eb79d")
-		(property "Reference" "R_100_P"
+		(property "Reference" "R_100_P1"
 			(at 167.894 376.174 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49696,7 +49696,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 167.64 376.682 90)
 			(hide yes)
 			(show_name no)
@@ -49738,7 +49738,7 @@
 		(instances
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "R_100_P")
+					(reference "R_100_P1")
 					(unit 1)
 				)
 			)
@@ -49856,7 +49856,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 383.54 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -49935,7 +49935,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 587.0448 44.45 0)
 			(hide yes)
 			(show_name no)
