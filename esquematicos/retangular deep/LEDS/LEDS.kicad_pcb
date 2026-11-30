@@ -1,0 +1,7217 @@
+(kicad_pcb
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(general
+		(thickness 1.6)
+		(legacy_teardrops no)
+	)
+	(paper "A4")
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+		(39 "User.1" user)
+		(41 "User.2" user)
+		(43 "User.3" user)
+		(45 "User.4" user)
+	)
+	(setup
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting
+			(front yes)
+			(back yes)
+		)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(filling no)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
+			(disableapertmacros no)
+			(usegerberextensions no)
+			(usegerberattributes yes)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12)
+			(dashed_line_gap_ratio 3)
+			(svgprecision 4)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits yes)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 1)
+			(scaleselection 1)
+			(outputdirectory "")
+		)
+	)
+	(footprint "Connector_Molex:Molex_Micro-Fit_3.0_43650-0815_1x08_P3.00mm_Vertical"
+		(layer "F.Cu")
+		(uuid "1e59a1e2-eccb-559f-90db-4fb1ada2750b")
+		(at 50.0 90.0)
+		(descr "Molex Micro-Fit 3.0 Connector System, 43650-0815 (compatible alternatives: 43650-0816, 43650-0817), 8 Pins per row (http://www.molex.com/pdm_docs/sd/436500215_sd.pdf)")
+		(tags "connector Molex Micro-Fit_3.0 vertical")
+		(property "Reference" "J_LED_IN1"
+			(at 10.5 -3.67 0)
+			(layer "F.SilkS")
+			(uuid "82f3eacf-5c52-5d08-8bea-af8fce2fae5d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Molex_43650-0815"
+			(at 10.5 4.5 0)
+			(layer "F.Fab")
+			(uuid "c3cdb708-a459-5b17-9cb1-2d9fcde912e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "connector/Molex"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "Molex 43650-0815 (matches Main J_LED_OUT1)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fbcca94e-b0a5-59ae-aac2-4cacdf71116a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "8-pin power & sense connector to Main PCB (BANK+, LED1-..4-, NTC_LED, GND)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "731bb63b-c922-54c8-b0e4-479a8a53c801")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/99703d84-10ac-5900-8d3e-662b5cb4bb4a")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -3.435 -1.065)
+			(end -3.435 2.01)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cf2e4262-597a-5565-a595-74499feaf764")
+		)
+		(fp_line
+			(start -3.435 2.01)
+			(end 24.435 2.01)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f7fc55b5-48f2-5ee7-96d5-4024120c39cc")
+		)
+		(fp_line
+			(start -2.015 -2.58)
+			(end -2.015 -2.08)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4944b781-ade0-5e15-8033-7f50d38e1da7")
+		)
+		(fp_line
+			(start -2.015 -2.08)
+			(end 23.015 -2.08)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5297e99d-3504-5810-a779-d2f8bdc08a5b")
+		)
+		(fp_line
+			(start -1.995 -2.58)
+			(end -2.015 -2.58)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "813200b7-925d-5211-8504-c2908c9d3a12")
+		)
+		(fp_line
+			(start 23.015 -2.58)
+			(end 22.995 -2.58)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0fe299ae-fe4b-5e11-b45b-fa665ab11e73")
+		)
+		(fp_line
+			(start 23.015 -2.08)
+			(end 23.015 -2.58)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7725fde4-0450-573a-86d7-0ef10f4ccb59")
+		)
+		(fp_line
+			(start 24.435 2.01)
+			(end 24.435 -1.065)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fab60ab3-cb8c-5c15-ac6e-8c6ad46d2329")
+		)
+		(fp_line
+			(start -3.83 -2.97)
+			(end 24.83 -2.97)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "789cd754-a11f-5397-bc49-37b6840a29ef")
+		)
+		(fp_line
+			(start -3.83 3.8)
+			(end -3.83 -2.97)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "01ff1892-d67a-55f5-b688-523a81381304")
+		)
+		(fp_line
+			(start 24.83 -2.97)
+			(end 24.83 3.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "70fc8039-b87e-5b22-ba05-ae6289416c5e")
+		)
+		(fp_line
+			(start 24.83 3.8)
+			(end -3.83 3.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7044bc38-7416-5212-bbfc-211713658a59")
+		)
+		(fp_line
+			(start -3.325 -2.47)
+			(end -3.325 1.9)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4d5acd11-809d-5bac-911d-dee10d758357")
+		)
+		(fp_line
+			(start -3.325 -1.34)
+			(end -2.125 -1.97)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4911af7f-e999-5748-a795-58af2cf748a1")
+		)
+		(fp_line
+			(start -3.325 1.9)
+			(end 24.325 1.9)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "67b1cf02-7200-5fe0-9b93-4121aa6ae34b")
+		)
+		(fp_line
+			(start -2.125 -2.47)
+			(end -3.325 -2.47)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b08b60bd-6e20-564d-a7a9-af59f6e541dd")
+		)
+		(fp_line
+			(start -2.125 -1.97)
+			(end -2.125 -2.47)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b60bc21e-506f-58a9-a3dc-861201a2cce4")
+		)
+		(fp_line
+			(start -0.5 -1.97)
+			(end 0 -1.262893)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c1b21c36-7fe5-57a5-9501-8a5a2d545f3f")
+		)
+		(fp_line
+			(start 0 -1.262893)
+			(end 0.5 -1.97)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ed728bd8-7297-5796-90b3-7b8ff9436b66")
+		)
+		(fp_line
+			(start 9.8 1.9)
+			(end 9.8 3.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5f27a666-73ed-5a70-9c33-687f7de025cf")
+		)
+		(fp_line
+			(start 9.8 3.3)
+			(end 11.2 3.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "523a2197-88b8-52ad-8cc8-b9c608190276")
+		)
+		(fp_line
+			(start 11.2 3.3)
+			(end 11.2 1.9)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ad894e1c-7bd5-5192-9564-9cbd84483bae")
+		)
+		(fp_line
+			(start 23.125 -2.47)
+			(end 23.125 -1.97)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8b12851e-d16e-5405-8735-8aebaf83ca09")
+		)
+		(fp_line
+			(start 23.125 -1.97)
+			(end -2.125 -1.97)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "21dcc040-75dc-50b9-ac15-da40308e26a5")
+		)
+		(fp_line
+			(start 24.325 -2.47)
+			(end 23.125 -2.47)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d3b69141-c5ff-5bca-b8b9-280ae2eaa6d8")
+		)
+		(fp_line
+			(start 24.325 -1.34)
+			(end 23.125 -1.97)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9eed5c8e-57c3-51d4-b7ee-3448e726a942")
+		)
+		(fp_line
+			(start 24.325 1.9)
+			(end 24.325 -2.47)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "df1e108b-4201-56e4-aff3-364a90993458")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 10.5 1.2 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+			(uuid "0df67f24-dd18-59e6-bd5f-1ce5f793b80f")
+		)
+		(pad "" np_thru_hole circle
+			(at -3 -1.96)
+			(size 1.27 1.27)
+			(drill 1.27)
+			(layers "*.Cu" "*.Mask")
+			(uuid "1b3f30f2-d94c-55e9-9760-2ab070bdb97d")
+		)
+		(pad "" np_thru_hole circle
+			(at 24 -1.96)
+			(size 1.27 1.27)
+			(drill 1.27)
+			(layers "*.Cu" "*.Mask")
+			(uuid "d244cad2-847f-56dc-9e09-bb30005a81ad")
+		)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 1.5 2.02)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.166667)
+			(net "BANK+")
+			(pintype "passive")
+			(uuid "6f09c4be-7dfb-5804-b0f3-9e7d7ec3e8ba")
+		)
+		(pad "2" thru_hole oval
+			(at 3 0)
+			(size 1.5 2.02)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "BANK+")
+			(pintype "passive")
+			(uuid "ebaef436-8e87-504b-a52e-9d9bdad8dacb")
+		)
+		(pad "3" thru_hole oval
+			(at 6 0)
+			(size 1.5 2.02)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "LED1-")
+			(pintype "passive")
+			(uuid "32db6dfe-6e5f-5261-b325-6fab0adcd9c3")
+		)
+		(pad "4" thru_hole oval
+			(at 9 0)
+			(size 1.5 2.02)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "LED2-")
+			(pintype "passive")
+			(uuid "ae1e8d68-ff16-5175-8328-e488046c63b2")
+		)
+		(pad "5" thru_hole oval
+			(at 12 0)
+			(size 1.5 2.02)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "LED3-")
+			(pintype "passive")
+			(uuid "5a98d28c-7ff5-5aa8-91e1-5b7ce64d5188")
+		)
+		(pad "6" thru_hole oval
+			(at 15 0)
+			(size 1.5 2.02)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "LED4-")
+			(pintype "passive")
+			(uuid "77bcd1c4-bee1-5f72-b98c-2c0136694234")
+		)
+		(pad "7" thru_hole oval
+			(at 18 0)
+			(size 1.5 2.02)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "NTC_LED")
+			(pintype "passive")
+			(uuid "09786f79-d6b7-55c6-a39d-7ab5f0d790f7")
+		)
+		(pad "8" thru_hole oval
+			(at 21 0)
+			(size 1.5 2.02)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pintype "passive")
+			(uuid "d9fcc956-2560-5ada-bfbd-b4a537ff3e55")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43650-0815_1x08_P3.00mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Resistor_SMD:R_0603_1608Metric"
+		(layer "F.Cu")
+		(uuid "1c8b7017-f672-591c-9cbe-e1a6ef6c4045")
+		(at 58.0 115.0)
+		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "TH_LED1"
+			(at 0 -1.43 0)
+			(layer "F.SilkS")
+			(uuid "45a8ae2d-52ac-5495-a1bb-16ca2ab82f6e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10k NTC"
+			(at 0 1.43 0)
+			(layer "F.Fab")
+			(uuid "01a7bed8-9de1-5f17-bf7b-90e931df9ba7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7553da62-78e1-57b8-a611-1fa69fe5573f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k NTC @ 25C temperature sensor on LED matrix"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "29032eae-89c7-599d-b626-8d3bbb819757")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/e7c98c00-4d53-5797-a5c3-261aafc35b33")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.237258 -0.5225)
+			(end 0.237258 -0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d79c5c03-dcc0-5ca2-9296-afa3eb712a84")
+		)
+		(fp_line
+			(start -0.237258 0.5225)
+			(end 0.237258 0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "501b37d6-a453-5589-a581-aa27cb17a466")
+		)
+		(fp_rect
+			(start -1.48 -0.73)
+			(end 1.48 0.73)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "c3517889-6576-5d07-a0c7-1e9090936133")
+		)
+		(fp_rect
+			(start -0.8 -0.4125)
+			(end 0.8 0.4125)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "62d98206-6364-55b3-8ab1-85eb4519ef5b")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+			(uuid "742976e5-3438-5b63-b953-5595bc49f908")
+		)
+		(pad "1" smd roundrect
+			(at -0.825 0)
+			(size 0.8 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "NTC_LED")
+			(pintype "passive")
+			(uuid "49ab83f8-e9e6-5cde-b6de-41b7ad7fed4c")
+		)
+		(pad "2" smd roundrect
+			(at 0.825 0)
+			(size 0.8 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "passive")
+			(uuid "40f25edb-02a0-56a4-8345-2ada1663ab13")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Capacitor_SMD:C_1210_3225Metric"
+		(layer "F.Cu")
+		(uuid "81a5028f-1d1b-5884-8eda-85ec949583eb")
+		(at 58.0 128.0)
+		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "capacitor")
+		(property "Reference" "C_LED1"
+			(at 0 -2.3 0)
+			(layer "F.SilkS")
+			(uuid "f60f8578-5589-506c-b60f-fe907cb81dc3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "22uF/50V X7R"
+			(at 0 2.3 0)
+			(layer "F.Fab")
+			(uuid "2ffa7a22-acc6-50ef-8c29-a0c8fd13b527")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f95da1a-0426-5a98-a844-9718aedf531f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MLCC 22uF 50V X7R 1210 decoupling (oil-tolerant)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b8f6e74-1d99-5d3e-987c-a7b815461d1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/9f401277-b1e5-5156-b969-10658d10c614")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.711252 -1.36)
+			(end 0.711252 -1.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "97b91c75-25ee-55d8-b886-8ccd0024760e")
+		)
+		(fp_line
+			(start -0.711252 1.36)
+			(end 0.711252 1.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "749677cf-f3d4-55f5-a5f0-dd8e30926617")
+		)
+		(fp_rect
+			(start -2.3 -1.6)
+			(end 2.3 1.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "ccf3c63f-5945-5606-b648-cf631c6ce547")
+		)
+		(fp_rect
+			(start -1.6 -1.25)
+			(end 1.6 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "23abb978-f822-53f4-bac8-aef2c1c2d214")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+			(uuid "b665e0ee-9261-5bc6-80b7-e7547b6053ee")
+		)
+		(pad "1" smd roundrect
+			(at -1.475 0)
+			(size 1.15 2.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.217391)
+			(net "BANK+")
+			(pintype "passive")
+			(uuid "3c685b05-7b62-5d3a-9a59-cadf2e2d0560")
+		)
+		(pad "2" smd roundrect
+			(at 1.475 0)
+			(size 1.15 2.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.217391)
+			(net "GND")
+			(pintype "passive")
+			(uuid "f2ff46ca-05cf-5710-9135-5cc92dd2ca8a")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Capacitor_SMD:C_1210_3225Metric"
+		(layer "F.Cu")
+		(uuid "2f5a10de-0ab5-57d3-a01c-551b4e718589")
+		(at 58.0 138.0)
+		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "capacitor")
+		(property "Reference" "C_LED2"
+			(at 0 -2.3 0)
+			(layer "F.SilkS")
+			(uuid "5668ba08-8d97-594e-8b9c-aa239bd88fcf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "22uF/50V X7R"
+			(at 0 2.3 0)
+			(layer "F.Fab")
+			(uuid "03d30b3e-b4c1-54bb-9f69-912ee81aef70")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d74148cb-99db-5e0d-a63e-6171ec49a86c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MLCC 22uF 50V X7R 1210 decoupling (oil-tolerant)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ec41acb-6c93-585e-a1b6-6c80a81e971a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/93dc1d02-ac81-5b7c-8af4-a4eae822bc5c")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.711252 -1.36)
+			(end 0.711252 -1.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "dc84838b-648f-504e-8960-cc4c5370388e")
+		)
+		(fp_line
+			(start -0.711252 1.36)
+			(end 0.711252 1.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3b511dc1-891c-5c18-9538-49cf3829529c")
+		)
+		(fp_rect
+			(start -2.3 -1.6)
+			(end 2.3 1.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "a2c85fc6-e392-5001-b798-59c384b51481")
+		)
+		(fp_rect
+			(start -1.6 -1.25)
+			(end 1.6 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "b7846a1a-11eb-553c-9c76-135e255f5f2a")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+			(uuid "ecbe4aef-12fe-5628-8be9-36dd149cb9cc")
+		)
+		(pad "1" smd roundrect
+			(at -1.475 0)
+			(size 1.15 2.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.217391)
+			(net "BANK+")
+			(pintype "passive")
+			(uuid "8abc7d5f-7593-553a-96d0-c79dd364025f")
+		)
+		(pad "2" smd roundrect
+			(at 1.475 0)
+			(size 1.15 2.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.217391)
+			(net "GND")
+			(pintype "passive")
+			(uuid "0700ad8b-94db-53a0-af77-98982c04afdb")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Capacitor_SMD:C_1210_3225Metric"
+		(layer "F.Cu")
+		(uuid "f2719be5-c030-5c32-9dcb-4ada4faac695")
+		(at 58.0 148.0)
+		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "capacitor")
+		(property "Reference" "C_LED3"
+			(at 0 -2.3 0)
+			(layer "F.SilkS")
+			(uuid "12e40654-e264-5ae3-a248-e6aede826f9e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "22uF/50V X7R"
+			(at 0 2.3 0)
+			(layer "F.Fab")
+			(uuid "815e980b-4a49-597d-9e85-6b3e978d2ee1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "06d02669-0826-53fe-8269-d6830b0f071b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MLCC 22uF 50V X7R 1210 decoupling (oil-tolerant)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "684fe880-9b22-503d-8b2e-edce2b2d52ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/b6bb09e0-6685-5edb-8f86-0007d8f5d1da")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.711252 -1.36)
+			(end 0.711252 -1.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ae4ae9cd-1f29-53a0-ad85-039388963473")
+		)
+		(fp_line
+			(start -0.711252 1.36)
+			(end 0.711252 1.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1451ce05-c054-57f7-b11d-ca5e940a15dc")
+		)
+		(fp_rect
+			(start -2.3 -1.6)
+			(end 2.3 1.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "356a5918-3fc4-53a6-a091-ae6faf8c3d1d")
+		)
+		(fp_rect
+			(start -1.6 -1.25)
+			(end 1.6 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "d77cb7a4-004b-582b-8fb4-10dae280789c")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+			(uuid "52259a17-09a4-578d-81a2-1b80d47465e3")
+		)
+		(pad "1" smd roundrect
+			(at -1.475 0)
+			(size 1.15 2.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.217391)
+			(net "BANK+")
+			(pintype "passive")
+			(uuid "84b29c35-b5e6-51c2-b152-8b19ef006802")
+		)
+		(pad "2" smd roundrect
+			(at 1.475 0)
+			(size 1.15 2.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.217391)
+			(net "GND")
+			(pintype "passive")
+			(uuid "9f15ce9e-503c-55d2-bc5a-22bd7d069dcb")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Capacitor_SMD:C_1210_3225Metric"
+		(layer "F.Cu")
+		(uuid "296f6fb9-87fc-5610-be1a-8fcdc76c0ea0")
+		(at 58.0 158.0)
+		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "capacitor")
+		(property "Reference" "C_LED4"
+			(at 0 -2.3 0)
+			(layer "F.SilkS")
+			(uuid "8c178df7-135f-5a14-85a7-6b5c6ebb53cc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "22uF/50V X7R"
+			(at 0 2.3 0)
+			(layer "F.Fab")
+			(uuid "4d99cf29-13a5-5909-b676-2b8158bcd3f1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1202c198-4081-5c76-8473-963cca0e45f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MLCC 22uF 50V X7R 1210 decoupling (oil-tolerant)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c4884f3-35bf-5daa-9fb5-084e00707c2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/c3f6e9ae-0578-58d4-8fb9-b3c344bfc9b0")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.711252 -1.36)
+			(end 0.711252 -1.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c16ae4d1-28ef-5a5b-aa74-de400d7709e9")
+		)
+		(fp_line
+			(start -0.711252 1.36)
+			(end 0.711252 1.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8468269b-b8f2-59bb-9ba4-43c1de2576c5")
+		)
+		(fp_rect
+			(start -2.3 -1.6)
+			(end 2.3 1.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "1e5bda8d-6536-5f62-b537-e23a24dff233")
+		)
+		(fp_rect
+			(start -1.6 -1.25)
+			(end 1.6 1.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "67cff795-25a8-5c42-ae51-205ac0ab36db")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+			(uuid "3c707748-7acf-56b2-a19b-2c207fef9d2e")
+		)
+		(pad "1" smd roundrect
+			(at -1.475 0)
+			(size 1.15 2.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.217391)
+			(net "BANK+")
+			(pintype "passive")
+			(uuid "0ee7a47b-cc7c-5c91-a8a8-34a00dbc7bed")
+		)
+		(pad "2" smd roundrect
+			(at 1.475 0)
+			(size 1.15 2.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.217391)
+			(net "GND")
+			(pintype "passive")
+			(uuid "c1c64df5-8e8f-5c38-948c-29626afe8d15")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Resistor_SMD:R_0805_2012Metric"
+		(layer "F.Cu")
+		(uuid "438d2ccb-13d2-5464-a3c3-2134b46b0531")
+		(at 74.0 115.0)
+		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R_BANK1"
+			(at 0 -1.65 0)
+			(layer "F.SilkS")
+			(uuid "a78b9dd0-0586-5814-b363-f80421c7181a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "15k"
+			(at 0 1.65 0)
+			(layer "F.Fab")
+			(uuid "2c35a312-191a-5b52-9c10-3895d4cdd40e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43360cb1-34d3-5580-a11d-2b60c27a889d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "15k 0805 current limit resistor for BANK+ indicator"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7c04ad0-11b1-50df-aeb4-891ba6c41558")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/19a06291-0e45-5c46-ae31-476dc0955692")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.227064 -0.735)
+			(end 0.227064 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "148468a4-54da-5fb6-8ab7-30a0d358e4ea")
+		)
+		(fp_line
+			(start -0.227064 0.735)
+			(end 0.227064 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d423189c-0907-5aca-9db3-029fdb425a84")
+		)
+		(fp_rect
+			(start -1.68 -0.95)
+			(end 1.68 0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "bae117a5-dc4b-5fd8-897c-6e46a74722fa")
+		)
+		(fp_rect
+			(start -1 -0.625)
+			(end 1 0.625)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "7547c447-c5ee-511a-8893-acbcdbef3953")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+			(uuid "21f7ec15-eff5-5784-b8bc-1329a9453a4e")
+		)
+		(pad "1" smd roundrect
+			(at -0.9125 0)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "BANK+")
+			(pintype "passive")
+			(uuid "c4cc8e91-5abd-5c1b-8a02-c3ba4125afc9")
+		)
+		(pad "2" smd roundrect
+			(at 0.9125 0)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "Net-(D_BANK1-A)")
+			(pintype "passive")
+			(uuid "c6fde2e2-b2ae-5e53-be32-8fe6854e0dd0")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "LED_SMD:LED_0603_1608Metric"
+		(layer "F.Cu")
+		(uuid "fd9c61bc-3ee4-5515-8f7b-5fbcd128a7a4")
+		(at 84.0 115.0)
+		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
+		(tags "LED")
+		(property "Reference" "D_BANK1"
+			(at 0 -1.43 0)
+			(layer "F.SilkS")
+			(uuid "ee51e6da-6037-5350-823d-9d9540036144")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "RED"
+			(at 0 1.43 0)
+			(layer "F.Fab")
+			(uuid "014d2f17-ed30-5b01-98a1-2bf05c33209f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d306b4d1-0dc3-5b41-9cf1-f8e6413c5c57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "BANK+ live/armed indicator LED (Red 0603)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2feeee78-63a1-54ee-a63d-3849465733c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/6717a6b4-1987-537f-82c3-8ca2b0251f14")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.485 -0.735)
+			(end -1.485 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e728f9c4-eaa8-546a-a496-1dd0b2f90773")
+		)
+		(fp_line
+			(start -1.485 0.735)
+			(end 0.8 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6b225324-8d98-5b9f-8a75-f0d2d09de30b")
+		)
+		(fp_line
+			(start 0.8 -0.735)
+			(end -1.485 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d9422a69-0dab-5cdd-addc-803bc570f7d1")
+		)
+		(fp_rect
+			(start -1.48 -0.73)
+			(end 1.48 0.73)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "2af33c29-87fb-5d82-89cb-d1d62546b99b")
+		)
+		(fp_line
+			(start -0.8 -0.1)
+			(end -0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "61a37b45-1c42-5eba-91a8-abc7e9dd2c06")
+		)
+		(fp_line
+			(start -0.8 0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ee325f8e-4ff1-5cf2-aca8-908f426f861d")
+		)
+		(fp_line
+			(start -0.5 -0.4)
+			(end -0.8 -0.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "fe335dd9-fa27-5920-a92b-6ccb19f2904a")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end -0.5 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "85f09bc8-5c53-535e-b8a9-92731c7e1e5d")
+		)
+		(fp_line
+			(start 0.8 0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6a2656ef-16a9-5bf7-ad8d-4c4bdd2d11b3")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+			(uuid "c8c64d40-47bf-5577-9c8d-fb87dd86011d")
+		)
+		(pad "1" smd roundrect
+			(at -0.7875 0)
+			(size 0.875 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "passive")
+			(uuid "dce2a3ab-c0eb-508d-89dc-e9135b0457f9")
+		)
+		(pad "2" smd roundrect
+			(at 0.7875 0)
+			(size 0.875 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(D_BANK1-A)")
+			(pintype "passive")
+			(uuid "f41c29c0-839c-50d1-9fe6-7baa16328130")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Resistor_SMD:R_0805_2012Metric"
+		(layer "F.Cu")
+		(uuid "963bd112-8dec-558a-802b-eacb83bcd1bf")
+		(at 74.0 128.0)
+		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R_CH1"
+			(at 0 -1.65 0)
+			(layer "F.SilkS")
+			(uuid "20be8bca-3ea6-5ad8-a818-e18ffd18c3c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 0 1.65 0)
+			(layer "F.Fab")
+			(uuid "f30c3979-a477-5bc9-a9a7-9eaa9c1c040b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "324c8036-3be8-54f4-a899-b6e522e9e706")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k 0805 resistor for Channel 1 flash blink LED"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f983cb58-dc89-505f-bbf7-834753262446")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/a00b2701-909c-56b9-be33-eccd802dc31f")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.227064 -0.735)
+			(end 0.227064 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4f29e2b5-c3e8-5d12-87e7-8314259d353e")
+		)
+		(fp_line
+			(start -0.227064 0.735)
+			(end 0.227064 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3c8dfcfb-548b-5a1d-9bef-7aeb39fea902")
+		)
+		(fp_rect
+			(start -1.68 -0.95)
+			(end 1.68 0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "6f10bb1e-efda-5a4d-ab2d-83d6af22dff5")
+		)
+		(fp_rect
+			(start -1 -0.625)
+			(end 1 0.625)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "b43d01d6-40ea-5a9e-b53c-1bb07e8e725c")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+			(uuid "8cf52957-ac81-5077-8444-1c557046dd3a")
+		)
+		(pad "1" smd roundrect
+			(at -0.9125 0)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "BANK+")
+			(pintype "passive")
+			(uuid "7cd24296-222f-5dd8-8a82-27144361b386")
+		)
+		(pad "2" smd roundrect
+			(at 0.9125 0)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "Net-(D_CH1-A)")
+			(pintype "passive")
+			(uuid "1a4c98fa-2504-5885-8e1b-09b6a63bd90b")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "LED_SMD:LED_0603_1608Metric"
+		(layer "F.Cu")
+		(uuid "73fa850f-bc7a-5596-956f-3b0e7feca160")
+		(at 84.0 128.0)
+		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
+		(tags "LED")
+		(property "Reference" "D_CH1"
+			(at 0 -1.43 0)
+			(layer "F.SilkS")
+			(uuid "af24a246-038b-5f5a-aeab-c7dba738b8a7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "GREEN"
+			(at 0 1.43 0)
+			(layer "F.Fab")
+			(uuid "27cbd69d-26d8-5ba9-b241-baeb11f850c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4cb05c16-458c-52d6-9456-d603527ec2eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Channel 1 flash blink indicator LED (Green 0603)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14169568-ae5e-563f-b879-7ed43d6ecc0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/393a79d8-babe-55ea-9458-320ca3b07be9")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.485 -0.735)
+			(end -1.485 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ced1cef2-d823-53ff-8d9a-fd34827fe781")
+		)
+		(fp_line
+			(start -1.485 0.735)
+			(end 0.8 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "64ea88fb-6362-510b-be1d-f44b74f2c7b3")
+		)
+		(fp_line
+			(start 0.8 -0.735)
+			(end -1.485 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4671b677-51a8-5230-bd65-b9be22f5872f")
+		)
+		(fp_rect
+			(start -1.48 -0.73)
+			(end 1.48 0.73)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "9021ae21-7558-59ac-ab1c-5e31407a102b")
+		)
+		(fp_line
+			(start -0.8 -0.1)
+			(end -0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4a412fef-caf3-59f2-b061-86385f8ac642")
+		)
+		(fp_line
+			(start -0.8 0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ad4d0620-9578-5b1e-8eaa-b5c198a02e35")
+		)
+		(fp_line
+			(start -0.5 -0.4)
+			(end -0.8 -0.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e5a9a5ea-cefe-5665-af91-b0c58f23313e")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end -0.5 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "441b9b66-d64b-591c-b4b2-b41f2bb196ff")
+		)
+		(fp_line
+			(start 0.8 0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "19d693f5-6ddb-5a3c-b08d-68c2094df401")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+			(uuid "92e56f80-96ce-5542-b939-b66c40976993")
+		)
+		(pad "1" smd roundrect
+			(at -0.7875 0)
+			(size 0.875 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "LED1-")
+			(pintype "passive")
+			(uuid "1d2d83c6-793c-5d18-8f92-bae44101e17b")
+		)
+		(pad "2" smd roundrect
+			(at 0.7875 0)
+			(size 0.875 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(D_CH1-A)")
+			(pintype "passive")
+			(uuid "5631f357-1762-56ff-86bd-78fd234f23f3")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Resistor_SMD:R_0805_2012Metric"
+		(layer "F.Cu")
+		(uuid "b4fde5d2-f927-5518-bb75-159ab09cb531")
+		(at 74.0 138.0)
+		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R_CH2"
+			(at 0 -1.65 0)
+			(layer "F.SilkS")
+			(uuid "8e8ed431-54fd-5c15-ac31-ee06b2f6411a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 0 1.65 0)
+			(layer "F.Fab")
+			(uuid "3d690dd2-d3db-530d-8427-ae4498f4acd1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "089b985c-a84c-5d91-a0cc-11f6d4807708")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k 0805 resistor for Channel 2 flash blink LED"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e82408b4-8610-5879-a92a-ebaba258923e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/bf679cf6-09d9-5ffe-aed6-f98b7147972c")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.227064 -0.735)
+			(end 0.227064 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b5007cb9-4927-5c45-9638-b456210145b3")
+		)
+		(fp_line
+			(start -0.227064 0.735)
+			(end 0.227064 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d03445db-a3de-5273-987e-07093fef247e")
+		)
+		(fp_rect
+			(start -1.68 -0.95)
+			(end 1.68 0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "8c62f597-efe6-56c9-b5a7-189b10023ee8")
+		)
+		(fp_rect
+			(start -1 -0.625)
+			(end 1 0.625)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "80819131-95d4-5e74-8a18-06d245c2895d")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+			(uuid "2856d751-31f1-5e8f-a7e9-bef9c6fd08f1")
+		)
+		(pad "1" smd roundrect
+			(at -0.9125 0)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "BANK+")
+			(pintype "passive")
+			(uuid "ff905f90-13e9-5e8c-bfb4-c200795988ee")
+		)
+		(pad "2" smd roundrect
+			(at 0.9125 0)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "Net-(D_CH2-A)")
+			(pintype "passive")
+			(uuid "38cc6695-ef95-5d07-9885-9ddf23637a7c")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "LED_SMD:LED_0603_1608Metric"
+		(layer "F.Cu")
+		(uuid "f14a7cb2-39d7-5908-bff0-0c8fe0befaec")
+		(at 84.0 138.0)
+		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
+		(tags "LED")
+		(property "Reference" "D_CH2"
+			(at 0 -1.43 0)
+			(layer "F.SilkS")
+			(uuid "e863ca6b-1f7d-528d-a636-058530b91bc9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "GREEN"
+			(at 0 1.43 0)
+			(layer "F.Fab")
+			(uuid "8c5e802c-04dc-5867-90f8-2dcfaaa24b50")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b51c237-3b93-5519-a8e8-532e1ba81f70")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Channel 2 flash blink indicator LED (Green 0603)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "486ff1eb-a871-5ee1-8ac5-18d3751da2f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/a00dc720-9b46-54bc-8517-7acb5228ecee")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.485 -0.735)
+			(end -1.485 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1cd6e9d3-297d-53f3-b4e4-8881e985c7a4")
+		)
+		(fp_line
+			(start -1.485 0.735)
+			(end 0.8 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a431493a-2742-5d58-a3c0-f6911a3d0f43")
+		)
+		(fp_line
+			(start 0.8 -0.735)
+			(end -1.485 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "49548205-2fb3-5eb4-8c5c-481dd26951eb")
+		)
+		(fp_rect
+			(start -1.48 -0.73)
+			(end 1.48 0.73)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "c079b68e-09b0-5d15-a292-b94bc6b37cd3")
+		)
+		(fp_line
+			(start -0.8 -0.1)
+			(end -0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e1444fda-127b-55b0-8c57-4a64398b211f")
+		)
+		(fp_line
+			(start -0.8 0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bd130942-5bcc-5233-9788-079037fa3010")
+		)
+		(fp_line
+			(start -0.5 -0.4)
+			(end -0.8 -0.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "da7a3849-d609-50c3-b9e0-0c07ce8265f5")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end -0.5 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1acbfa2f-2b4a-5501-81c2-e51f1c562d88")
+		)
+		(fp_line
+			(start 0.8 0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "140e1fae-05c7-527b-aa7b-8f94c90fcf9b")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+			(uuid "0dddf812-1e64-5036-83c6-eca0919d5a11")
+		)
+		(pad "1" smd roundrect
+			(at -0.7875 0)
+			(size 0.875 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "LED2-")
+			(pintype "passive")
+			(uuid "dc8d9ed3-4744-59aa-919f-9abed11fb38d")
+		)
+		(pad "2" smd roundrect
+			(at 0.7875 0)
+			(size 0.875 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(D_CH2-A)")
+			(pintype "passive")
+			(uuid "6671af52-3563-51f6-aec7-bbd2b2d45cd9")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Resistor_SMD:R_0805_2012Metric"
+		(layer "F.Cu")
+		(uuid "607c08a6-97ed-590f-a5b2-46137009dd1b")
+		(at 74.0 148.0)
+		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R_CH3"
+			(at 0 -1.65 0)
+			(layer "F.SilkS")
+			(uuid "5389a1be-9579-5f73-b9c4-6bd8a8e068cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 0 1.65 0)
+			(layer "F.Fab")
+			(uuid "70ede132-d8ba-5a93-9f55-bb7057196de5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ead3f93f-2f89-5ff6-8039-c2f5ddb1ed9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k 0805 resistor for Channel 3 flash blink LED"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd384961-ede8-50f7-9201-42702188ced7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/f2e7d948-cdb9-5312-956f-278f47111820")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.227064 -0.735)
+			(end 0.227064 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fce64f5f-6f6e-50a2-b711-95d97df12149")
+		)
+		(fp_line
+			(start -0.227064 0.735)
+			(end 0.227064 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "35652ec6-beff-532c-9a70-8d7111a314e8")
+		)
+		(fp_rect
+			(start -1.68 -0.95)
+			(end 1.68 0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "86b99f40-c4ac-532c-8cb8-96327b078f9f")
+		)
+		(fp_rect
+			(start -1 -0.625)
+			(end 1 0.625)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "4b10ef0e-ebba-5870-819f-287c918ed519")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+			(uuid "7ee6de94-1a62-54c9-aab7-35b35d8a05a0")
+		)
+		(pad "1" smd roundrect
+			(at -0.9125 0)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "BANK+")
+			(pintype "passive")
+			(uuid "66ddac0c-a452-58ee-8a1c-785f7d5bc771")
+		)
+		(pad "2" smd roundrect
+			(at 0.9125 0)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "Net-(D_CH3-A)")
+			(pintype "passive")
+			(uuid "e61b3b66-88da-5141-b851-1fc45b05774a")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "LED_SMD:LED_0603_1608Metric"
+		(layer "F.Cu")
+		(uuid "80fb7699-8b36-5a71-a450-f50de5d72b59")
+		(at 84.0 148.0)
+		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
+		(tags "LED")
+		(property "Reference" "D_CH3"
+			(at 0 -1.43 0)
+			(layer "F.SilkS")
+			(uuid "4eabf4da-4b6e-51fe-b603-6f5d73a81a82")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "GREEN"
+			(at 0 1.43 0)
+			(layer "F.Fab")
+			(uuid "dfb5c2d4-d159-5984-af04-d6cb7260c42c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "deb2c735-d593-5d71-b679-5a679a549559")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Channel 3 flash blink indicator LED (Green 0603)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb9cd15a-82d3-5e74-9413-4e35d73487ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/fa185e33-6264-5022-bd3d-b53c153fb559")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.485 -0.735)
+			(end -1.485 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6808b30c-7489-55ba-a6e2-ca407cfacfe6")
+		)
+		(fp_line
+			(start -1.485 0.735)
+			(end 0.8 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b136c4f9-b1d3-5a16-89fb-fb8801565454")
+		)
+		(fp_line
+			(start 0.8 -0.735)
+			(end -1.485 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "45137ef7-c1a4-54b6-91be-51858b860e4e")
+		)
+		(fp_rect
+			(start -1.48 -0.73)
+			(end 1.48 0.73)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "0a38adbd-491d-5111-a3b2-c1808e15ad46")
+		)
+		(fp_line
+			(start -0.8 -0.1)
+			(end -0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "548594dc-b7fd-5984-a00f-ab65d1625c69")
+		)
+		(fp_line
+			(start -0.8 0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d14c3581-65b1-58e9-b25a-4d072c62dc8b")
+		)
+		(fp_line
+			(start -0.5 -0.4)
+			(end -0.8 -0.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f84ab133-190e-5aa2-af5c-93cfec5d140d")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end -0.5 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "45c0b4a5-5294-5742-9a88-a3bd76e6a21f")
+		)
+		(fp_line
+			(start 0.8 0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "16539e6b-29ba-5c18-9175-f583d4bacb38")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+			(uuid "cc942d1e-904d-5d95-b3d7-e6b3d0bb6055")
+		)
+		(pad "1" smd roundrect
+			(at -0.7875 0)
+			(size 0.875 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "LED3-")
+			(pintype "passive")
+			(uuid "31ecc4c0-31ff-56fb-a3ab-25910bc35d13")
+		)
+		(pad "2" smd roundrect
+			(at 0.7875 0)
+			(size 0.875 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(D_CH3-A)")
+			(pintype "passive")
+			(uuid "1ec658a6-3038-5a73-ba34-52274b8dff36")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Resistor_SMD:R_0805_2012Metric"
+		(layer "F.Cu")
+		(uuid "49a13014-fdb3-5723-99fa-d99e5cd7dccb")
+		(at 74.0 158.0)
+		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R_CH4"
+			(at 0 -1.65 0)
+			(layer "F.SilkS")
+			(uuid "75a1c6ae-86cb-5331-bfa1-a461bee0ed8c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 0 1.65 0)
+			(layer "F.Fab")
+			(uuid "87f54cb2-ecb8-5e1e-95f1-80f01493e3a3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0dc91fe9-51cb-5f38-b288-b434add34804")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k 0805 resistor for Channel 4 flash blink LED"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f14fd14f-4ac8-558b-aaff-304b3cdf7f5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/1e8893aa-8286-5720-9ea8-d842c51c05a6")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.227064 -0.735)
+			(end 0.227064 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2e777e07-6c48-51ef-b61a-d05c042e0393")
+		)
+		(fp_line
+			(start -0.227064 0.735)
+			(end 0.227064 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f502b610-d9ef-52b0-a88c-f7954cb42b89")
+		)
+		(fp_rect
+			(start -1.68 -0.95)
+			(end 1.68 0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "3ef25c9b-ab73-5675-a19a-b650202a3b25")
+		)
+		(fp_rect
+			(start -1 -0.625)
+			(end 1 0.625)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "b69c2dbe-1ed6-5198-a45e-2d53a35094e4")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+			(uuid "9e46c820-5781-55eb-b69d-d52e12a2cabb")
+		)
+		(pad "1" smd roundrect
+			(at -0.9125 0)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "BANK+")
+			(pintype "passive")
+			(uuid "f1e4bd4e-1916-5227-bc6f-eb752995b6a3")
+		)
+		(pad "2" smd roundrect
+			(at 0.9125 0)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "Net-(D_CH4-A)")
+			(pintype "passive")
+			(uuid "be688a62-70c6-5916-be99-44b328c21b29")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "LED_SMD:LED_0603_1608Metric"
+		(layer "F.Cu")
+		(uuid "f2698084-b55b-504a-89e0-534da4498413")
+		(at 84.0 158.0)
+		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
+		(tags "LED")
+		(property "Reference" "D_CH4"
+			(at 0 -1.43 0)
+			(layer "F.SilkS")
+			(uuid "aaa8fd50-83b3-541c-ace1-d33003ad4243")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "GREEN"
+			(at 0 1.43 0)
+			(layer "F.Fab")
+			(uuid "8c5b4891-78a2-523e-bfc6-d14c87a58a19")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14930da4-322f-5b28-8a9b-4889f3c6e28a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Channel 4 flash blink indicator LED (Green 0603)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dbb0a089-e679-5c44-9c26-807801ea266b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/13d13b7a-079d-5221-90b4-a1d5082ab463")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.485 -0.735)
+			(end -1.485 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7f0bebea-7ab3-5264-a87e-80b60b77936d")
+		)
+		(fp_line
+			(start -1.485 0.735)
+			(end 0.8 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "caeb274b-cbbe-5cd6-a6ae-5fedb8c11ae8")
+		)
+		(fp_line
+			(start 0.8 -0.735)
+			(end -1.485 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8c317ccd-bc9c-5759-8d5a-ec848a812424")
+		)
+		(fp_rect
+			(start -1.48 -0.73)
+			(end 1.48 0.73)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "abd0b1d4-5ac9-5f78-baba-46615f6d796a")
+		)
+		(fp_line
+			(start -0.8 -0.1)
+			(end -0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a3f710c0-43b5-5654-82e7-65f44709b140")
+		)
+		(fp_line
+			(start -0.8 0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "edfd21b3-2ea6-593c-a3ef-a227197dc31d")
+		)
+		(fp_line
+			(start -0.5 -0.4)
+			(end -0.8 -0.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f8ccd34e-2281-52e1-8f70-f4612a2842f1")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end -0.5 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0f93396f-daa8-5ac5-b354-b4bd014412e4")
+		)
+		(fp_line
+			(start 0.8 0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7298c7f0-860e-546f-aa3d-3ac1736df8d8")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+			(uuid "e6eb4bc8-a628-5613-b698-d7e3a9652ccf")
+		)
+		(pad "1" smd roundrect
+			(at -0.7875 0)
+			(size 0.875 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "LED4-")
+			(pintype "passive")
+			(uuid "711174af-3a82-522b-94c6-d1b84d267a2a")
+		)
+		(pad "2" smd roundrect
+			(at 0.7875 0)
+			(size 0.875 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(D_CH4-A)")
+			(pintype "passive")
+			(uuid "c5a9cc18-46fe-5ee5-b66d-ced59154f95a")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "3f600101-9643-57cf-856f-f5d54a0953d9")
+		(at 115.0 60.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D1_1"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "47807acf-f9a3-583b-ad8d-479cfd02c027")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "eb7e1a1a-cb92-5373-8f0e-c318abfe2ac1")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c516ef65-79a7-5db6-9667-236e998d2ffc")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a57f7fa-c514-5ea0-a660-59873d77a0bb")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9dfb202a-8065-5be4-9045-65a9f7841d18")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/267b13a0-cd0d-5d01-b377-b7486cffa856")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "9e1eb55e-4652-5b69-a12a-34c122bd0092")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6884b6b8-b814-5d29-a015-13023a31b147")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bac0bfdc-ba7b-53ab-8e43-f782efda0d60")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "2a9f0b10-e590-595a-9e44-2a3f8efa5b0a")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "3114edfc-a12b-578f-b8dd-80f780a80b0a")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "b02bb6f6-9e46-5c0f-9aca-c343699079b8")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "028ed2a5-5f39-5165-bad9-5ccb05100335")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "78b4e355-5f38-5da2-a2db-d140918ba741")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "bc0dd156-687c-5dc8-92f7-8dafa03a934f")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "f8d95a69-32b7-5b9d-bfc6-7d10d4d2c391")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "788a823e-df8e-5b15-87e6-42b7babfe9ed")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "c4417dc1-a12e-5e1e-96e5-a4a2cca1d6c9")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "5b3a873f-df79-563b-829b-50e4cbd5ba50")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "0b0ab00e-3837-5399-88d0-284959c70b92")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "b8b584dd-a583-5ce4-9b75-f5a68d115c55")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "5a61bbe2-d12d-5902-8083-0b8107313dc1")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "ee297bb3-0bcb-569c-a4a9-3290d13ce490")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "BANK+")
+			(pintype "passive")
+			(uuid "76328703-dcf6-528e-a71c-0e60f70f760d")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D1_1-K)")
+			(pintype "passive")
+			(uuid "961f37f6-e49e-5442-9141-61aa03a0f405")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "42d11fac-ce3e-5786-a72a-829baba0cb04")
+		(at 157.0 60.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D1_2"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "af6d0e0e-a230-59a0-b2f2-320440868f0c")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "f09d5b48-caa1-5b89-9da7-cee37a93cf4d")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb90bc49-d125-50e3-b387-caff2b340e97")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b56cef0-bfd8-5897-b762-438b7f5abc30")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11aed410-0e8c-5eac-b590-5b9dcc724768")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/b90ab7f6-6cc9-5037-985c-50f8f736e5bf")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "feb6d27a-02ef-585a-9b9d-19f25af7189f")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "43c19fb8-73ad-55b0-b9d0-5b442a45f1a5")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "031acbcd-be04-5aae-87b9-d28ba7283dc5")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "c090d7b6-0cbb-5d7c-842b-5074e6d4070c")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "09230dfd-e147-59d4-9d42-581c5c319a7f")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "f03ecf12-2101-5f76-a67f-f43d713298c6")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "f153251a-d4c7-560f-9409-5061cafca384")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "30682891-8c3f-5943-b81d-275d76e18a9d")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "6099350b-7eba-56b8-8658-00f292e0217f")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "45e9c7d4-3862-57a8-91ae-622378c5a42c")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "df4c01ae-cfd8-5408-b6b8-0f6415de5c96")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "6ca66d66-6ae9-5045-aae1-adc330c4bf57")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "b588a5ed-cd0e-5963-86d2-f40e7327f523")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "1d990ced-abee-5aaa-8924-e086af4fbdfd")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "00995e26-0835-502d-bda9-d12ed00ce72f")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "3c06a374-5eb0-502f-af61-2127b46f9e61")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "789e740d-0880-5b01-9ae1-097f6ee04d7f")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D1_1-K)")
+			(pintype "passive")
+			(uuid "666f7202-b729-5264-b5ea-fe3a1b7c2d0b")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D1_2-K)")
+			(pintype "passive")
+			(uuid "bf936c5f-1d2f-57fe-8a32-81fc6151294b")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "db7565a3-5c87-54f0-b26f-ab94a57e9416")
+		(at 199.0 60.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D1_3"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "ca8ad17c-6d6b-5b76-9bc6-30aa290daf5c")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "a6d794b8-702b-558b-a2f8-301870f2307f")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "121cd49f-20d8-5ab2-ad48-94642b1207cc")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8657d2b4-c3d2-53e5-8642-a974c42181fa")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a750aef5-b0fd-596a-a8a9-5aa18851aec8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/12d9d26d-999d-5b6a-8800-ba01a517abb1")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "9119e064-e46a-5e72-a780-ab347d39b8a5")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e767da93-893f-50de-ba09-629ab529e2e9")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f3a31d04-6ead-5d2d-a46c-d7b95641bb44")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "5bde1281-0240-5e7c-a83c-d1da68114a9f")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "fb71e920-0971-5bbd-bb77-b6bb1bd06727")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "5fb6e665-53a8-5704-bc85-d8b89da2d861")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "b95ae80e-d238-571e-a50b-0d48662e8b7f")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "563a1f95-4587-57b7-add6-46282e9bcb18")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "18209cda-652c-56b6-bf11-1b379d0f33c8")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "792bea5d-c160-593a-9e35-6824f39b96c3")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "d4ca0ac5-0e53-5133-b766-aa327c0b3908")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "7a70a58f-e7f7-5360-8848-52b3e1291a18")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "26618960-6462-51d4-9e8d-ed1e9b273e23")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "07bcf01b-0210-5f01-ad0e-5aa4ab5ae9ba")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "37b3f73a-ff16-5d59-9800-6a7b169d1897")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "41d0e98c-a1ee-5b83-8737-83ee3366f12c")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "004364ca-07c9-5fb0-9d27-19c1d2d4f6ea")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D1_2-K)")
+			(pintype "passive")
+			(uuid "78bef867-d0c1-54d3-923d-87b310337fc1")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D1_3-K)")
+			(pintype "passive")
+			(uuid "d9ad2af1-07e9-5bb7-aa9c-b6c2dd1478a3")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "6b98f2d7-7bca-5a7a-828d-c774f03d727c")
+		(at 241.0 60.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D1_4"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "c05ffa90-01b8-537a-a09d-30d7a96ed759")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "4bedc054-fc20-57a9-b824-24be90fd7173")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0930291-4f55-5594-a02d-62557e0ff5e3")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5de05f92-7353-5e10-8908-afd43b261374")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b66f0918-d5d0-50df-bfa7-2c6da4ba0bdd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/cc833837-babd-56e0-a93c-1912e32268d2")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "2bdee9a0-d5a7-5d99-96ce-ef2696213524")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "fc3db28f-eddf-57f9-8b6f-db610e2d0c59")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2d896d8e-8251-5a35-b51f-ba105797719c")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "a7b5c06d-6159-5c79-b34a-3cc3eee1799c")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "df02c919-29a6-5da0-8df0-8380bcd11832")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "6d1c8209-cff1-5016-9179-5d619a124161")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "6fa55cc3-b8d0-5bc7-9962-e8dcc02db617")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "0798d975-3a4b-5fb3-aeab-0f6252d5d1a1")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "8f05cd72-e321-53df-9a44-860ddd12349f")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "e73738dc-5751-5fae-b859-79179a2371cb")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "c503bbd3-9c3a-5a6b-a8d8-558d3d75e3ae")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "7b855d04-f606-55e6-882c-840a2a6c13f5")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "e6f440c8-9d3e-547d-bd90-83898b945fd9")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "7e8ad97f-c094-5888-b455-af5c04b645cc")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "f46ae222-e363-580e-86cb-dfa2d7a7b056")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "19b1bc1b-0b0c-5b8c-9e8e-a690b7a61cdf")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "89beb5bd-b9f9-559b-b081-026435a0b661")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D1_3-K)")
+			(pintype "passive")
+			(uuid "d0b42c8d-d1f9-5dd7-81c6-6b4131ac2600")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "LED1-")
+			(pintype "passive")
+			(uuid "f4969f24-241b-5e91-9d1e-92c9478b8eb5")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "77569d0c-f5a6-5088-8d72-40148d9b05d7")
+		(at 115.0 102.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D2_1"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "e65d02d9-83da-51f5-be5e-50462433cc1d")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "b918f3fc-58ca-55e6-8dfc-cce7a1747187")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12899a72-b208-5542-887f-95a183f39060")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6b64bc2-9d54-5be1-9533-9e255a9e591c")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "919278d2-c7a2-5bb9-8595-d82f838be797")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/9f88328e-0884-5c70-ab67-c3ae57ac273d")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "e91b8c77-81c1-59ff-befe-6735e0233b5d")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "71d9ae4a-142e-533d-bf59-4c981479834f")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "30cd8055-69e9-5db8-a408-be7ae4b1f78e")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "dd81a781-f0dc-580d-a41c-e4cf8701318a")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "50a14d1a-179d-5c2e-a12d-e27536cade02")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "07c93d1b-5b1c-5412-9c1d-268552c1b0ef")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "002220c9-060f-557b-8d9d-2c7c4ac4950e")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "d6808919-7e87-5f27-9f52-29d328100447")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "8da5801e-f667-5420-be4a-a7b4bb5dcdd1")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "8f129d00-5286-5692-a960-c47e77751e18")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "0706006a-b306-5ded-b0e8-cc3a34b9899e")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "2b33f80e-22cb-5c02-9c12-c9fac03647fe")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "3dae31f5-1442-52be-9b79-29f9527cf6e5")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "f298f480-39a5-5e6c-afb2-1f55627cec94")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "efae8fc9-46a9-5fa0-9b89-639191a2f5d9")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "cc4aca00-2b91-5a53-8082-fb66561cb0d3")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "6e7832d6-6e8a-56be-a5e9-d0554fe27f39")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "BANK+")
+			(pintype "passive")
+			(uuid "481c3561-91a3-5128-a711-f8979e7bcca2")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D2_1-K)")
+			(pintype "passive")
+			(uuid "3339ccdf-4257-5a52-98c5-87027b8f0687")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "66079d34-3c01-5dc1-bfab-98174246036e")
+		(at 157.0 102.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D2_2"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "b70649ec-9f70-5116-9384-2455a03a1984")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "4ff210d8-8c7d-506d-8f80-fe0a70d58233")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c68fc11-b7c5-547c-b3fd-2ae0f6174a52")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b662a66b-0c34-5822-b010-fb0f9204b022")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "641dd86b-352c-5a94-ab5c-c42bb08847fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/a91bc3a3-d3b4-552b-ae23-da58133589d1")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "0d80d07d-be8f-59b5-bd60-c010d376ca73")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1343a9f8-c007-5c91-87a2-32a88719e57f")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e5269394-6f81-5eaf-9697-fd874a5556e5")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "e8f9c2f2-c569-59e8-9bd3-8b5783f8eeb2")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "d3651b3b-c8b6-593e-8aab-9fb22fd47bc4")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "aebb30fc-1bed-5058-a420-b42239805835")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "afa5e571-c31c-5001-8bf9-bb899c3d7177")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "5746c0da-faf4-58d1-a2c7-796aa67cd066")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "30de0a85-2d63-5efc-9b55-0b9f937e37b5")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "bc63d20c-0651-5b9b-a2ee-d84f86ded235")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "0519e9d3-1eb6-5efd-955f-16c68b70324b")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "fe42628f-077b-5ebc-9ea3-5dd3e25fd4d9")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "f871957f-33b6-55b6-a37a-05f14a1a67ef")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "a1a732f0-01e9-5954-8ec0-ea2f8a82d953")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "33725783-9606-53b6-9754-804d445a53ca")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "f97e012b-f364-5a10-b7ee-1d328a2ca555")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "c2fb5f82-1a35-50eb-a2b3-3b77f88fe16a")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D2_1-K)")
+			(pintype "passive")
+			(uuid "3d7f9949-61c8-5064-a6c3-ebace27cf342")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D2_2-K)")
+			(pintype "passive")
+			(uuid "6da86088-666f-578d-8866-06f5aaa836d1")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "c383bde3-49d5-5a85-9cd7-d0bf2f7f094a")
+		(at 199.0 102.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D2_3"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "ee569207-b700-5b69-adc0-b5c6d9485c9e")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "babcdd58-9431-5e52-b532-aefaaef07a14")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a25ee027-1bb0-5dfe-9a39-f90494bf3d6a")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "32499c2f-5e44-56e0-98e6-3d0d8ae71b41")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc17182e-02cd-57be-804e-486518003d80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/5df602da-49c4-5512-ac96-01c44a6bd0d2")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "1d9db197-9be9-5c39-aaa4-2773de41ddf5")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c8aabfed-41bd-5f67-aeef-90f47728684f")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e26f662a-eeef-507b-867e-80215111f7d2")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "c8167a79-aaa3-5f2a-bd43-72998f650715")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "a9840f1d-8ebf-50ca-ae95-881e1fd3a608")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "bb227311-aced-5dd0-912f-4be7b8a547e7")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "7830561d-c47c-5b87-a8e9-7bdcf3c86cae")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "c01688f5-a5ab-59cf-a6ec-8931fe674517")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "0289625c-2196-5c29-81d3-3224afd0707a")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "c4bfedea-d9bd-5e5e-9d56-ed4a4b2dbd53")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "d34d8d64-15ce-5a34-86a7-24f6e3d472ce")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "897baed9-2d19-5db7-9db8-38def9890ea9")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "6b5b0aac-5938-50be-936e-d4eec138f2f6")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "090b618d-52dd-5600-8bd6-30d8bcb4e3c6")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "d33b1a85-e1d5-5681-aa98-31108a0f483d")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "e98af08f-2fd6-5bf5-9476-db4f94e8911c")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "4cc07231-86ab-5043-a1cb-73e9c6237776")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D2_2-K)")
+			(pintype "passive")
+			(uuid "725db636-623f-510f-9755-fe045f5b5517")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D2_3-K)")
+			(pintype "passive")
+			(uuid "ba9e9b7e-c340-51dd-99a1-992b37f30309")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "bf5516a1-8b22-5c82-97ea-5ece5202a6a6")
+		(at 241.0 102.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D2_4"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "7914fbf2-c311-5662-b955-79c126b2502b")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "16ee62c2-e8bc-5276-824f-c86b13700f0c")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c9f097a9-8e0e-518a-9af6-4a0e5ddd81d7")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c33bb80a-84b9-5124-8203-7091733ae667")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8eef771c-7dda-53d4-a442-fcc3a5faa647")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/3e8b4263-4d62-5fac-ba88-577ab0d8ca38")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "ead81639-060c-5aa8-abd4-cf2906cc75fa")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b1812e50-8f5e-5494-b0fd-e3388a1487dc")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "94a79247-dc21-5740-8ad3-f98b5e8f324a")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "ff73bca9-30aa-54cf-b73c-d6b9988a778d")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "764a54e4-bbd1-58b6-9b0e-a6415514ece9")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "a8b6eaf6-f4e4-5ccd-808e-5a32f61e0b85")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "35fdbe59-4c0e-5b70-bfb0-3ffb717bc3b1")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "80ff3e6c-5f52-5a32-8f2f-97ff10f7a47c")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "3df51a44-9145-5e49-a79c-bdd8163784e7")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "9a1f3fc4-7e00-582d-a353-af3fb2b930f6")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "d4dc5263-2f6b-5bc7-952b-ed1769b767d3")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "8458f688-2bb5-545e-a32a-92e7cdd904aa")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "0e21fdce-d568-5c1c-88ff-7408f2ed1c0d")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "77573b8c-58d3-5813-9777-a628e7ca1d33")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "40749341-63b2-5642-9acd-0992d26cf65e")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "1fcc7493-7405-510d-9156-216581edda6c")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "83fdafe7-6efc-5880-a5f6-8c549ede8d65")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D2_3-K)")
+			(pintype "passive")
+			(uuid "a05928a5-c732-5f35-8da8-6640f0e8eb79")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "LED2-")
+			(pintype "passive")
+			(uuid "571125c6-8097-52c4-a6c1-d76f0c17a632")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "ef744987-42ce-53de-8c30-0c724bdc7a87")
+		(at 115.0 144.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D3_1"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "bf2414f8-c7af-5ffc-9362-3f36db694468")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "95cee8af-2add-535b-b660-4aa3ef5cc54e")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "afff400c-3fad-52dd-b907-206c12cdde22")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99956ad9-5277-54ad-8283-5f6ae6c7f02d")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89141235-6252-5632-ac1c-496ce8234637")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/7fe970af-5ca6-5446-8f3d-55214ab02a95")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "55b9ba64-6c39-551b-b5af-c642854d5d1d")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5c8b6c06-558f-5973-9dfd-a62be93126b6")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "10b9c5d8-240a-59b4-8fd0-0e4b774d77e1")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "8bbd1b60-9b4f-5341-a7d5-a95dc534b85d")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "6fbf163a-7a0e-5cc0-a082-690d95db5ab5")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "e2d74bdd-4fd0-57e5-8517-079b21686101")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "b1f3e17d-b85a-5c76-a4ae-be77783f331c")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "1a66e914-a46a-5768-aec5-b428b76c6bc8")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "8aee0cd5-be70-5676-af70-52b6579fb407")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "3847327d-5d28-5106-aaf7-c217009d4d8e")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "0285376c-792a-542a-a327-0f69523dd86a")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "0caccc44-39c4-5a2a-8f48-709f9aef0645")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "e64ac4aa-7720-5c53-8c8a-aaa9b4a56d33")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "78002caa-8006-5d02-8866-82e090ac7540")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "707c43b3-474a-5b23-bd7d-101dede7bfc3")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "47974399-b1b4-5d6b-977c-c5989502b3e3")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "158758ae-d4d0-5836-afb4-dc5ec312e0c4")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "BANK+")
+			(pintype "passive")
+			(uuid "0291ed9e-e8a2-539a-9b97-f2ab546f23b9")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D3_1-K)")
+			(pintype "passive")
+			(uuid "4eddf663-1efb-58a6-b253-c21a97978f76")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "51964a70-427d-5d12-a26c-5949d692d591")
+		(at 157.0 144.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D3_2"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "e5ce5d69-4ecc-53c3-9a1e-9298153349b8")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "218e901e-176b-5304-b27e-2c3711ee3250")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2fb73994-5d0a-5a81-9ac1-f45e64f4423b")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c9c55dfb-6673-588a-9faa-4c39e9135f36")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5ed55bb-11bd-5e2c-a218-fcbaf3834b0e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/b0155cb6-6f30-5158-8c8d-c82f0bb37542")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "dbef64f3-fa31-5fd1-a226-b9c88493b195")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c0f79857-c2f2-51b8-8c6a-58f2ff530084")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "284ea6d6-dde4-52b5-9893-b2072dfcb681")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "5f079757-b2f8-5a01-b248-cc31e99f893a")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "43aba6c2-5efb-5d0c-95f5-fd07087dc6b4")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "1e7f987e-062a-5287-a9cd-c231990b570a")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "66bbb391-b445-5e4a-aa11-7359f31f5975")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "ac0b1bc1-f4fb-5092-83ca-9a5b69d8c4b7")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "313a9a15-9d59-59ae-96e9-b327bc1dac9a")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "f40d3d45-585f-5a8c-a0e7-e935f87f04a4")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "fe91861f-832c-573a-af25-420ee73c4b1b")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "5710c60e-02a1-5b62-a8f5-563c8ba2bdcb")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "5b938568-e330-5de2-946d-aa299f235d1b")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "a82af7b1-129c-5d09-a242-014dbd8f2705")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "75ae40cc-db86-5308-888c-7fdc63dd83d9")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "35fa9924-eca3-58cd-97c7-06397377fb88")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "ff9c3008-789f-57a9-9d77-05516e5f46aa")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D3_1-K)")
+			(pintype "passive")
+			(uuid "1e7f8127-660c-53cd-aaec-d21fde7eeb78")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D3_2-K)")
+			(pintype "passive")
+			(uuid "5f917bc0-657c-5ceb-832e-d1b47a0cbdbb")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "590d57c1-1dee-5566-8caf-2d837bb930bd")
+		(at 199.0 144.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D3_3"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "93467f1c-3ba2-552d-b724-d6fcbe2a9790")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "ff2c78e1-f380-579d-afbc-6729db7459fa")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8fd5d90-45f6-5298-952c-8912ec10dab6")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0555aac1-e047-5e3e-8b1d-7da28aa2ad11")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63bc2dc9-6818-561d-9d16-9801bce9fbc7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/13e6065a-4617-5446-b71c-4cbad90806a3")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "ccb5af71-efc3-5bdd-b2ec-8d741312ee9e")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "48113530-338e-5c15-b34b-4d1bce2aeddd")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "de24c3a1-6c7b-53d8-8201-bd83211a1f7c")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "48ac605b-c388-56ec-95df-972fe65ef799")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "94819136-1fd2-505d-bca7-606eaead6dde")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "d263c8b0-5974-5782-937f-c8a551ea2156")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "c67f4903-6050-5334-8a6e-28845a5ecd5d")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "ae87f9a7-1e40-57da-9d01-09772e093feb")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "99574bcb-b83a-5c40-a68b-42d19e25b4cb")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "d069707f-de53-576c-b2fd-922b54dfafae")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "78430f1d-1e14-5f1e-92e8-387cd7492b29")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "da766bfc-2c71-5977-9333-7077d5bee40f")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "ae3e0e9d-874d-59d7-8e80-101fb6ad6de5")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "0305f012-52dc-5890-9bf7-68b35dfc7505")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "7e3b44d0-9c6d-5b50-99fa-bf1376e0184b")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "6ed5031b-1765-5037-b6c5-a35ebef2b467")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "7445928f-eea9-5376-a38e-0e29369e503f")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D3_2-K)")
+			(pintype "passive")
+			(uuid "f772dfc8-3531-5f0f-9ed6-c0088f452f9f")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D3_3-K)")
+			(pintype "passive")
+			(uuid "e9a0fff2-4348-5f18-aa4e-fd51094efe23")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "e9b8ff43-cc4b-5f1c-9d45-909f9c83f2d7")
+		(at 241.0 144.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D3_4"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "820a111d-0102-5535-9381-906eb63d53a5")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "b8f28404-07da-5a4d-a0a5-48521c19f088")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ac53594-f827-549e-a778-cb9d952164d7")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d59b7250-988c-5b7d-95ae-d435867cb2e5")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11789299-1ace-54e6-9697-4361372cd9ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/7f8616f6-3abd-5c28-b5de-2d06b3842d28")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "beec34de-724b-582c-9be9-e31d43fd538b")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e8e98fc5-d65c-56f1-b8b8-9476dcc71bd1")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6597fb50-9436-5c04-bd48-13c1e82c0343")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "a56ecb30-a80e-54a0-9f5f-ffa122727104")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "6751568c-fb3d-59cf-bd2a-22069ac077e5")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "a5852bcd-1a0b-5cb7-9410-b43f5453ca63")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "3348d253-e11b-532b-b6a9-d411080d768a")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "6bd358ee-5a61-573f-b774-0b1e6836bc13")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "025d199c-2e5e-54b0-ad28-a1692f811f87")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "96247ab2-cf76-5c05-a957-5af6531d696f")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "a1a34c92-d608-5ec5-b92e-229612ecb784")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "23aeec4d-b64d-5a28-b10c-20c447f310fe")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "dc3d6475-ca78-5bfb-935f-a2a8de2b6dde")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "4b37934e-ff42-55a7-be2c-1fb57429dd4e")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "43313822-576d-5afb-b4c7-4f229b37fe85")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "c8ada4c3-2cca-5a53-8ab0-cb55f94314eb")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "ca70e77b-61d1-5473-8c11-2c9444744d36")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D3_3-K)")
+			(pintype "passive")
+			(uuid "ee75b230-518b-53a7-bc18-484129303b93")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "LED3-")
+			(pintype "passive")
+			(uuid "5a1e7dd9-95e4-5211-b7d2-147ec15eb359")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "6bf687ae-696e-5847-9ad4-97023f0706b2")
+		(at 115.0 186.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D4_1"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "4a6b09eb-42b1-5a99-8100-920e06fda4fc")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "c0142f7f-d0c2-5026-a158-49e2a1778946")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "227b5515-c111-59cf-8705-250aa2c59a68")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0fb6bc8d-e8ba-51b2-959e-12028c6562aa")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52e48075-02b9-5ea4-ab46-ddc8c404eb61")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/522e9afd-d9bf-5920-82e0-be6d00b3f7db")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "c8fcbb7a-2450-54d8-91b3-6f4e75da501c")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b9266bb5-d4dc-5a76-a58a-8aea0b4dd032")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "14a1a725-2cf4-55fd-8135-31d392fb1c61")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "77170fe2-7837-566b-90c7-2cf94d1f7430")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "e70da703-b0f8-5e5b-8430-ef9e4fb66d4c")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "cae32bf0-d540-5709-a611-d44db21cd660")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "1aa2bc5e-b645-5a8c-aaf2-e49474a26aa0")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "00d3424d-2549-5b0d-a9d4-afe519828f68")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "2ff6e047-27be-5081-97af-17f659547d0b")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "85db2baa-2385-5a07-8799-ce422250fffa")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "f46afebd-7e94-57bf-b8c1-524dd082eeda")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "1e993e49-4413-577b-a07c-a10f22fbf4ec")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "12324950-8d1f-5572-800b-b39d223e5a2f")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "54378534-1838-5e32-9743-32ae786efb47")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "3f231c59-7c3b-5302-a2a4-374d7f78775f")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "fec3dfda-2ff4-5b7e-9478-8c0a1fefbb0b")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "d518682a-0bfe-5a49-bfef-c14703bf6843")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "BANK+")
+			(pintype "passive")
+			(uuid "ca6291ea-3fed-5d5e-b8a7-f73e77221d5d")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D4_1-K)")
+			(pintype "passive")
+			(uuid "870581a8-6d1d-5f8d-accf-3056613b72d8")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "d7d33b3b-d4de-512a-ab43-8e2b010dbc20")
+		(at 157.0 186.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D4_2"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "cb13dfb5-ee37-57ef-b3a7-73aa1442f265")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "eda75a8b-1d5a-54a7-8b9a-a405857f3019")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfb8e11c-15cb-5161-96a9-61f6940f644b")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55ee9a01-1d8a-5975-b415-82bdf453b5d0")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0579ba3-a395-57bd-9107-f0276b4e62a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/5d1492c5-8a26-5b29-82fe-291b4f255092")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "bf097f3b-7916-51b2-a886-194222dfc2d0")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6c82bbbc-60db-5fd6-9805-2f7ad97050e2")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e6b279a1-353c-5983-af47-8fa01406e6e8")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "ed543ae5-8ca0-5a50-9998-cdbe48257d68")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "b5c2bae2-b72a-5d23-a801-ba63bbe94f05")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "eadd4491-cc53-5784-a5aa-de860c5dda29")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "89281817-9b5e-5fb3-a200-4ba711d40cd0")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "bb6d54bc-dd00-57b4-880e-da0b733b7cf5")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "1254253b-7e00-597a-bf29-3b383dc6e00d")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "013a7e1b-7048-5371-9e24-c566683b6c50")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "7a90d777-bf41-5269-99ab-ebb6a80869b2")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "34240eb5-a871-5168-a2f0-37e6fe419690")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "4f285b41-f272-5873-bc8a-6890c2a9381b")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "96b04c59-b03b-5614-9a6f-13ba687a04e3")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "1edc9969-4df5-5418-9c19-8a4a7564215c")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "4777a90c-edd6-58ae-bb2d-0b7288b388e8")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "b1515723-5ba9-5b5e-a6db-2127ea8f249f")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D4_1-K)")
+			(pintype "passive")
+			(uuid "8fced5f6-5ebe-553c-8fe1-4a9798f3577a")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D4_2-K)")
+			(pintype "passive")
+			(uuid "3469ba89-9f31-5e96-9120-181a27947a17")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "189d1307-82d4-5853-8850-a3e3a1cdc121")
+		(at 199.0 186.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D4_3"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "73a15fd5-7b57-5f20-9e41-1e87990d213a")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "349e80c5-b993-53ad-bb46-c2e751d47b20")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f822ec92-9538-5e8e-acef-c62c8d78993f")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6aeae098-9f19-5ed1-b9fd-4d19cb5fbb17")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3a7a132-8d44-51b0-90ca-16e6231d6d69")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/e9b72fed-9718-5e0a-b63d-75d0543afab4")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "4405fcae-356a-5ae5-af78-250c2e8c117e")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "efb943f2-3951-58fc-afec-c4e0f1309915")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6b770dc3-cae9-553a-97d6-7083484f7ee4")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "5782eafb-ea4f-5bc1-b12e-3da5f3788f70")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "b90b75fe-8699-507a-8341-483cc16adeba")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "0c254809-71f8-5738-b560-e7caef542f9b")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "ba9978af-327a-5121-943c-c1dfe192cb89")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "46603dc2-6960-53c2-9b24-eb8f60a13988")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "6f8cd00e-0001-558f-9004-cd76d1d50185")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "96221f67-593a-5c00-9c05-5eca0c47260c")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "55e66c0f-d6e4-5986-8f2e-b8a43871dc6b")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "4625ed94-b205-5ea3-845e-9cd08d80f53c")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "fde7d7a9-b88e-568d-bf35-cc8ba20d1774")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "df2a1232-19ec-575d-9858-032ba579782e")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "c62da470-add9-5aea-9be8-6ea0f4d2012e")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "2703a2b2-5b86-598f-850a-adafe1ccbcd7")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "022749e5-13f0-5420-b744-c8c189709a79")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D4_2-K)")
+			(pintype "passive")
+			(uuid "0d625e96-43d4-55e6-8241-b7b847374d37")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D4_3-K)")
+			(pintype "passive")
+			(uuid "de76fa25-905d-5139-af07-0e21651ac654")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LIB_XFLC20:XFLC20_COB_35mm"
+		(layer "F.Cu")
+		(uuid "7eb23c8e-8d2a-5c5d-a599-41217895f374")
+		(at 241.0 186.0)
+		(descr "Cree XLamp XFLC20 6V COB LED, Dia 35.0 mm (34.0 mm flats), LES 22.6 mm, 2x M3 (29.0 mm), top solder pads (+ A pin 2 left, - K pin 1 right), per CLD-DS375 REV 2A p.25")
+		(tags "Cree XLamp XFLC20 COB 35mm 6V LED")
+		(property "Reference" "D4_4"
+			(at 0 -19.5 0)
+			(layer "F.SilkS")
+			(uuid "8f3a3451-aca7-5a40-b13a-c3ce96922501")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.2)
+				)
+			)
+		)
+		(property "Value" "XFLC20"
+			(at 0 19.5 0)
+			(layer "F.Fab")
+			(uuid "9f8f3205-c19d-5bdd-9050-c33dbbc16129")
+			(effects
+				(font
+					(size 1.2 1.2)
+					(thickness 0.18)
+				)
+			)
+		)
+		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fa1e54b-e39e-5398-9ea3-b4bd79da76f7")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c452eba3-aa3d-5376-8772-98d7af1da4c5")
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "XFLC20-H0-0000-0B000A65E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "decf0c7d-e9b6-5829-8e31-9c0fef070896")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/6a186ed3-5902-5e7c-ad33-789ed025244a")
+		(sheetname "/")
+		(sheetfile "LEDS.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 17.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "268bdf20-bf4f-5fd9-943a-28bb82810bf8")
+		)
+		(fp_line
+			(start -17 -4.15)
+			(end -17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "32d0fa92-9928-5b48-9d32-fa6110431958")
+		)
+		(fp_line
+			(start 17 -4.15)
+			(end 17 4.15)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "44892fa0-1d23-572d-b490-102acdea017b")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 11.3 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "3f29c5bb-21dc-5ed1-a938-312958c97eac")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12 0)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "66a600f6-b2bc-5c18-ab18-888751a246d0")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.75 0)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "16dc5a0d-9d78-5ccf-a720-2d154c702870")
+		)
+		(fp_circle
+			(center -5.5 13.5)
+			(end -4.35 13.5)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "11d76eb7-1668-5472-bf0a-d4402bb5f2e7")
+		)
+		(fp_rect
+			(start 4.35 12.35)
+			(end 6.65 14.65)
+			(stroke
+				(width 0.12)
+				(type dash)
+			)
+			(fill no)
+			(layer "Dwgs.User")
+			(uuid "7832d1ef-beff-5019-a166-dc6f72b709da")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 18 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "fc90fa97-eb87-5f64-b0b7-3c305abf22f7")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 17.65 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "24e205ea-a0f5-5204-9949-e85816a0d5d6")
+		)
+		(fp_text user "+"
+			(at -8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "5d38f014-502d-5c40-ad9b-08fbd26216cf")
+		)
+		(fp_text user "-"
+			(at 8.5 -13.5 0)
+			(layer "F.SilkS")
+			(effects
+				(font
+					(size 1.6 1.6)
+					(thickness 0.3)
+				)
+			)
+			(uuid "ea95c02d-925c-5b99-88c4-c1e94c21b7e1")
+		)
+		(fp_text user "+"
+			(at -8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "27e22baa-2b49-5777-91fd-a91a301bdce0")
+		)
+		(fp_text user "-"
+			(at 8.5 13.5 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.4 1.4)
+					(thickness 0.25)
+				)
+			)
+			(uuid "39b5a07d-ea93-50a0-9d81-fd80106424ea")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.25)
+				)
+			)
+			(uuid "6c984028-75c8-5e55-81a7-b50cbcef0714")
+		)
+		(pad "" np_thru_hole circle
+			(at -14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "bae6cc08-444d-5eec-b197-b6df13fd2da4")
+		)
+		(pad "" np_thru_hole circle
+			(at 14.5 0)
+			(size 3 3)
+			(drill 3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "c9bec8d7-b3c6-5d62-ad18-b206df3e2cf2")
+		)
+		(pad "2" smd circle
+			(at -5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(D4_3-K)")
+			(pintype "passive")
+			(uuid "b669628a-071f-5f52-b2fc-aa9ee8d9059a")
+		)
+		(pad "1" smd rect
+			(at 5.5 -13.5)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "LED4-")
+			(pintype "passive")
+			(uuid "332d0ae4-2468-5d41-b1a9-ab7f48e2bbad")
+		)
+		(embedded_fonts no)
+	)
+	(embedded_fonts no)
+)

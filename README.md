@@ -5,6 +5,7 @@ Complete hardware schematics, KiCad 10 PCB projects, custom component libraries,
 > **Current Status (`2026-11-30`):**
 > * **Main Board** (`esquematicos/retangular deep/main/`): **187 components**, **0 ERC errors/warnings**, all footprints verified & imported (`F8`) onto `buck.kicad_pcb` (**ready for component placement & routing**).
 > * **Capacitor Bank Board** (`esquematicos/retangular deep/banco/bank/`): **20 components** (`19 × 1000 µF / 50 V` + `J_BANK1`), **0 ERC errors/warnings**, all footprints verified & imported (`F8`) onto `bank.kicad_pcb` (**ready for component placement & routing**).
+> * **LED Matrix Board** (`esquematicos/retangular deep/LEDS/`): **32 components** (`16 × XFLC20` `4 × 4S`, `J_LED_IN1`, `4 × 22 µF / 50 V`, `TH_LED1`, `5` status/blink LEDs), **0 ERC errors/warnings**, **0 schematic parity issues** on `LEDS.kicad_pcb` (**unrouted, ready for PCB layout**).
 
 ---
 
@@ -14,7 +15,9 @@ Complete hardware schematics, KiCad 10 PCB projects, custom component libraries,
 | :--- | :--- |
 | [`esquematicos/retangular deep/main/`](esquematicos/retangular%20deep/main/) | **Main PCB KiCad 10 project** (`buck.kicad_pro`, `buck.kicad_sch`, `buck.kicad_pcb`, `buck_schematic.pdf`, `fp-lib-table`, `sym-lib-table`) — consolidates input protection, `LM51770` buck-boost charger, `5 V` + `3.3 V` aux power, `STM32G491` MCU, CAN / RS-485 / optical trigger, and the **4-channel linear LED driver** |
 | [`esquematicos/retangular deep/banco/bank/`](esquematicos/retangular%20deep/banco/bank/) | **Capacitor Bank PCB KiCad 10 project** (`bank.kicad_pro`, `bank.kicad_sch`, `bank.kicad_pcb`, `bank_schematic.pdf`) — `19 mF` pulse-energy storage bank (`19 × 1000 µF / 50 V`) + `J_BANK1` power interconnect |
-| [`LIB_LM517701DCPR/`](LIB_LM517701DCPR/), [`LIB_NVMFS6H836NLT1G/`](LIB_NVMFS6H836NLT1G/), [`LIB_SMCJ60A/`](LIB_SMCJ60A/) | Custom symbol/footprint libraries (`IC1`, `M1`–`M4`, `Q3_1`–`Q3_4`, `TVS1`), pre-linked via portable `${KIPRJMOD}` project tables in `main/` |
+| [`esquematicos/retangular deep/LEDS/`](esquematicos/retangular%20deep/LEDS/) | **16-LED Matrix KiCad 10 project** (`LEDS.kicad_pro`, `LEDS.kicad_sch`, `LEDS.kicad_pcb`, `LEDS_schematic.pdf`, `fp-lib-table`, `sym-lib-table`) — `4 × 4S` Cree `XFLC20`, `J_LED_IN1`, `4 × 22 µF` MLCCs, `TH_LED1` (`10k NTC`), and `BANK+` / channel blink LEDs |
+| [`LIB_LM517701DCPR/`](LIB_LM517701DCPR/), [`LIB_NVMFS6H836NLT1G/`](LIB_NVMFS6H836NLT1G/), [`LIB_SMCJ60A/`](LIB_SMCJ60A/), [`LIB_XFLC20/`](LIB_XFLC20/) | Custom symbol/footprint libraries (`IC1`, `M1`–`M4`, `Q3_1`–`Q3_4`, `TVS1`, and `XFLC20` `Ø35 mm` COB), pre-linked via portable `${KIPRJMOD}` project tables in `main/` and `LEDS/` |
+| [`XLamp-XFLC.pdf`](XLamp-XFLC.pdf) | Cree LED `XLamp XFLCxx` family datasheet (`CLD-DS375 REV 2A`, covering `XFLC05`–`XFLC20`) |
 | [`LASET_Deep_Unit_Project_Guide.pdf`](LASET_Deep_Unit_Project_Guide.pdf) | **Start here!** Printable end-to-end handover guide covering architecture, schematic blocks, connector pinouts, BOM alerts, and PCB layout rules |
 | [`Main_and_Bank_Footprints_Assignment_Guide.pdf`](Main_and_Bank_Footprints_Assignment_Guide.pdf) | Verified 1-to-1 footprint & BOM checklist for all `187` Main + `20` Bank components |
 | [`main-1.pdf`](main-1.pdf) | Full theoretical power calculations, thermal/SOA analysis, pressure cylinder mechanics, and LTspice sizing report *(in Portuguese)* |
@@ -54,10 +57,10 @@ ROV Tether (10-60 V DC, CAN, RS-485, TRIG)
 └──────────────┬───────────────────────────────────────────┬───────────────────┘
                │ J_BANK1 (2x3 Header: BANK+ / GND)         │ J_LED_OUT1 (1x8 Molex)
                ▼                                           ▼
-┌─────────────────────────────────────────┐   ┌────────────────────────────────┐
-│ BANK PCB (.../banco/bank/) — 20 Parts   │   │ Remote Oil-Filled LED Matrix   │
-│  CB1..CB19 (19 x 1000 uF / 50 V, 19 mF) │   │  4 x 4S XFLC20 LEDs + NTC_LED  │
-└─────────────────────────────────────────┘   └────────────────────────────────┘
+┌─────────────────────────────────────────┐   ┌─────────────────────────────────────────────────────┐
+│ BANK PCB (.../banco/bank/) — 20 Parts   │   │ LED Matrix (.../LEDS/) — 32 Parts                   │
+│  CB1..CB19 (19 x 1000 uF / 50 V, 19 mF) │   │  4x 4S XFLC20 + 4x 22uF MLCC + TH_LED1 + 5 LEDs     │
+└─────────────────────────────────────────┘   └─────────────────────────────────────────────────────┘
 ```
 
 ### Subsystem Breakdown
@@ -79,8 +82,9 @@ ROV Tether (10-60 V DC, CAN, RS-485, TRIG)
 ### Connectors (`Main` & `Bank`)
 * **`J1` (`Molex_Micro-Fit_3.0_43650-0815_1x08` — ROV Input Bulkhead):**
   `1: GND` | `2: V_BAT_RAW (to fuse)` | `3: CAN_H` | `4: CAN_L` | `5: RS485_A` | `6: RS485_B` | `7: TRIG_A` | `8: TRIG_B`
-* **`J_LED_OUT1` (`Molex_Micro-Fit_3.0_43650-0815_1x08` — Oil LED Head):**
+* **`J_LED_OUT1` (`main`) ↔ `J_LED_IN1` (`LEDS`) (`Molex_Micro-Fit_3.0_43650-0815_1x08`):**
   `1: BANK+` | `2: BANK+` | `3: LED1-` | `4: LED2-` | `5: LED3-` | `6: LED4-` | `7: NTC_LED` | `8: GND`
+  *(On the `LEDS` board: `4 × 4S` `XFLC20` (`6500 K`), `C_LED1`–`4` (`22 µF/50 V`), `TH_LED1` (`10 kΩ NTC`), `D_BANK1` (`RED`, `15 kΩ`), and `D_CH1`–`4` (`GREEN`, `10 kΩ`) blink LEDs across each chain).*
 * **`J_BANK1` (`PinHeader_2x03_P2.54mm_Vertical` — Main ↔ Bank Interconnect):**
   `1, 3, 5: BANK+` | `2, 4, 6: GND`
 * **`J_SWD1` (`PinHeader_1x04_P2.54mm_Vertical` — ST-Link Debug):**
@@ -95,9 +99,9 @@ ROV Tether (10-60 V DC, CAN, RS-485, TRIG)
 
 ## 4. Opening the Project in KiCad 10 (Zero Extra Setup)
 
-1. Custom libraries (`LM517701DCPR`, `NVMFS6H836NLT1G`, `SMCJ60A`) are registered automatically via **project-specific tables** in [`main/fp-lib-table`](esquematicos/retangular%20deep/main/fp-lib-table) and [`main/sym-lib-table`](esquematicos/retangular%20deep/main/sym-lib-table) using `${KIPRJMOD}/../../../LIB_*` relative paths — **do not move `esquematicos/` away from `LIB_*` without updating those paths**.
-2. Open [`esquematicos/retangular deep/main/buck.kicad_pro`](esquematicos/retangular%20deep/main/buck.kicad_pro) and [`esquematicos/retangular deep/banco/bank/bank.kicad_pro`](esquematicos/retangular%20deep/banco/bank/bank.kicad_pro) in **KiCad 10**.
-3. Both schematics have already been updated (`F8`) into `buck.kicad_pcb` (`187` footprints, `147` nets) and `bank.kicad_pcb` (`20` footprints, `2` nets) and pass ERC with **0 errors**.
+1. Custom libraries (`LM517701DCPR`, `NVMFS6H836NLT1G`, `SMCJ60A`, `LIB_XFLC20`) are registered automatically via **project-specific tables** in [`main/fp-lib-table`](esquematicos/retangular%20deep/main/fp-lib-table), [`main/sym-lib-table`](esquematicos/retangular%20deep/main/sym-lib-table), [`LEDS/fp-lib-table`](esquematicos/retangular%20deep/LEDS/fp-lib-table), and [`LEDS/sym-lib-table`](esquematicos/retangular%20deep/LEDS/sym-lib-table) using `${KIPRJMOD}/../../../LIB_*` relative paths — **do not move `esquematicos/` away from `LIB_*` without updating those paths**.
+2. Open [`esquematicos/retangular deep/main/buck.kicad_pro`](esquematicos/retangular%20deep/main/buck.kicad_pro), [`esquematicos/retangular deep/banco/bank/bank.kicad_pro`](esquematicos/retangular%20deep/banco/bank/bank.kicad_pro), and [`esquematicos/retangular deep/LEDS/LEDS.kicad_pro`](esquematicos/retangular%20deep/LEDS/LEDS.kicad_pro) in **KiCad 10**.
+3. All three schematics pass ERC with **0 errors/warnings** and have been synced (`F8`) into `buck.kicad_pcb` (`187` footprints, `147` nets), `bank.kicad_pcb` (`20` footprints, `2` nets), and `LEDS.kicad_pcb` (`32` footprints, `19` nets, `0` parity issues — unrouted).
 
 ---
 
