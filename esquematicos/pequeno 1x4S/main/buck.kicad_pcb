@@ -35941,6 +35941,18 @@
 			)
 		)
 	)
+	(gr_text "6 CANAL LED (Q3 + R_S)"
+		(at 25 28 0)
+		(layer "Dwgs.User")
+		(uuid "81478374-f42b-4e40-9cee-dafcf6a84974")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.3)
+			)
+			(justify left)
+		)
+	)
 	(gr_text "4 5V + 3V3"
 		(at 25 194.946 0)
 		(layer "Dwgs.User")
@@ -36013,20 +36025,8 @@
 			(justify left)
 		)
 	)
-	(gr_text "6 CANAL LED (Q3 + R_S)"
-		(at 173.188342 107.71778 0)
-		(layer "Dwgs.User")
-		(uuid "81478374-f42b-4e40-9cee-dafcf6a84974")
-		(effects
-			(font
-				(size 2 2)
-				(thickness 0.3)
-			)
-			(justify left)
-		)
-	)
 	(gr_text "7 DISPARO (TRIGGER)"
-		(at 201.694344 150.973918 0)
+		(at 206.519999 194.946 0)
 		(layer "Dwgs.User")
 		(uuid "40ce06ec-812a-49a9-8dd0-31add7728010")
 		(effects
