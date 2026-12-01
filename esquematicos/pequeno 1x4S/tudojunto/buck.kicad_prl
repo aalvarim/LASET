@@ -35,7 +35,6 @@
       "footprint_anchors",
       "grid",
       "footprints_front",
-      "footprint_references",
       "tracks",
       "drc_errors",
       "drawing_sheet",
