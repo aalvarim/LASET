@@ -10281,33 +10281,35 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Switching:LM5164DDA"
+		(symbol "Regulator_Switching:LM5017MR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -8.89 11.43 0)
+				(at -7.62 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "LM5164DDA"
-				(at 5.08 11.43 0)
+			(property "Value" "LM5017MR"
+				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias"
+			(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm_ThermalVias"
 				(at 1.27 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10315,21 +10317,12 @@
 				(effects
 					(font
 						(size 1.27 1.27)
+						(italic yes)
 					)
+					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm5164.pdf?ts=1598311864250&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FLM5164%253FHQS%253DTI-null-null-octopart-df-pf-null-wwe"
-				(at -7.62 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "1A synchronous buck converter with ultra-low IQ, 6V - 100V input, adjustable output voltage, HSOP-8"
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm5017.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10340,7 +10333,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "step-down dc-dc buck regulator adjustable"
+			(property "Description" "600mA, 100V Step-Down Switching Regulator, PowerSO-8"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10351,7 +10344,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "HSOP*1EP*3.9x4.9*P1.27mm*"
+			(property "ki_keywords" "Step-Down Switching Regulator High Voltage"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10362,10 +10355,21 @@
 					)
 				)
 			)
-			(symbol "LM5164DDA_1_1"
+			(property "ki_fp_filters" "SOIC*1EP*3.9x4.9mm*P1.27mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LM5017MR_0_1"
 				(rectangle
-					(start -10.16 10.16)
-					(end 10.16 -10.16)
+					(start -7.62 7.62)
+					(end 7.62 -10.16)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -10374,10 +10378,12 @@
 						(type background)
 					)
 				)
+			)
+			(symbol "LM5017MR_1_1"
 				(pin power_in line
 					(at -2.54 -12.7 90)
 					(length 2.54)
-					(name "GND"
+					(name "RTN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -10393,7 +10399,7 @@
 					)
 				)
 				(pin power_in line
-					(at -12.7 7.62 0)
+					(at -10.16 5.08 0)
 					(length 2.54)
 					(name "VIN"
 						(effects
@@ -10411,9 +10417,9 @@
 					)
 				)
 				(pin input line
-					(at -12.7 2.54 0)
+					(at -10.16 -2.54 0)
 					(length 2.54)
-					(name "EN/UVLO"
+					(name "ULVO"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -10428,8 +10434,8 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -12.7 -5.08 0)
+				(pin input line
+					(at -10.16 2.54 0)
 					(length 2.54)
 					(name "RON"
 						(effects
@@ -10447,7 +10453,7 @@
 					)
 				)
 				(pin input line
-					(at 12.7 -2.54 180)
+					(at 10.16 -2.54 180)
 					(length 2.54)
 					(name "FB"
 						(effects
@@ -10464,10 +10470,10 @@
 						)
 					)
 				)
-				(pin open_collector line
-					(at 12.7 -5.08 180)
+				(pin output line
+					(at 10.16 -7.62 180)
 					(length 2.54)
-					(name "PGOOD"
+					(name "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -10482,8 +10488,8 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 12.7 7.62 180)
+				(pin input line
+					(at 10.16 5.08 180)
 					(length 2.54)
 					(name "BST"
 						(effects
@@ -10500,8 +10506,8 @@
 						)
 					)
 				)
-				(pin power_out line
-					(at 12.7 2.54 180)
+				(pin output line
+					(at 10.16 2.54 180)
 					(length 2.54)
 					(name "SW"
 						(effects
@@ -10518,10 +10524,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 2.54 -12.7 90)
+				(pin power_in line
+					(at 0 -12.7 90)
 					(length 2.54)
-					(name "EP"
+					(name "RTNPAD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -13342,10 +13348,6 @@
 		(uuid "7dc149ba-c5f0-4292-a80d-5de46fccf65f")
 	)
 	(no_connect
-		(at 99.06 78.74)
-		(uuid "84696267-ea09-4380-bac3-dc9e8be87d29")
-	)
-	(no_connect
 		(at 400.05 86.36)
 		(uuid "8d964185-524d-4bf8-a73a-611b818f82f0")
 	)
@@ -13396,6 +13398,162 @@
 	(no_connect
 		(at 400.05 129.54)
 		(uuid "f6618b3c-e545-407e-863d-c58538dfa57e")
+	)
+	(wire
+		(pts
+			(xy 53.34 71.12) (xy 60.96 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58f5d61a-c049-48f9-859b-04a1e01214d5")
+	)
+	(wire
+		(pts
+			(xy 60.96 71.12) (xy 60.96 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7ae029a-36c8-4731-9a97-b5c5e53bafce")
+	)
+	(wire
+		(pts
+			(xy 60.96 76.2) (xy 76.2 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a62d5e3-c4f5-4cdd-9fdc-d4ae3f588e29")
+	)
+	(wire
+		(pts
+			(xy 73.66 66.04) (xy 73.66 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46c53168-1b06-4303-b7c6-07246622219f")
+	)
+	(wire
+		(pts
+			(xy 73.66 68.58) (xy 76.2 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e18e301-26a1-459e-9531-cdfe8c194d28")
+	)
+	(wire
+		(pts
+			(xy 68.58 66.04) (xy 71.12 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5182d593-6c3e-4d5f-bf2d-003797b92430")
+	)
+	(wire
+		(pts
+			(xy 71.12 66.04) (xy 73.66 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f620492b-3722-44dc-8872-e35b9866db18")
+	)
+	(junction
+		(at 71.12 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "088860a3-c0c4-4fe7-ae0f-c814e6bbac98")
+	)
+	(wire
+		(pts
+			(xy 71.12 73.66) (xy 74.93 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c236ebe-d78b-447f-b191-5aaae596d8a6")
+	)
+	(wire
+		(pts
+			(xy 74.93 73.66) (xy 74.93 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a8560ec-bdae-4190-b4cd-b13aeb319b3a")
+	)
+	(wire
+		(pts
+			(xy 74.93 71.12) (xy 76.2 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "792996a6-b06e-47d4-9e09-0b10289cb664")
+	)
+	(wire
+		(pts
+			(xy 96.52 71.12) (xy 99.06 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8da7633c-9b01-406d-ad6a-d8485120e4e1")
+	)
+	(wire
+		(pts
+			(xy 96.52 76.2) (xy 99.06 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0778843e-2867-4990-a15a-042c7f9de2b1")
+	)
+	(wire
+		(pts
+			(xy 96.52 68.58) (xy 99.06 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4649ff8b-6b5b-4c66-8fa7-fce1701e1c61")
+	)
+	(wire
+		(pts
+			(xy 99.06 68.58) (xy 99.06 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a53628f2-0f9f-42be-93f0-afbbf22a7756")
+	)
+	(wire
+		(pts
+			(xy 96.52 81.28) (xy 96.52 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d9346a6-57c7-48ee-8614-205c26b1cfd6")
 	)
 	(wire
 		(pts
@@ -14139,16 +14297,6 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 78.74) (xy 60.96 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "190080e0-43c1-4509-aa31-7d7198359af3")
-	)
-	(wire
-		(pts
 			(xy 713.74 99.06) (xy 718.82 99.06)
 		)
 		(stroke
@@ -14176,16 +14324,6 @@
 			(type default)
 		)
 		(uuid "19dc9a04-a899-461a-8269-7ebb4539844e")
-	)
-	(wire
-		(pts
-			(xy 68.58 66.04) (xy 73.66 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a20cc3a-e325-4795-96e0-22ff6c3c3722")
 	)
 	(wire
 		(pts
@@ -15476,16 +15614,6 @@
 			(type default)
 		)
 		(uuid "54525e73-283e-47ac-9df5-c079e9fcd672")
-	)
-	(wire
-		(pts
-			(xy 68.58 78.74) (xy 73.66 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5476179e-3af0-44dc-a1d7-1acd76fd472b")
 	)
 	(wire
 		(pts
@@ -17276,16 +17404,6 @@
 			(type default)
 		)
 		(uuid "9c8454b4-af0b-49a0-ad51-c50b17493265")
-	)
-	(wire
-		(pts
-			(xy 53.34 71.12) (xy 73.66 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cd4f763-1ace-483d-a6e7-8b838e61fbb4")
 	)
 	(wire
 		(pts
@@ -23405,6 +23523,17 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "SN74LVC1G17DBVT"
+			(at 542.29 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "965f9327-4d4e-4cf6-b7d3-9b405a9b272b")
 		)
@@ -23752,6 +23881,17 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "EEH-ZA1H680P"
+			(at 247.65 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "de03037c-787b-401b-8072-db54662d7377")
 		)
@@ -23868,7 +24008,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ADG734"
+		(property "Value" "TMUX1134PWR"
 			(at 340.36 322.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23904,6 +24044,17 @@
 			)
 		)
 		(property "Description" "Quad SPDT CMOS Analog Switch, 2.5Ohm Ron, TSSOP-20"
+			(at 353.06 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TMUX1134PWR"
 			(at 353.06 327.66 0)
 			(hide yes)
 			(show_name no)
@@ -24788,7 +24939,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ADG734"
+		(property "Value" "TMUX1134PWR"
 			(at 388.112 277.876 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24824,6 +24975,17 @@
 			)
 		)
 		(property "Description" "Quad SPDT CMOS Analog Switch, 2.5Ohm Ron, TSSOP-20"
+			(at 401.32 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TMUX1134PWR"
 			(at 401.32 283.21 0)
 			(hide yes)
 			(show_name no)
@@ -25062,87 +25224,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 43.18 78.74 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "11d843e6-9422-4bc3-91a7-05f97864010e")
-		(property "Reference" "#PWR06"
-			(at 36.83 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 39.37 78.7399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 43.18 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 43.18 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 43.18 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "67d0641a-70aa-4307-8084-2eb2ad79b9a3")
-		)
-		(instances
-			(project "buck"
-				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
-		(at 64.77 78.74 90)
+		(at 71.12 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25152,23 +25235,25 @@
 		(dnp no)
 		(uuid "121d77a1-c5c5-4181-a582-4930a03690ef")
 		(property "Reference" "RON_5V1"
-			(at 64.77 76.708 90)
+			(at 69.85 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "41.2k"
-			(at 64.77 81.026 90)
+		(property "Value" "182k"
+			(at 69.85 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -25796,7 +25881,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "THVD1450V"
+		(property "Value" "THVD1400V"
 			(at 597.916 117.856 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25830,6 +25915,17 @@
 			)
 		)
 		(property "Description" "True RS-485/RS-422, 10Mbps, Slew-Rate Limited, with low-power shutdown, with receiver/driver enable, 32 receiver drive capacitity, DIP-8 and SOIC-8"
+			(at 595.63 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "THVD1400VDRCR"
 			(at 595.63 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -26059,7 +26155,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "45.3k"
 			(at 68.834 67.056 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26174,6 +26270,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 212.09 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "GMC55X7S156M100NT"
 			(at 212.09 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -26391,7 +26498,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Coilcraft_LPS5030"
+		(property "Footprint" "Inductor_SMD:L_Bourns_SRN6045TA"
 			(at 118.11 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -26414,6 +26521,17 @@
 			)
 		)
 		(property "Description" "Inductor"
+			(at 118.11 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "SRN6045TA-470M"
 			(at 118.11 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -27092,7 +27210,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2n"
+		(property "Value" "10n"
 			(at 104.14 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27474,7 +27592,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:LM5164DDA")
+		(lib_id "Regulator_Switching:LM5017MR")
 		(at 86.36 73.66 0)
 		(unit 1)
 		(body_style 1)
@@ -27495,7 +27613,7 @@
 				)
 			)
 		)
-		(property "Value" "LM5164DDA"
+		(property "Value" "LM5017MR"
 			(at 86.36 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27538,18 +27656,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "LM5164-Q1_TRANS.LIB"
-			(at 86.36 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" "<unknown>"
+		(property "Manufacturer_Part_Number" "LM5017MRX/NOPB"
 			(at 86.36 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -27653,6 +27760,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 718.82 486.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "50ZLH1000MEFC16X25"
 			(at 718.82 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -28578,7 +28696,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 176.53 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -28601,6 +28719,17 @@
 			)
 		)
 		(property "Description" "Zener diode"
+			(at 176.53 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MMSZ5242BT1G"
 			(at 176.53 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -28908,7 +29037,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ADG734"
+		(property "Value" "TMUX1134PWR"
 			(at 388.366 322.326 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28944,6 +29073,17 @@
 			)
 		)
 		(property "Description" "Quad SPDT CMOS Analog Switch, 2.5Ohm Ron, TSSOP-20"
+			(at 401.32 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TMUX1134PWR"
 			(at 401.32 327.66 0)
 			(hide yes)
 			(show_name no)
@@ -29279,7 +29419,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "NTC 10k"
 			(at 553.72 408.432 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29312,6 +29452,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 553.72 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "NCP18XH103F03RB"
 			(at 553.72 411.48 0)
 			(hide yes)
 			(show_name no)
@@ -29961,6 +30112,17 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "UVR2A101MPD"
+			(at 201.93 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b1aeaa4f-1f0e-47c5-84fc-2490c0662ff9")
 		)
@@ -30316,7 +30478,7 @@
 				)
 			)
 		)
-		(property "Value" "47uF / 10-16V"
+		(property "Value" "47uF/16V"
 			(at 181.864 364.998 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30349,6 +30511,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 172.72 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "C3216X5R1C476M160AB"
 			(at 172.72 363.22 0)
 			(hide yes)
 			(show_name no)
@@ -30691,6 +30864,17 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "50ZLH1000MEFC16X25"
+			(at 661.67 486.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ce2c2555-be53-4c2b-b12d-2484e7471d85")
 		)
@@ -30728,7 +30912,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ADG734"
+		(property "Value" "TMUX1134PWR"
 			(at 341.376 278.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30764,6 +30948,17 @@
 			)
 		)
 		(property "Description" "Quad SPDT CMOS Analog Switch, 2.5Ohm Ron, TSSOP-20"
+			(at 354.33 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TMUX1134PWR"
 			(at 354.33 283.21 0)
 			(hide yes)
 			(show_name no)
@@ -31707,6 +31902,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 179.07 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "GMC55X7S156M100NT"
 			(at 179.07 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -33750,7 +33956,7 @@
 				)
 			)
 		)
-		(property "Value" "IRF5210S"
+		(property "Value" "SQD40P10-40L"
 			(at 169.418 234.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33783,6 +33989,17 @@
 			)
 		)
 		(property "Description" "P-MOSFET transistor, gate/drain/source"
+			(at 166.37 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "SQD40P10-40L_GE3"
 			(at 166.37 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -34717,6 +34934,17 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "GCM21BR72A104KA37L"
+			(at 81.28 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7c8780d4-06b1-49e8-a7b5-983bbf522d4c")
 		)
@@ -35110,6 +35338,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 680.72 486.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "50ZLH1000MEFC16X25"
 			(at 680.72 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -35834,6 +36073,17 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "50ZLH1000MEFC16X25"
+			(at 739.14 486.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "49e07bf3-bc7a-4677-9295-425ae4f824fc")
 		)
@@ -35906,6 +36156,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 699.77 486.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "50ZLH1000MEFC16X25"
 			(at 699.77 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -36174,6 +36435,17 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "C1206C225K5RACTU"
+			(at 58.42 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ed274b58-d67d-401f-ac7a-753943ffec2a")
 		)
@@ -36213,7 +36485,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "THVD1450V"
+		(property "Value" "THVD1400V"
 			(at 605.3933 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36247,6 +36519,17 @@
 			)
 		)
 		(property "Description" "True RS-485/RS-422, 10Mbps, Slew-Rate Limited, with low-power shutdown, with receiver/driver enable, 32 receiver drive capacitity, DIP-8 and SOIC-8"
+			(at 603.25 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "THVD1400VDRCR"
 			(at 603.25 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -38706,7 +38989,7 @@
 				)
 			)
 		)
-		(property "Value" "ADG734"
+		(property "Value" "TMUX1134PWR"
 			(at 375.92 353.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38741,6 +39024,17 @@
 			)
 		)
 		(property "Description" "Quad SPDT CMOS Analog Switch, 2.5Ohm Ron, TSSOP-20"
+			(at 375.92 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TMUX1134PWR"
 			(at 375.92 361.95 0)
 			(hide yes)
 			(show_name no)
@@ -39198,6 +39492,17 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "C1206C225K5RACTU"
+			(at 58.42 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d658f214-b5fa-4674-aa8c-6f7700432d06")
 		)
@@ -39423,6 +39728,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 67.31 383.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "C1608X5R1V155K080AC"
 			(at 67.31 383.54 0)
 			(hide yes)
 			(show_name no)
@@ -40908,6 +41224,17 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "CL31A226KOCLFNC"
+			(at 135.89 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3f7d22c3-1089-456b-8adb-8045c990bc76")
 		)
@@ -40944,7 +41271,7 @@
 				)
 			)
 		)
-		(property "Value" "54.9k"
+		(property "Value" "57.6k"
 			(at 124.714 88.138 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41300,6 +41627,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 195.58 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "GMC55X7S156M100NT"
 			(at 195.58 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -42357,7 +42695,7 @@
 				)
 			)
 		)
-		(property "Value" "150p"
+		(property "Value" "100n"
 			(at 103.886 81.534 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42743,6 +43081,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 135.89 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL31A226KOCLFNC"
 			(at 135.89 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -44004,7 +44353,7 @@
 				)
 			)
 		)
-		(property "Value" "215k"
+		(property "Value" "7.68k"
 			(at 49.53 73.406 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44398,7 +44747,7 @@
 				)
 			)
 		)
-		(property "Value" "154k"
+		(property "Value" "82.5k"
 			(at 115.57 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45398,6 +45747,17 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "EEH-ZA1H680P"
+			(at 229.87 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a660cf10-20d7-45ae-9b4f-0687e67b12a5")
 		)
@@ -45965,7 +46325,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 88.9 86.36 0)
+		(at 86.36 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -45976,7 +46336,7 @@
 		(fields_autoplaced yes)
 		(uuid "f8bd5059-80de-480a-ad6f-d1582d3b5031")
 		(property "Reference" "#PWR03"
-			(at 88.9 92.71 0)
+			(at 86.36 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45987,7 +46347,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 91.44 0)
+			(at 86.36 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -45997,7 +46357,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 86.36 0)
+			(at 86.36 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46008,7 +46368,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 86.36 0)
+			(at 86.36 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46019,7 +46379,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 86.36 0)
+			(at 86.36 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46543,7 +46903,7 @@
 				)
 			)
 		)
-		(property "Value" "TLV75533PDBV"
+		(property "Value" "TLV70233DBV"
 			(at 228.6 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -46578,6 +46938,17 @@
 			)
 		)
 		(property "Description" "500mA Low Dropout Voltage Regulator, Fixed Output 3.3V, SOT-23-5"
+			(at 228.6 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TLV70233DBVR"
 			(at 228.6 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -46686,6 +47057,176 @@
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
 					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 96.52 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "75e63a4b-c5eb-40d9-90b6-43bae6f5fa12")
+		(property "Reference" "#PWR0904"
+			(at 96.52 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 96.52 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "653702e3-8d44-4e03-838b-157553f20703")
+		)
+		(instances
+			(project "buck"
+				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
+					(reference "#PWR0904")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 96.52 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f94efaf3-3d07-4b9e-8e53-745920fd51a8")
+		(property "Reference" "C_VCC5V1"
+			(at 97.79 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u"
+			(at 97.79 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 96.52 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 96.52 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "GRM188R71E105KA12D"
+			(at 96.52 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "986f2f00-677c-4f05-8abd-424c83494b31")
+		)
+		(pin "2"
+			(uuid "4935055c-a939-4c77-89a5-ad4ca151a5ce")
+		)
+		(instances
+			(project "buck"
+				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
+					(reference "C_VCC5V1")
 					(unit 1)
 				)
 			)

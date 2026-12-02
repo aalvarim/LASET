@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<title>Alterações ao esquema — 2026-12-02</title>
+<style>
+ body{font-family:system-ui,sans-serif;max-width:960px;margin:2em auto;padding:0 1em;color:#222;line-height:1.45}
+ h1{font-size:1.5em;border-bottom:2px solid #0a6;padding-bottom:.3em}
+ h2{font-size:1.15em;margin-top:1.6em;color:#065}
+ table{border-collapse:collapse;width:100%;font-size:.92em;margin:.5em 0}
+ th,td{border:1px solid #ccc;padding:.35em .5em;text-align:left;vertical-align:top}
+ th{background:#eef7f2}
+ code{background:#f3f3f3;padding:0 .25em;border-radius:3px}
+ .warn{background:#fff6e0;border-left:4px solid #e9a400;padding:.6em 1em;margin:1em 0}
+ .ok{background:#eaf7ee;border-left:4px solid #0a6;padding:.6em 1em;margin:1em 0}
+</style>
+</head>
+<body>
+<h1>Alterações ao <code>buck.kicad_sch</code> — 2 dez 2026</h1>
+<p><b>Motivo:</b> substituir as peças sem stock (DigiKey/Mouser/Mauser) por equivalentes em stock com a mesma função.<br>
+<b>Ficheiro alterado:</b> só <code>tudojunto/buck.kicad_sch</code>. O PCB (<code>buck.kicad_pcb</code>) <b>não</b> foi alterado: falta fazer F8.<br>
+<b>Backup:</b> <code>pequeno 1x4S/backup_antes_stock_20261202_2201/</code></p>
+
+<div class="ok">ERC antes e depois: 0 erros, 3 avisos (os mesmos que já existiam). Comparei a netlist antes e depois: só mudou o que está nestas tabelas.</div>
+
+<h2>1. Interruptor dos canais — U_CH_SW1</h2>
+<table>
+<tr><th>Antes</th><th>Depois</th><th>Nota</th></tr>
+<tr><td>ADG734</td><td><b>TMUX1134PWR</b></td><td>Mesma footprint TSSOP-20 e mesma pinagem física. <b>Sem troca de pinos:</b> no TMUX1134, SEL=0 liga SxB→Dx e os SxB (pinos 4, 7, 14, 17) já estão a GND, por isso os canais ficam desligados no arranque.</td></tr>
+</table>
+
+<h2>2. Fonte de 5 V — U_5V1: LM5164 → LM5017MRX/NOPB</h2>
+<p>O LM5164 não tinha stock. O LM5017 tem o mesmo encapsulamento (DDA0008B), por isso a footprint mantém-se, mas não é <i>drop-in</i>: o símbolo passou a ser o <code>Regulator_Switching:LM5017MR</code> e parte da ligação mudou.</p>
+<table>
+<tr><th>Ref.</th><th>Antes</th><th>Depois</th><th>Porquê</th></tr>
+<tr><td>U_5V1</td><td>LM5164DDA</td><td><b>LM5017MR</b> (MPN LM5017MRX/NOPB)</td><td>600 mA máx. (a carga estimada dos 5 V é ≈200–300 mA)</td></tr>
+<tr><td>RON_5V1</td><td>41,2k a GND</td><td><b>182k ao VOUT_SW</b></td><td>f = 5 / (9e-11 × 182k) ≈ 305 kHz</td></tr>
+<tr><td>R_FBB_5V1</td><td>54,9k</td><td><b>57,6k</b></td><td>V<sub>FB</sub> = 1,225 V → divisor 4,93 V + ≈0,10 V da rampa ≈ 5,0 V</td></tr>
+<tr><td>R_RIP5V1</td><td>154k</td><td><b>82,5k</b></td><td>rampa no FB: 49,8 mV a 29,1 V e 24,8 mV a 8,5 V (mínimo 25 mV)</td></tr>
+<tr><td>CAC_5V1</td><td>150p</td><td><b>100n</b></td><td>ripple tipo 3, valor do datasheet do LM5017</td></tr>
+<tr><td>C_RIP1</td><td>3n3</td><td>3n3</td><td>mantém-se</td></tr>
+<tr><td>C_BST5V1</td><td>2,2n</td><td><b>10n</b></td><td>valor recomendado no datasheet</td></tr>
+<tr><td>RUV1_5V1 / RUV2_5V1</td><td>1M / 215k</td><td><b>45,3k / 7,68k</b></td><td>liga a 8,45 V e desliga a 7,55 V; com 1 MΩ a histerese de 20 µA daria 20 V</td></tr>
+<tr><td><b>C_VCC5V1 (novo)</b></td><td>—</td><td><b>1 µF 0603</b> (GRM188R71E105KA12D)</td><td>o pino 6 passou de PGOOD a VCC (7,6 V)</td></tr>
+<tr><td>L_5V1</td><td>47 µH LPS5030</td><td><b>SRN6045TA-470M</b>, footprint <code>L_Bourns_SRN6045TA</code> (6×6 mm)</td><td>Isat 2 A, acima do limite máximo de corrente de 1,3 A</td></tr>
+</table>
+
+<h2>3. Restantes substituições</h2>
+<table>
+<tr><th>Ref.</th><th>Alteração</th></tr>
+<tr><td>U_3V3</td><td>TLV75533PDBV → <b>TLV70233DBVR</b> (mesma pinagem SOT-23-5)</td></tr>
+<tr><td>U_SCHMITT1</td><td>MPN SN74LVC1G17DBVT</td></tr>
+<tr><td>Cout2_1–3</td><td>MPN GMC55X7S156M100NT</td></tr>
+<tr><td>C_VCC1</td><td>47uF/16V, MPN C3216X5R1C476M160AB</td></tr>
+<tr><td>CB1–CB5</td><td>MPN 50ZLH1000MEFC16X25</td></tr>
+<tr><td>Cbulk1</td><td>MPN UVR2A101MPD</td></tr>
+<tr><td>Cout1_1/2</td><td>MPN EEH-ZA1H680P</td></tr>
+<tr><td>CIN1/2_5V1</td><td>MPN C1206C225K5RACTU</td></tr>
+<tr><td>COUT1/2_5V1</td><td>MPN CL31A226KOCLFNC</td></tr>
+<tr><td>C_VIN_HF1</td><td>MPN GCM21BR72A104KA37L</td></tr>
+<tr><td>Ccomp1</td><td>MPN C1608X5R1V155K080AC</td></tr>
+<tr><td>D_REV1</td><td>MPN MMSZ5242BT1G; <b>footprint SOD-123F → SOD-123</b></td></tr>
+<tr><td>Q_REV1</td><td>IRF5210S → <b>SQD40P10-40L_GE3</b> (100 V, TO-252)</td></tr>
+<tr><td>U_TRIG1, U_RS485</td><td>THVD1450V → <b>THVD1400V</b> (MPN THVD1400VDRCR; pinagem DRC confirmada)</td></tr>
+<tr><td>R_NTC1</td><td>“10k” → <b>NTC 10k</b>, MPN NCP18XH103F03RB</td></tr>
+</table>
+
+<h2>Pendente / a verificar</h2>
+<div class="warn">
+<ul>
+<li><b>C_OUT_CH1</b> (22 µF/50 V 1210, sem stock): proposta de 1× 10 µF CC1210KKX7R9BB106. <b>Ainda não alterado.</b></li>
+<li><b>PCB:</b> fazer F8. Entram a C_VCC5V1 nova, a L_5V1 de 6×6 mm e o D_REV1 em SOD-123. Depois disso, correr o DRC.</li>
+<li><b>L2 (IHLP-5050):</b> sobrepõe-se ao M1/M4 e não respeita o afastamento ao NT_CSB1 (vem do pull anterior).</li>
+<li><b>U_TRIG1:</b> o DE está a GND, por isso o driver nunca transmite. Confirmar se é intencional.</li>
+<li><b>Stock por confirmar:</b> GRM188R71E105KA12D (C_VCC5V1) e SN74LVC1G17DBVT (pode ser de marketplace).</li>
+<li>O <code>COMPONENTES.md</code> e o guia ainda referem o LM5164 e as peças antigas.</li>
+</ul>
+</div>
+
+<h2>Sugestão de mensagem de commit</h2>
+<pre><code>Esquema: substitui peças sem stock
+
+- U_CH_SW1 ADG734 -> TMUX1134PWR (sem troca de pinos)
+- U_5V1 LM5164 -> LM5017MR: RON 182k ao VIN, R_FBB 57.6k, ripple 82.5k/3n3/100n,
+  UVLO 45.3k/7.68k, C_BST 10n, novo C_VCC5V1 1u, L SRN6045TA-470M
+- U_3V3 -> TLV70233, Q_REV1 -> SQD40P10-40L, U_TRIG1/U_RS485 -> THVD1400V
+- D_REV1 -> MMSZ5242B (SOD-123); MPNs em stock nos restantes</code></pre>
+</body>
+</html>
