@@ -7776,7 +7776,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7794,7 +7794,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8274,7 +8274,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8292,7 +8292,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -27896,7 +27896,7 @@
 				)
 			)
 		)
-		(property "Value" "22 µF / 50 V X7R"
+		(property "Value" "10uF/50V"
 			(at 785.622 291.084 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27929,6 +27929,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 784.86 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CC1210KKX7R9BB106"
 			(at 784.86 295.91 0)
 			(hide yes)
 			(show_name no)
@@ -47206,7 +47217,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM188R71E105KA12D"
+		(property "Manufacturer_Part_Number" "GRT188R71E105KE13D"
 			(at 96.52 92.71 0)
 			(hide yes)
 			(show_name no)

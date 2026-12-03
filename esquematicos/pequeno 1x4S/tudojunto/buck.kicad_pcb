@@ -11465,7 +11465,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM188R71E105KA12D"
+		(property "Manufacturer_Part_Number" "GRT188R71E105KE13D"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19184,7 +19184,7 @@
 		(units
 			(unit
 				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "11" "10" "7" "8" "9")
+				(pins "1" "2" "4" "3" "5" "6" "11" "10" "7" "8" "9")
 			)
 		)
 		(attr smd)
@@ -19445,8 +19445,8 @@
 			(size 0.6 0.24)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "GND")
-			(pinfunction "~{RE}_3")
+			(net "TRIG_DIR")
+			(pinfunction "DE_3")
 			(pintype "input")
 			(uuid "a3c51b43-ff26-4b77-bbd3-655df1427cb4")
 		)
@@ -19455,8 +19455,8 @@
 			(size 0.6 0.24)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "TRIG_DIR")
-			(pinfunction "DE_4")
+			(net "GND")
+			(pinfunction "~{RE}_4")
 			(pintype "input")
 			(uuid "ad264bf8-27ba-4ae4-96cc-ea310025d9f7")
 		)
@@ -20295,10 +20295,9 @@
 		)
 	)
 	(footprint "NetTie:NetTie-2_SMD_Pad0.5mm"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "87088150-0a04-4092-ba3c-8f920f354eb9")
-		(at 197.35 108.966 180)
+		(at 200.144 108.204 180)
 		(descr "Net tie, 2 pin, 0.5mm square SMD pads")
 		(tags "net tie")
 		(property "Reference" "NT_CSB1"
@@ -21476,7 +21475,7 @@
 				)
 			)
 		)
-		(property "Value" "22 µF / 50 V X7R"
+		(property "Value" "10uF/50V"
 			(at 0 2.3 0)
 			(layer "F.Fab")
 			(uuid "345a7129-867e-48a8-8ea6-a7869110ff8a")
@@ -21514,6 +21513,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "5041f7ce-f021-4094-9442-ff912044bd5f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CC1210KKX7R9BB106"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b8fa8ba-9f80-4885-8794-033be1239b54")
 			(effects
 				(font
 					(size 1 1)
@@ -26642,7 +26654,7 @@
 		(units
 			(unit
 				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "11" "10" "7" "8" "9")
+				(pins "1" "2" "4" "3" "5" "6" "11" "10" "7" "8" "9")
 			)
 		)
 		(attr smd exclude_from_bom)
@@ -26904,7 +26916,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "RS485_DE")
-			(pinfunction "~{RE}_3")
+			(pinfunction "DE_3")
 			(pintype "input")
 			(uuid "1146a68a-b9af-4376-a2be-b2d132baad74")
 		)
@@ -26914,7 +26926,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "RS485_DE")
-			(pinfunction "DE_4")
+			(pinfunction "~{RE}_4")
 			(pintype "input")
 			(uuid "f9e32156-bff6-4697-b7b5-aa3bfbacfec9")
 		)
@@ -28236,7 +28248,7 @@
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "c6dc13fe-5f2c-4191-b9ec-e4e18a660d9c")
-		(at 190.39 111.9 180)
+		(at 190.5 111.76 180)
 		(descr "Inductor, Vishay, IHLP-5050, 12.9x12.9x6.4mm, (https://www.vishay.com/docs/34123/ihlp-5050fd-01.pdf)")
 		(tags "shielded SMT")
 		(property "Reference" "L2"
@@ -32053,7 +32065,7 @@
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "dbf297f7-4b68-47cd-bc25-f0b7aa88674b")
-		(at 208.034 108.204)
+		(at 207.899 108.204)
 		(descr "Net tie, 2 pin, 0.5mm square SMD pads")
 		(tags "net tie")
 		(property "Reference" "NT_CSA1"
@@ -32893,7 +32905,7 @@
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "ddc0e26b-d4ba-4d04-8a8d-44c24a978ed6")
-		(at 202.438 109.22)
+		(at 204.089 108.331)
 		(descr "Resistor SMD 2512 (6332 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "Rcs1"

@@ -65,6 +65,14 @@
 <tr><td>R_NTC1</td><td>“10k” → <b>NTC 10k</b>, MPN NCP18XH103F03RB</td></tr>
 </table>
 
+<h2>4. Alterações de 3 dez 2026</h2>
+<table>
+<tr><th>Ref.</th><th>Alteração</th></tr>
+<tr><td>C_OUT_CH1</td><td>22 µF → <b>10uF/50V</b>, MPN CC1210KKX7R9BB106 (mesma footprint 1210)</td></tr>
+<tr><td>C_VCC5V1</td><td>MPN → <b>GRT188R71E105KE13D</b> (1 µF, 25 V, X7R, 0603)</td></tr>
+<tr><td>Símbolos MAX3485_1/_2 (U_TRIG1, U_RS485)</td><td>Trocados os <b>números</b> dos pinos ~{RE}/DE para a pinagem do THVD1400V (3 = DE, 4 = ~{RE}). Os fios não mudaram. Resultado no U_TRIG1: pad 3 (DE) = TRIG_DIR com 10k a GND, pad 4 (~{RE}) = GND. No U_RS485 não muda nada, porque os dois pinos já iam ao RS485_DE.</td></tr>
+</table>
+
 <h2>Pendente / a verificar</h2>
 <div class="warn">
 <ul>
