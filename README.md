@@ -81,7 +81,7 @@ ROV Tether (10-60 V DC, CAN, RS-485, TRIG)
 
 ### Connectors (`Main` & `Bank`)
 * **`J1` (`Molex_Micro-Fit_3.0_43650-0815_1x08` — ROV Input Bulkhead):**
-  `1: GND` | `2: V_BAT_RAW (to fuse)` | `3: CAN_H` | `4: CAN_L` | `5: RS485_A` | `6: RS485_B` | `7: TRIG_A` | `8: TRIG_B`
+  `1: GND` | `2: V_BAT_RAW (to fuse)` | `3: CAN_H` | `4: CAN_L` | `5: RS485_B` | `6: RS485_A` | `7: TRIG_B` | `8: TRIG_A`
 * **`J_LED_OUT1` (`main`) ↔ `J_LED_IN1` (`LEDS`) (`Molex_Micro-Fit_3.0_43650-0815_1x08`):**
   `1: BANK+` | `2: BANK+` | `3: LED1-` | `4: LED2-` | `5: LED3-` | `6: LED4-` | `7: NTC_LED` | `8: GND`
   *(On the `LEDS` board: `4 × 4S` `XFLC20` (`6500 K`), `C_LED1`–`4` (`22 µF/50 V`), `TH_LED1` (`10 kΩ NTC`), `D_BANK1` (`RED`, `15 kΩ`), and `D_CH1`–`4` (`GREEN`, `10 kΩ`) blink LEDs across each chain).*

@@ -20463,7 +20463,7 @@
 			)
 		)
 	)
-	(global_label "RS485_B"
+	(global_label "RS485_A"
 		(shape input)
 		(at 129.54 228.6 0)
 		(fields_autoplaced yes)
@@ -21735,7 +21735,7 @@
 			)
 		)
 	)
-	(global_label "RS485_A"
+	(global_label "RS485_B"
 		(shape input)
 		(at 129.54 231.14 0)
 		(fields_autoplaced yes)
@@ -22119,7 +22119,7 @@
 			)
 		)
 	)
-	(global_label "TRIG_A"
+	(global_label "TRIG_B"
 		(shape input)
 		(at 129.54 226.06 0)
 		(fields_autoplaced yes)
@@ -23607,7 +23607,7 @@
 			)
 		)
 	)
-	(global_label "TRIG_B"
+	(global_label "TRIG_A"
 		(shape input)
 		(at 129.54 223.52 0)
 		(fields_autoplaced yes)
