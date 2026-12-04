@@ -3,4 +3,5 @@
 	(lib (name "LM517701DCPR") (type "KiCad") (uri "${KIPRJMOD}/../../../LIB_LM517701DCPR/LM517701DCPR/lm51770") (options "") (descr "TI LM517701DCPR footprint (SOP50P640X120-39N)"))
 	(lib (name "NVMFS6H836NLT1G") (type "KiCad") (uri "${KIPRJMOD}/../../../LIB_NVMFS6H836NLT1G/NVMFS6H836NLT1G/NVMFS6H836NLT1G") (options "") (descr "onsemi NVMFS6H836NLT1G footprint (NVMFS5C442NLWFAFT1G)"))
 	(lib (name "SMCJ60A") (type "KiCad") (uri "${KIPRJMOD}/../../../LIB_SMCJ60A/SMCJ60A/SMCJ60A") (options "") (descr "SMCJ60A TVS footprint (DIONM7959X262N)"))
+	(lib (name "LASET") (type "KiCad") (uri "${KIPRJMOD}/LASET.pretty") (options "") (descr "Footprints do projeto (pads do fabricante)"))
 )

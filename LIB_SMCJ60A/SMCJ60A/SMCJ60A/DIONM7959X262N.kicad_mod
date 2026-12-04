@@ -186,7 +186,7 @@
 		(uuid "b58607a6-09f4-4d5d-88e1-5fc36921772f")
 	)
 	(embedded_fonts no)
-	(model "SMCJ60A.stp"
+	(model "${KIPRJMOD}/../../../LIB_SMCJ60A/SMCJ60A/3D/SMCJ60A.stp"
 		(offset
 			(xyz 0 0 1.269999962)
 		)

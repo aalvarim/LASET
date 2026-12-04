@@ -7767,24 +7767,6 @@
 					)
 				)
 				(pin input line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "~{RE}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
 					(at -10.16 0 0)
 					(length 2.54)
 					(name "DE"
@@ -7795,6 +7777,24 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "~{RE}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7910,7 +7910,6 @@
 						)
 					)
 				)
-			)
 				(pin passive line
 					(at -5.08 -15.24 90)
 					(length 2.54)
@@ -7930,6 +7929,7 @@
 						)
 					)
 				)
+			)
 			(embedded_fonts no)
 		)
 		(symbol "MAX3485_2"
@@ -8265,24 +8265,6 @@
 					)
 				)
 				(pin input line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "~{RE}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
 					(at -10.16 0 0)
 					(length 2.54)
 					(name "DE"
@@ -8293,6 +8275,24 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "~{RE}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8408,7 +8408,6 @@
 						)
 					)
 				)
-			)
 				(pin passive line
 					(at -5.08 -15.24 90)
 					(length 2.54)
@@ -8428,6 +8427,7 @@
 						)
 					)
 				)
+			)
 			(embedded_fonts no)
 		)
 		(symbol "MCU_ST_STM32G4:STM32G491CCTx"
@@ -12286,6 +12286,12 @@
 		(uuid "051388cc-3e36-4eaf-82b4-e68dd7ac7f83")
 	)
 	(junction
+		(at 71.12 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "088860a3-c0c4-4fe7-ae0f-c814e6bbac98")
+	)
+	(junction
 		(at 311.15 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13401,162 +13407,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 71.12) (xy 60.96 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58f5d61a-c049-48f9-859b-04a1e01214d5")
-	)
-	(wire
-		(pts
-			(xy 60.96 71.12) (xy 60.96 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7ae029a-36c8-4731-9a97-b5c5e53bafce")
-	)
-	(wire
-		(pts
-			(xy 60.96 76.2) (xy 76.2 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a62d5e3-c4f5-4cdd-9fdc-d4ae3f588e29")
-	)
-	(wire
-		(pts
-			(xy 73.66 66.04) (xy 73.66 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46c53168-1b06-4303-b7c6-07246622219f")
-	)
-	(wire
-		(pts
-			(xy 73.66 68.58) (xy 76.2 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e18e301-26a1-459e-9531-cdfe8c194d28")
-	)
-	(wire
-		(pts
-			(xy 68.58 66.04) (xy 71.12 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5182d593-6c3e-4d5f-bf2d-003797b92430")
-	)
-	(wire
-		(pts
-			(xy 71.12 66.04) (xy 73.66 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f620492b-3722-44dc-8872-e35b9866db18")
-	)
-	(junction
-		(at 71.12 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "088860a3-c0c4-4fe7-ae0f-c814e6bbac98")
-	)
-	(wire
-		(pts
-			(xy 71.12 73.66) (xy 74.93 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c236ebe-d78b-447f-b191-5aaae596d8a6")
-	)
-	(wire
-		(pts
-			(xy 74.93 73.66) (xy 74.93 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a8560ec-bdae-4190-b4cd-b13aeb319b3a")
-	)
-	(wire
-		(pts
-			(xy 74.93 71.12) (xy 76.2 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "792996a6-b06e-47d4-9e09-0b10289cb664")
-	)
-	(wire
-		(pts
-			(xy 96.52 71.12) (xy 99.06 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8da7633c-9b01-406d-ad6a-d8485120e4e1")
-	)
-	(wire
-		(pts
-			(xy 96.52 76.2) (xy 99.06 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0778843e-2867-4990-a15a-042c7f9de2b1")
-	)
-	(wire
-		(pts
-			(xy 96.52 68.58) (xy 99.06 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4649ff8b-6b5b-4c66-8fa7-fce1701e1c61")
-	)
-	(wire
-		(pts
-			(xy 99.06 68.58) (xy 99.06 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a53628f2-0f9f-42be-93f0-afbbf22a7756")
-	)
-	(wire
-		(pts
-			(xy 96.52 81.28) (xy 96.52 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d9346a6-57c7-48ee-8614-205c26b1cfd6")
-	)
-	(wire
-		(pts
 			(xy 62.23 46.99) (xy 62.23 49.53)
 		)
 		(stroke
@@ -13837,6 +13687,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 76.2) (xy 100.33 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0778843e-2867-4990-a15a-042c7f9de2b1")
+	)
+	(wire
+		(pts
 			(xy 238.76 358.14) (xy 245.11 358.14)
 		)
 		(stroke
@@ -13884,6 +13744,16 @@
 			(type default)
 		)
 		(uuid "0a474cc4-7bd7-42e4-ae5b-32e9b76eb1b5")
+	)
+	(wire
+		(pts
+			(xy 60.96 76.2) (xy 76.2 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a62d5e3-c4f5-4cdd-9fdc-d4ae3f588e29")
 	)
 	(wire
 		(pts
@@ -14004,6 +13874,16 @@
 			(type default)
 		)
 		(uuid "0dcf4486-a429-4983-b9d6-3816690d214e")
+	)
+	(wire
+		(pts
+			(xy 73.66 68.58) (xy 76.2 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e18e301-26a1-459e-9531-cdfe8c194d28")
 	)
 	(wire
 		(pts
@@ -14697,16 +14577,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 71.12) (xy 109.22 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c349cf2-9d0c-48bd-90bd-55bcd55c596e")
-	)
-	(wire
-		(pts
 			(xy 387.35 114.3) (xy 400.05 114.3)
 		)
 		(stroke
@@ -14714,6 +14584,16 @@
 			(type default)
 		)
 		(uuid "2caa32a0-2613-4dae-9481-0db3ad2bcd6f")
+	)
+	(wire
+		(pts
+			(xy 96.52 81.28) (xy 96.52 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d9346a6-57c7-48ee-8614-205c26b1cfd6")
 	)
 	(wire
 		(pts
@@ -15357,6 +15237,26 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 68.58) (xy 99.06 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4649ff8b-6b5b-4c66-8fa7-fce1701e1c61")
+	)
+	(wire
+		(pts
+			(xy 73.66 66.04) (xy 73.66 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46c53168-1b06-4303-b7c6-07246622219f")
+	)
+	(wire
+		(pts
 			(xy 248.92 330.2) (xy 247.65 330.2)
 		)
 		(stroke
@@ -15457,6 +15357,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 73.66) (xy 74.93 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c236ebe-d78b-447f-b191-5aaae596d8a6")
+	)
+	(wire
+		(pts
 			(xy 613.41 60.96) (xy 613.41 64.77)
 		)
 		(stroke
@@ -15554,6 +15464,16 @@
 			(type default)
 		)
 		(uuid "516e5a12-4d42-42cb-ac00-7d815bec2619")
+	)
+	(wire
+		(pts
+			(xy 68.58 66.04) (xy 71.12 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5182d593-6c3e-4d5f-bf2d-003797b92430")
 	)
 	(wire
 		(pts
@@ -15734,6 +15654,16 @@
 			(type default)
 		)
 		(uuid "5827bf08-402a-4ea4-ac64-6b5d079846a3")
+	)
+	(wire
+		(pts
+			(xy 53.34 71.12) (xy 60.96 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58f5d61a-c049-48f9-859b-04a1e01214d5")
 	)
 	(wire
 		(pts
@@ -16517,6 +16447,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 71.12) (xy 76.2 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "792996a6-b06e-47d4-9e09-0b10289cb664")
+	)
+	(wire
+		(pts
 			(xy 613.41 59.69) (xy 613.41 60.96)
 		)
 		(stroke
@@ -16524,16 +16464,6 @@
 			(type default)
 		)
 		(uuid "795dae37-d4ab-41b3-b61f-ef8fcdae9f29")
-	)
-	(wire
-		(pts
-			(xy 100.33 76.2) (xy 99.06 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7acef987-3d57-42b5-9f62-d2a593d25a0f")
 	)
 	(wire
 		(pts
@@ -17017,6 +16947,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 71.12) (xy 109.22 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8da7633c-9b01-406d-ad6a-d8485120e4e1")
+	)
+	(wire
+		(pts
 			(xy 725.17 306.07) (xy 725.17 299.72)
 		)
 		(stroke
@@ -17367,6 +17307,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 73.66) (xy 74.93 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a8560ec-bdae-4190-b4cd-b13aeb319b3a")
+	)
+	(wire
+		(pts
 			(xy 153.67 168.91) (xy 153.67 195.58)
 		)
 		(stroke
@@ -17554,6 +17504,16 @@
 			(type default)
 		)
 		(uuid "a35897d5-a690-4031-a761-ceeecc2d13fa")
+	)
+	(wire
+		(pts
+			(xy 99.06 68.58) (xy 99.06 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a53628f2-0f9f-42be-93f0-afbbf22a7756")
 	)
 	(wire
 		(pts
@@ -18877,6 +18837,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 71.12) (xy 60.96 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7ae029a-36c8-4731-9a97-b5c5e53bafce")
+	)
+	(wire
+		(pts
 			(xy 605.79 135.89) (xy 610.87 135.89)
 		)
 		(stroke
@@ -19584,6 +19554,16 @@
 			(type default)
 		)
 		(uuid "f5e5af00-8dc9-4efc-95c2-0d6781285600")
+	)
+	(wire
+		(pts
+			(xy 71.12 66.04) (xy 73.66 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f620492b-3722-44dc-8872-e35b9866db18")
 	)
 	(wire
 		(pts
@@ -27737,7 +27717,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D16.0mm_P7.50mm"
+		(property "Footprint" "LASET:CP_Elec_16x17_Wurth_865080663020"
 			(at 719.785 490.22 0)
 			(hide yes)
 			(show_name no)
@@ -27748,7 +27728,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/865080663020.pdf"
 			(at 718.82 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -27770,7 +27750,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "50ZLH1000MEFC16X25"
+		(property "Manufacturer_Part_Number" "865080663020"
 			(at 718.82 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -30090,7 +30070,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_16x17.5"
 			(at 202.8952 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -30101,7 +30081,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.chemi-con.co.jp/products/relatedfiles/capacitor/catalog/MVYRA-e.PDF"
 			(at 201.93 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -30123,7 +30103,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "UVR2A101MPD"
+		(property "Manufacturer_Part_Number" "EMVY101ARA101MLH0S"
 			(at 201.93 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -30842,7 +30822,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D16.0mm_P7.50mm"
+		(property "Footprint" "LASET:CP_Elec_16x17_Wurth_865080663020"
 			(at 662.635 490.22 0)
 			(hide yes)
 			(show_name no)
@@ -30853,7 +30833,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/865080663020.pdf"
 			(at 661.67 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -30875,7 +30855,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "50ZLH1000MEFC16X25"
+		(property "Manufacturer_Part_Number" "865080663020"
 			(at 661.67 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -34119,6 +34099,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 96.52 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "75e63a4b-c5eb-40d9-90b6-43bae6f5fa12")
+		(property "Reference" "#PWR0904"
+			(at 96.52 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 96.52 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "653702e3-8d44-4e03-838b-157553f20703")
+		)
+		(instances
+			(project "buck"
+				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
+					(reference "#PWR0904")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 373.38 255.27 0)
 		(unit 1)
 		(body_style 1)
@@ -35326,7 +35384,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D16.0mm_P7.50mm"
+		(property "Footprint" "LASET:CP_Elec_16x17_Wurth_865080663020"
 			(at 681.685 490.22 0)
 			(hide yes)
 			(show_name no)
@@ -35337,7 +35395,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/865080663020.pdf"
 			(at 680.72 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -35359,7 +35417,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "50ZLH1000MEFC16X25"
+		(property "Manufacturer_Part_Number" "865080663020"
 			(at 680.72 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -36051,7 +36109,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D16.0mm_P7.50mm"
+		(property "Footprint" "LASET:CP_Elec_16x17_Wurth_865080663020"
 			(at 740.105 490.22 0)
 			(hide yes)
 			(show_name no)
@@ -36062,7 +36120,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/865080663020.pdf"
 			(at 739.14 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -36084,7 +36142,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "50ZLH1000MEFC16X25"
+		(property "Manufacturer_Part_Number" "865080663020"
 			(at 739.14 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -36144,7 +36202,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D16.0mm_P7.50mm"
+		(property "Footprint" "LASET:CP_Elec_16x17_Wurth_865080663020"
 			(at 700.735 490.22 0)
 			(hide yes)
 			(show_name no)
@@ -36155,7 +36213,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/865080663020.pdf"
 			(at 699.77 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -36177,7 +36235,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "50ZLH1000MEFC16X25"
+		(property "Manufacturer_Part_Number" "865080663020"
 			(at 699.77 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -46413,6 +46471,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 96.52 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f94efaf3-3d07-4b9e-8e53-745920fd51a8")
+		(property "Reference" "C_VCC5V1"
+			(at 97.79 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u"
+			(at 97.79 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 96.52 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 96.52 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "GRT188R71E105KE13D"
+			(at 96.52 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "986f2f00-677c-4f05-8abd-424c83494b31")
+		)
+		(pin "2"
+			(uuid "4935055c-a939-4c77-89a5-ad4ca151a5ce")
+		)
+		(instances
+			(project "buck"
+				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
+					(reference "C_VCC5V1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 85.09 365.76 90)
 		(unit 1)
@@ -47068,176 +47218,6 @@
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
 					(reference "#PWR065")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 96.52 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "75e63a4b-c5eb-40d9-90b6-43bae6f5fa12")
-		(property "Reference" "#PWR0904"
-			(at 96.52 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 96.52 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "653702e3-8d44-4e03-838b-157553f20703")
-		)
-		(instances
-			(project "buck"
-				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "#PWR0904")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 96.52 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f94efaf3-3d07-4b9e-8e53-745920fd51a8")
-		(property "Reference" "C_VCC5V1"
-			(at 97.79 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1u"
-			(at 97.79 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 96.52 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 96.52 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "GRT188R71E105KE13D"
-			(at 96.52 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "986f2f00-677c-4f05-8abd-424c83494b31")
-		)
-		(pin "2"
-			(uuid "4935055c-a939-4c77-89a5-ad4ca151a5ce")
-		)
-		(instances
-			(project "buck"
-				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "C_VCC5V1")
 					(unit 1)
 				)
 			)
