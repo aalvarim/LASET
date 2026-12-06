@@ -1,0 +1,18 @@
+(version 1)
+
+# Pinos vizinhos do MESMO componente: vale a distancia da propria footprint
+# (ex.: IC1 com 0,5 mm de passo, M1 SW1/HO1 a 0,52 mm).
+# As clearances das net classes (HV_60V 0,6 / POWER 0,3 / ...) continuam a valer
+# entre pecas diferentes, pistas e poligonos.
+(rule "Pads do mesmo componente"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == B.Reference")
+  (constraint clearance (min 0.15mm)))
+(rule "Junto aos pinos finos (IC1 e MOSFETs)"
+  (condition "(A.intersectsCourtyard('IC1') && B.intersectsCourtyard('IC1')) || (A.intersectsCourtyard('M1') && B.intersectsCourtyard('M1')) || (A.intersectsCourtyard('M2') && B.intersectsCourtyard('M2')) || (A.intersectsCourtyard('M3') && B.intersectsCourtyard('M3')) || (A.intersectsCourtyard('M4') && B.intersectsCourtyard('M4'))")
+  (constraint clearance (min 0.15mm)))
+(rule "Grupo flutuante SW1 (HB1, HO1, CSA, CSB, CSB_PWR)"
+  (condition "(A.NetName == 'SW1' || A.NetName == 'CSB_PWR' || A.NetName == 'Net-(IC1-HO1)' || A.NetName == 'HO1' || A.NetName == 'Net-(IC1-HB1)' || A.NetName == 'Net-(IC1-CSA)' || A.NetName == 'Net-(IC1-CSB)' || A.NetName == 'CSA' || A.NetName == 'CSB') && (B.NetName == 'SW1' || B.NetName == 'CSB_PWR' || B.NetName == 'Net-(IC1-HO1)' || B.NetName == 'HO1' || B.NetName == 'Net-(IC1-HB1)' || B.NetName == 'Net-(IC1-CSA)' || B.NetName == 'Net-(IC1-CSB)' || B.NetName == 'CSA' || B.NetName == 'CSB')")
+  (constraint clearance (min 0.15mm)))
+(rule "Grupo flutuante SW2 (HB2, HO2)"
+  (condition "(A.NetName == 'SW2' || A.NetName == 'Net-(IC1-HB2)' || A.NetName == 'Net-(IC1-HO2)' || A.NetName == 'HO2') && (B.NetName == 'SW2' || B.NetName == 'Net-(IC1-HB2)' || B.NetName == 'Net-(IC1-HO2)' || B.NetName == 'HO2')")
+  (constraint clearance (min 0.15mm)))
