@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "LM517701DCPR") (type "KiCad") (uri "${KIPRJMOD}/../../../../../LIB_LM517701DCPR/LM517701DCPR/lm51770/LM517701DCPR.kicad_sym") (options "") (descr "TI LM517701DCPR buck-boost controller symbol"))
+	(lib (name "NVMFS6H836NLT1G") (type "KiCad") (uri "${KIPRJMOD}/../../../../../LIB_NVMFS6H836NLT1G/NVMFS6H836NLT1G/NVMFS6H836NLT1G/NVMFS6H836NLT1G.kicad_sym") (options "") (descr "onsemi NVMFS6H836NLT1G MOSFET symbol"))
+	(lib (name "SMCJ60A") (type "KiCad") (uri "${KIPRJMOD}/../../../../../LIB_SMCJ60A/SMCJ60A/SMCJ60A/SMCJ60A.kicad_sym") (options "") (descr "SMCJ60A unidirectional TVS symbol"))
+)
