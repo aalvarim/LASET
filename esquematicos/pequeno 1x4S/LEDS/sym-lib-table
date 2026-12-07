@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "LIB_XFLC20") (type "KiCad") (uri "${KIPRJMOD}/../../../LIB_XFLC20/XFLC20.kicad_sym") (options "") (descr "Cree XLamp XFLC20 6V COB LED symbol"))
+)
