@@ -23291,7 +23291,7 @@
 				)
 			)
 		)
-		(property "Value" "50 m"
+		(property "Value" "35 m"
 			(at 689.61 286.512 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23323,7 +23323,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Current sense shunt 35 mOhm 1% 2512 (>=1W, 7.20A max @ VREF=0.252V)"
 			(at 693.42 285.75 0)
 			(hide yes)
 			(show_name no)

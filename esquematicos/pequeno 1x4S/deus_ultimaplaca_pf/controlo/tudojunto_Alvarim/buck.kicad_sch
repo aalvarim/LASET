@@ -12738,7 +12738,7 @@
 		)
 		(uuid "8488329a-adeb-486e-8f71-6d35f87585ab")
 	)
-	(text "CANAL LED (1 X 5.04A) - VERSAO 1x4S\nCanais 2-4 nao montados; U_OP1B em seguidor (saida a 0 V)\n"
+	(text "CANAL LED (1 X 7.2A) - VERSAO 1x4S\nCanais 2-4 nao montados; U_OP1B em seguidor (saida a 0 V)\n"
 		(exclude_from_sim no)
 		(at 553.974 213.614 0)
 		(effects

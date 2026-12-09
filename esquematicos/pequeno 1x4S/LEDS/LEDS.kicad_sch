@@ -1,5 +1,5 @@
 (kicad_sch
-	(version 20260101)
+	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "1e451d00-1a45-4000-a000-000000000001")
@@ -1048,10 +1048,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LIB_XFLC20:XFLC20"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "LED:LED_Cree_XHP70_6V"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1062,7 +1059,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
-				(at 0 2.54 0)
+				(at 0 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1071,8 +1068,8 @@
 					)
 				)
 			)
-			(property "Value" "XFLC20"
-				(at 0 -2.54 0)
+			(property "Value" "LED_Cree_XHP70_6V"
+				(at 0 9.525 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1081,7 +1078,29 @@
 					)
 				)
 			)
-			(property "Footprint" "LIB_XFLC20:XFLC20_COB_35mm"
+			(property "Footprint" "LED_SMD:LED_Cree-XHP70_6V"
+				(at 0 13.335 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.cree.com/%7E/media/Files/Cree/LED%20Components%20and%20Modules/XLamp/Data%20and%20Binning/ds%20XHP70.pdf"
+				(at -1.905 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "XLamp® XHP70 LED, 6V footprint (2x2 serial LEDs in parallel)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1092,7 +1111,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
+			(property "ki_keywords" "led diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1103,7 +1122,7 @@
 					)
 				)
 			)
-			(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), 32A max DC, 5.38V/6360lm typ @ 5.04A, Dia 35mm"
+			(property "ki_fp_filters" "LED?Cree?XHP70?6V*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1114,54 +1133,55 @@
 					)
 				)
 			)
-			(property "MPN" "XFLC20-H0-0000-0B000A65E"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "LED Cree XLamp XFLC20 COB 6V 6500K"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "XFLC20* LIB_XFLC20:*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "XFLC20_0_1"
+			(symbol "LED_Cree_XHP70_6V_0_1"
 				(polyline
 					(pts
-						(xy -1.27 0) (xy 1.27 0)
+						(xy -4.826 -5.08) (xy -4.826 -7.62) (xy 4.826 -7.62) (xy 4.826 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.81 2.54)
+					(radius 0.3556)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center -3.81 0)
+					(radius 0.3556)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center -3.81 -2.54)
+					(radius 0.3556)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -2.54) (xy 3.81 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -1173,7 +1193,19 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27) (xy 1.27 0) (xy -1.27 -1.27)
+						(xy -3.81 -5.588) (xy -3.81 7.112) (xy 3.81 7.112) (xy 3.81 -5.588) (xy -3.81 -5.588)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.048 1.27) (xy -3.048 3.81)
 					)
 					(stroke
 						(width 0.254)
@@ -1185,31 +1217,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.508 1.778) (xy 0.762 3.048) (xy 0.762 2.286) (xy 0.762 3.048) (xy 0 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 1.778) (xy 2.032 3.048) (xy 2.032 2.286) (xy 2.032 3.048) (xy 1.27 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27)
+						(xy -3.048 -3.81) (xy -3.048 -1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1219,10 +1227,271 @@
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy -2.667 3.937) (xy -1.143 5.461) (xy -1.905 5.461) (xy -1.143 5.461) (xy -1.143 4.699)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.667 -1.143) (xy -1.143 0.381) (xy -1.905 0.381) (xy -1.143 0.381) (xy -1.143 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.397 3.937) (xy 0.127 5.461) (xy -0.635 5.461) (xy 0.127 5.461) (xy 0.127 4.699)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.397 -1.143) (xy 0.127 0.381) (xy -0.635 0.381) (xy 0.127 0.381) (xy 0.127 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 6.35) (xy -1.27 7.874) (xy 0.254 7.112) (xy -1.27 6.35) (xy -1.27 6.604)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.889 -6.35) (xy -0.889 -4.826) (xy 0.635 -5.588) (xy -0.889 -6.35) (xy -0.889 -6.096)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 1.27) (xy -0.508 3.81) (xy -3.048 2.54) (xy -0.508 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -3.81) (xy -0.508 -1.27) (xy -3.048 -2.54) (xy -0.508 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.127 1.27) (xy -0.127 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 3.937) (xy 1.778 5.461) (xy 1.016 5.461) (xy 1.778 5.461) (xy 1.778 4.699)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.381 -1.143) (xy 1.905 0.381) (xy 1.143 0.381) (xy 1.905 0.381) (xy 1.905 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 6.096) (xy 0.254 6.35) (xy 0.254 7.874) (xy 0 8.128)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.889 -6.604) (xy 0.635 -6.35) (xy 0.635 -4.826) (xy 0.381 -4.572)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 3.937) (xy 3.048 5.461) (xy 2.286 5.461) (xy 3.048 5.461) (xy 3.048 4.699)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.651 -1.143) (xy 3.175 0.381) (xy 2.413 0.381) (xy 3.175 0.381) (xy 3.175 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.413 1.27) (xy 2.413 3.81) (xy -0.127 2.54) (xy 2.413 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -3.81) (xy 2.54 -1.27) (xy 0 -2.54) (xy 2.54 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 2.54) (xy -3.81 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.81 2.54)
+					(radius 0.3556)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 3.81 0)
+					(radius 0.3556)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 3.81 -2.54)
+					(radius 0.3556)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
 			)
-			(symbol "XFLC20_1_1"
+			(symbol "LED_Cree_XHP70_6V_1_1"
 				(pin passive line
-					(at 3.81 0 180)
+					(at -6.35 0 0)
 					(length 2.54)
 					(name "K"
 						(effects
@@ -1240,7 +1509,7 @@
 					)
 				)
 				(pin passive line
-					(at -3.81 0 0)
+					(at 6.35 0 180)
 					(length 2.54)
 					(name "A"
 						(effects
@@ -1250,6 +1519,24 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "PAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1491,52 +1778,627 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "4x XFLC20 LED MATRIX (1 x 4S)" (exclude_from_sim no) (at 25.4 20.32 0) (effects (font (size 2.54 2.54)) (justify left)) (uuid "c25b9805-0984-470a-afed-0017415fd551"))
-	(text "INPUT (Matches Main J_LED_OUT1 6-pin)" (exclude_from_sim no) (at 30.48 50.8 0) (effects (font (size 1.524 1.524)) (justify left)) (uuid "dc9fb492-9c5e-4d76-9494-b002fbe21784"))
-	(text "1 x 4S LED CHAIN (5.04 A peak, ~25 V typ)" (exclude_from_sim no) (at 132.08 21.59 0) (effects (font (size 1.524 1.524)) (justify left)) (uuid "f6406a3e-e7ba-41be-8927-7f26f3e98831"))
-	(text "DECOUPLING & NTC" (exclude_from_sim no) (at 33.02 128.27 0) (effects (font (size 1.524 1.524)) (justify left)) (uuid "e79b2b7f-6c8e-4688-9b4e-0d7f00fd3604"))
-	(text "STATUS / BLINK LEDS" (exclude_from_sim no) (at 195.58 116.84 0) (effects (font (size 1.524 1.524)) (justify left)) (uuid "e4046e5d-a277-4d24-807e-3c796e19b3ff"))
-	(wire (pts (xy 45.72 63.5) (xy 55.88 63.5)) (stroke (width 0) (type default)) (uuid "76d9cc36-1f11-42c0-9370-89302f38d314"))
-	(wire (pts (xy 45.72 66.04) (xy 52.07 66.04)) (stroke (width 0) (type default)) (uuid "4a797382-81e5-4e79-a8fe-9bad57d628b9"))
-	(wire (pts (xy 52.07 66.04) (xy 52.07 63.5)) (stroke (width 0) (type default)) (uuid "fd9a040b-c9f6-44be-82a6-16aa93f7ad85"))
-	(junction (at 52.07 63.5) (diameter 0) (color 0 0 0 0) (uuid "1ef0e785-6ff8-4eff-b9a5-bf2ee199fb23"))
-	(global_label "BANK+" (shape bidirectional) (at 55.88 63.5 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ddc3f990-e490-401b-b77e-25f1e5240c73") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 55.88 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))))
-	(wire (pts (xy 45.72 68.58) (xy 55.88 68.58)) (stroke (width 0) (type default)) (uuid "cde71c66-cbdc-47dd-924e-e18802df5a6d"))
-	(global_label "LED1-" (shape bidirectional) (at 55.88 68.58 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "dc5965d6-e1f7-4622-abed-227621f57c48") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 55.88 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))))
-	(no_connect (at 45.72 71.12) (uuid "5b8bd287-4938-41be-ac3a-75085f2f85a5"))
-	(wire (pts (xy 45.72 73.66) (xy 55.88 73.66)) (stroke (width 0) (type default)) (uuid "f60cb6db-823d-42ac-92ed-a6a13384ef7c"))
-	(global_label "NTC_LED" (shape bidirectional) (at 55.88 73.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d901d032-4e8b-4c16-ab4e-3e94671c6a45") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 55.88 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))))
-	(wire (pts (xy 45.72 76.2) (xy 52.07 76.2)) (stroke (width 0) (type default)) (uuid "545f4bf2-22aa-4a5d-85a7-361da2e033d8"))
-	(wire (pts (xy 52.07 76.2) (xy 52.07 86.36)) (stroke (width 0) (type default)) (uuid "df684a78-8911-492e-97b3-2570c8298117"))
-	(global_label "BANK+" (shape bidirectional) (at 124.46 30.48 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "37f54ccc-35fd-49de-ad69-a9a414ff0531") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 124.46 30.48 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right))))
-	(wire (pts (xy 124.46 30.48) (xy 143.51 30.48)) (stroke (width 0) (type default)) (uuid "ba9b54ff-2f71-4ea3-b4d6-c08819662986"))
-	(wire (pts (xy 151.13 30.48) (xy 168.91 30.48)) (stroke (width 0) (type default)) (uuid "e1a84532-64c7-4a8e-b840-1c12e71ab672"))
-	(wire (pts (xy 176.53 30.48) (xy 194.31 30.48)) (stroke (width 0) (type default)) (uuid "ff412d18-8b7b-4204-ad03-9c904091506b"))
-	(wire (pts (xy 201.93 30.48) (xy 219.71 30.48)) (stroke (width 0) (type default)) (uuid "390ab2a9-3269-4184-b6db-4317a8101f94"))
-	(wire (pts (xy 227.33 30.48) (xy 241.3 30.48)) (stroke (width 0) (type default)) (uuid "30fc515d-d774-48c5-9ccb-c398545a307a"))
-	(global_label "LED1-" (shape bidirectional) (at 241.3 30.48 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "526dae53-5a19-40f7-9cba-20f9c6494743") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 241.3 30.48 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))))
-	(global_label "NTC_LED" (shape bidirectional) (at 38.1 137.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7d832bda-0a2a-46fe-9bba-a42274d184cd") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 38.1 137.16 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right))))
-	(wire (pts (xy 38.1 137.16) (xy 38.1 143.51)) (stroke (width 0) (type default)) (uuid "d2f6a63b-f0ea-45f2-8e3a-8ee6f36e9cf6"))
-	(wire (pts (xy 38.1 151.13) (xy 38.1 157.48)) (stroke (width 0) (type default)) (uuid "17ce6c02-2444-46ec-b33b-250f5528999a"))
-	(global_label "BANK+" (shape bidirectional) (at 53.34 137.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "cad85d19-0fb0-4808-93b8-97390e583b0e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 53.34 137.16 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right))))
-	(wire (pts (xy 53.34 137.16) (xy 78.74 137.16)) (stroke (width 0) (type default)) (uuid "f4f5504f-13ca-4dfa-b141-8f5c843dcbb4"))
-	(wire (pts (xy 58.42 137.16) (xy 58.42 143.51)) (stroke (width 0) (type default)) (uuid "68dab58a-3401-48e2-80af-d8d3a2d5c3ad"))
-	(junction (at 58.42 137.16) (diameter 0) (color 0 0 0 0) (uuid "8c9a8fb1-8293-4820-a766-e78d3794fd1b"))
-	(wire (pts (xy 58.42 151.13) (xy 58.42 157.48)) (stroke (width 0) (type default)) (uuid "bf4330a3-8ca7-47d1-90eb-63a14d81c2bb"))
-	(junction (at 58.42 157.48) (diameter 0) (color 0 0 0 0) (uuid "a006c125-35b1-4082-b9de-66538acc6e4e"))
-	(wire (pts (xy 38.1 157.48) (xy 78.74 157.48)) (stroke (width 0) (type default)) (uuid "fe00f271-c5a8-4805-a1e8-6cf1d91c198f"))
-	(wire (pts (xy 78.74 151.13) (xy 78.74 157.48)) (stroke (width 0) (type default)) (uuid "f9c9d136-acbc-4435-9ab1-e194e9059313"))
-	(junction (at 78.74 157.48) (diameter 0) (color 0 0 0 0) (uuid "dfe479be-e6ab-41d5-9a61-0f84e60b4314"))
-	(global_label "BANK+" (shape bidirectional) (at 195.58 124.46 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f68dc9d4-6fa0-4120-b384-aed623bad4af") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 124.46 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right))))
-	(wire (pts (xy 195.58 124.46) (xy 207.01 124.46)) (stroke (width 0) (type default)) (uuid "63329cfd-e002-4dc9-b6bc-547e1e60f53d"))
-	(junction (at 200.66 124.46) (diameter 0) (color 0 0 0 0) (uuid "8864dcb2-c7cf-440f-b30c-befd96754334"))
-	(wire (pts (xy 200.66 124.46) (xy 200.66 133.35)) (stroke (width 0) (type default)) (uuid "346edba8-9e7e-4129-af75-f1810d821d93"))
-	(wire (pts (xy 200.66 133.35) (xy 207.01 133.35)) (stroke (width 0) (type default)) (uuid "33eb5664-0297-4468-9258-af76e4bf575c"))
-	(wire (pts (xy 214.63 124.46) (xy 222.25 124.46)) (stroke (width 0) (type default)) (uuid "1f76dbac-c5f8-41f6-b385-be85486ff722"))
-	(wire (pts (xy 229.87 124.46) (xy 242.57 124.46)) (stroke (width 0) (type default)) (uuid "b20bc595-928f-4df5-b423-03f2ff156b57"))
-	(wire (pts (xy 214.63 133.35) (xy 222.25 133.35)) (stroke (width 0) (type default)) (uuid "7f89dbb6-925e-43b3-8674-0276ccd06b63"))
-	(wire (pts (xy 229.87 133.35) (xy 236.22 133.35)) (stroke (width 0) (type default)) (uuid "d2ebd1b1-edbd-4716-a234-c814bbfb1f0b"))
-	(global_label "LED1-" (shape bidirectional) (at 236.22 133.35 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6433ddd1-8670-42f4-95e6-180cdc849896") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 236.22 133.35 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))))
+	(text "4x CREE XHP70.3 HD 6V LED MATRIX (1 x 4S)"
+		(exclude_from_sim no)
+		(at 25.4 20.32 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left)
+		)
+		(uuid "c25b9805-0984-470a-afed-0017415fd551")
+	)
+	(text "STATUS / BLINK LEDS"
+		(exclude_from_sim no)
+		(at 195.58 116.84 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left)
+		)
+		(uuid "e4046e5d-a277-4d24-807e-3c796e19b3ff")
+	)
+	(text "DECOUPLING & NTC"
+		(exclude_from_sim no)
+		(at 33.02 128.27 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left)
+		)
+		(uuid "e79b2b7f-6c8e-4688-9b4e-0d7f00fd3604")
+	)
+	(junction
+		(at 185.42 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "00489c1e-1026-4aea-a942-2b97a3f485eb")
+	)
+	(junction
+		(at 172.72 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "14d7b052-4b05-459e-828b-e63f8d430bd8")
+	)
+	(junction
+		(at 52.07 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ef0e785-6ff8-4eff-b9a5-bf2ee199fb23")
+	)
+	(junction
+		(at 200.66 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8864dcb2-c7cf-440f-b30c-befd96754334")
+	)
+	(junction
+		(at 58.42 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c9a8fb1-8293-4820-a766-e78d3794fd1b")
+	)
+	(junction
+		(at 58.42 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a006c125-35b1-4082-b9de-66538acc6e4e")
+	)
+	(junction
+		(at 198.12 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab6595b0-7789-493f-86fe-a5bf02630cfc")
+	)
+	(junction
+		(at 78.74 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dfe479be-e6ab-41d5-9a61-0f84e60b4314")
+	)
+	(no_connect
+		(at 45.72 71.12)
+		(uuid "5b8bd287-4938-41be-ac3a-75085f2f85a5")
+	)
+	(wire
+		(pts
+			(xy 38.1 151.13) (xy 38.1 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17ce6c02-2444-46ec-b33b-250f5528999a")
+	)
+	(wire
+		(pts
+			(xy 214.63 124.46) (xy 222.25 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f76dbac-c5f8-41f6-b385-be85486ff722")
+	)
+	(wire
+		(pts
+			(xy 185.42 66.04) (xy 185.42 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2574234a-242b-4bae-a3db-58863f8d89ce")
+	)
+	(wire
+		(pts
+			(xy 229.87 50.8) (xy 241.3 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30fc515d-d774-48c5-9ccb-c398545a307a")
+	)
+	(wire
+		(pts
+			(xy 200.66 133.35) (xy 207.01 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33eb5664-0297-4468-9258-af76e4bf575c")
+	)
+	(wire
+		(pts
+			(xy 200.66 124.46) (xy 200.66 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "346edba8-9e7e-4129-af75-f1810d821d93")
+	)
+	(wire
+		(pts
+			(xy 204.47 50.8) (xy 217.17 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "390ab2a9-3269-4184-b6db-4317a8101f94")
+	)
+	(wire
+		(pts
+			(xy 172.72 60.96) (xy 172.72 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "446e36cf-dc52-4c02-96dc-ee8eb316971b")
+	)
+	(wire
+		(pts
+			(xy 45.72 66.04) (xy 52.07 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a797382-81e5-4e79-a8fe-9bad57d628b9")
+	)
+	(wire
+		(pts
+			(xy 45.72 76.2) (xy 52.07 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "545f4bf2-22aa-4a5d-85a7-361da2e033d8")
+	)
+	(wire
+		(pts
+			(xy 195.58 124.46) (xy 207.01 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63329cfd-e002-4dc9-b6bc-547e1e60f53d")
+	)
+	(wire
+		(pts
+			(xy 58.42 137.16) (xy 58.42 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68dab58a-3401-48e2-80af-d8d3a2d5c3ad")
+	)
+	(wire
+		(pts
+			(xy 223.52 60.96) (xy 223.52 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7478aa4f-2f6d-4bea-b1b0-280f09f2c432")
+	)
+	(wire
+		(pts
+			(xy 45.72 63.5) (xy 55.88 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76d9cc36-1f11-42c0-9370-89302f38d314")
+	)
+	(wire
+		(pts
+			(xy 214.63 133.35) (xy 222.25 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f89dbb6-925e-43b3-8674-0276ccd06b63")
+	)
+	(wire
+		(pts
+			(xy 229.87 124.46) (xy 242.57 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b20bc595-928f-4df5-b423-03f2ff156b57")
+	)
+	(wire
+		(pts
+			(xy 124.46 50.8) (xy 140.97 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba9b54ff-2f71-4ea3-b4d6-c08819662986")
+	)
+	(wire
+		(pts
+			(xy 58.42 151.13) (xy 58.42 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf4330a3-8ca7-47d1-90eb-63a14d81c2bb")
+	)
+	(wire
+		(pts
+			(xy 45.72 68.58) (xy 55.88 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cde71c66-cbdc-47dd-924e-e18802df5a6d")
+	)
+	(wire
+		(pts
+			(xy 229.87 133.35) (xy 236.22 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2ebd1b1-edbd-4716-a234-c814bbfb1f0b")
+	)
+	(wire
+		(pts
+			(xy 38.1 137.16) (xy 38.1 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2f6a63b-f0ea-45f2-8e3a-8ee6f36e9cf6")
+	)
+	(wire
+		(pts
+			(xy 198.12 60.96) (xy 198.12 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd2f7ffb-2203-4537-acce-803b5cd8cec0")
+	)
+	(wire
+		(pts
+			(xy 52.07 76.2) (xy 52.07 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df684a78-8911-492e-97b3-2570c8298117")
+	)
+	(wire
+		(pts
+			(xy 153.67 50.8) (xy 166.37 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1a84532-64c7-4a8e-b840-1c12e71ab672")
+	)
+	(wire
+		(pts
+			(xy 147.32 66.04) (xy 223.52 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3562b62-7d9d-4c90-be50-8432ea75f3dd")
+	)
+	(wire
+		(pts
+			(xy 53.34 137.16) (xy 78.74 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4f5504f-13ca-4dfa-b141-8f5c843dcbb4")
+	)
+	(wire
+		(pts
+			(xy 45.72 73.66) (xy 55.88 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f60cb6db-823d-42ac-92ed-a6a13384ef7c")
+	)
+	(wire
+		(pts
+			(xy 78.74 151.13) (xy 78.74 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9c9d136-acbc-4435-9ab1-e194e9059313")
+	)
+	(wire
+		(pts
+			(xy 147.32 60.96) (xy 147.32 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc16fedc-9e9a-447d-a287-b5c9203f758a")
+	)
+	(wire
+		(pts
+			(xy 52.07 66.04) (xy 52.07 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd9a040b-c9f6-44be-82a6-16aa93f7ad85")
+	)
+	(wire
+		(pts
+			(xy 38.1 157.48) (xy 78.74 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe00f271-c5a8-4805-a1e8-6cf1d91c198f")
+	)
+	(wire
+		(pts
+			(xy 179.07 50.8) (xy 191.77 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff412d18-8b7b-4204-ad03-9c904091506b")
+	)
+	(global_label "BANK+"
+		(shape bidirectional)
+		(at 124.46 50.8 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "37f54ccc-35fd-49de-ad69-a9a414ff0531")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.46 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "LED1-"
+		(shape bidirectional)
+		(at 241.3 50.8 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "526dae53-5a19-40f7-9cba-20f9c6494743")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 241.3 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "LED1-"
+		(shape bidirectional)
+		(at 236.22 133.35 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6433ddd1-8670-42f4-95e6-180cdc849896")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 236.22 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "NTC_LED"
+		(shape bidirectional)
+		(at 38.1 137.16 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7d832bda-0a2a-46fe-9bba-a42274d184cd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 38.1 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "BANK+"
+		(shape bidirectional)
+		(at 53.34 137.16 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cad85d19-0fb0-4808-93b8-97390e583b0e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.34 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "NTC_LED"
+		(shape bidirectional)
+		(at 55.88 73.66 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d901d032-4e8b-4c16-ab4e-3e94671c6a45")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "LED1-"
+		(shape bidirectional)
+		(at 55.88 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dc5965d6-e1f7-4622-abed-227621f57c48")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "BANK+"
+		(shape bidirectional)
+		(at 55.88 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ddc3f990-e490-401b-b77e-25f1e5240c73")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "BANK+"
+		(shape bidirectional)
+		(at 195.58 124.46 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f68dc9d4-6fa0-4120-b384-aed623bad4af")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x06")
 		(at 40.64 68.58 0)
@@ -1554,51 +2416,89 @@
 			(at 39.37 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)) (justify left))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "Molex_43650-0615"
 			(at 39.37 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)) (justify left))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0615_1x06_P3.00mm_Vertical"
 			(at 40.64 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/0436500615_sd.pdf"
 			(at 40.64 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Description" "6-pin LED power & NTC connector matching Main J_LED_OUT1 (1-2 BANK+, 3 LED1-, 4 NC, 5 NTC_LED, 6 GND)"
 			(at 40.64 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "43650-0615"
 			(at 40.64 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "1" (uuid "11f398d6-92ec-40a8-b4d3-b510a0e080bd"))
-		(pin "2" (uuid "9bb2f419-dcf1-488a-b6c8-2eb90e598014"))
-		(pin "3" (uuid "02b2e999-9705-4706-a46d-1b53551a116e"))
-		(pin "4" (uuid "3564d948-92f8-46bf-bd75-b107d7b883f4"))
-		(pin "5" (uuid "04c7d2eb-d5de-4d4b-9a49-bd4454a2c865"))
-		(pin "6" (uuid "ed90be67-22bb-482a-800f-52f277e43ba9"))
+		(pin "1"
+			(uuid "11f398d6-92ec-40a8-b4d3-b510a0e080bd")
+		)
+		(pin "2"
+			(uuid "9bb2f419-dcf1-488a-b6c8-2eb90e598014")
+		)
+		(pin "3"
+			(uuid "02b2e999-9705-4706-a46d-1b53551a116e")
+		)
+		(pin "4"
+			(uuid "3564d948-92f8-46bf-bd75-b107d7b883f4")
+		)
+		(pin "5"
+			(uuid "04c7d2eb-d5de-4d4b-9a49-bd4454a2c865")
+		)
+		(pin "6"
+			(uuid "ed90be67-22bb-482a-800f-52f277e43ba9")
+		)
 		(instances
 			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
 					(reference "J_LED_IN1")
 					(unit 1)
 				)
@@ -1606,268 +2506,9 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 52.07 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6f4fcfe4-298d-556e-852f-1963676aa4fd")
-		(property "Reference" "#PWR01"
-			(at 52.07 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 52.07 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 52.07 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 52.07 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol GND"
-			(at 52.07 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "12fdfaa8-a072-5f0d-84b6-87bb891ec50b")
-		)
-		(instances
-			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LIB_XFLC20:XFLC20")
-		(at 147.32 30.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "267b13a0-cd0d-5d01-b377-b7486cffa856")
-		(property "Reference" "D1_1"
-			(at 147.32 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "XFLC20"
-			(at 147.32 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LIB_XFLC20:XFLC20_COB_35mm"
-			(at 147.32 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
-			(at 147.32 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
-			(at 147.32 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "XFLC20-H0-0000-0B000A65E"
-			(at 147.32 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "83e71054-587e-51d3-a6fb-d1bd7d6a6d97")
-		)
-		(pin "2"
-			(uuid "9d649667-1644-5331-a5bb-10bb1d42bf5e")
-		)
-		(instances
-			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
-					(reference "D1_1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LIB_XFLC20:XFLC20")
-		(at 172.72 30.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b90ab7f6-6cc9-5037-985c-50f8f736e5bf")
-		(property "Reference" "D1_2"
-			(at 172.72 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "XFLC20"
-			(at 172.72 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LIB_XFLC20:XFLC20_COB_35mm"
-			(at 172.72 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
-			(at 172.72 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
-			(at 172.72 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "XFLC20-H0-0000-0B000A65E"
-			(at 172.72 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4d384d34-3a93-5ff6-bb39-b28c3b67efa8")
-		)
-		(pin "2"
-			(uuid "e48c52a9-a52d-5057-9a63-0270c236d90b")
-		)
-		(instances
-			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
-					(reference "D1_2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LIB_XFLC20:XFLC20")
-		(at 198.12 30.48 0)
+		(lib_id "LED:LED_Cree_XHP70_6V")
+		(at 198.12 50.8 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1878,7 +2519,7 @@
 		(fields_autoplaced yes)
 		(uuid "12d9d26d-999d-5b6a-8800-ba01a517abb1")
 		(property "Reference" "D1_3"
-			(at 198.12 26.67 0)
+			(at 198.12 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1887,8 +2528,8 @@
 				)
 			)
 		)
-		(property "Value" "XFLC20"
-			(at 198.12 34.29 0)
+		(property "Value" "XHP70.3 HD 6V"
+			(at 198.12 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1897,8 +2538,8 @@
 				)
 			)
 		)
-		(property "Footprint" "LIB_XFLC20:XFLC20_COB_35mm"
-			(at 198.12 30.48 0)
+		(property "Footprint" "LED_SMD:LED_Cree-XHP70_6V"
+			(at 198.12 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1908,8 +2549,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
-			(at 198.12 30.48 0)
+		(property "Datasheet" "xlampxhp70.3.pdf (CLD-DS266 REV 11A)"
+			(at 198.12 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1919,8 +2560,8 @@
 				)
 			)
 		)
-		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
-			(at 198.12 30.48 0)
+		(property "Description" "Cree XLamp XHP70.3 HD 6V LED, P4 bin, 5000K 70CRI, 7.2A max DC, 7x7mm, isolated thermal pad"
+			(at 198.12 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1930,8 +2571,8 @@
 				)
 			)
 		)
-		(property "MPN" "XFLC20-H0-0000-0B000A65E"
-			(at 198.12 30.48 0)
+		(property "MPN" "XHP70D-00-0000-0D0BP450E"
+			(at 198.12 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1947,511 +2588,13 @@
 		(pin "2"
 			(uuid "9b9424e8-97d5-51d9-a23a-068123baa27b")
 		)
+		(pin "3"
+			(uuid "1e8d42c6-e8d0-49f5-adcc-7c7be2c2d098")
+		)
 		(instances
 			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
 					(reference "D1_3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LIB_XFLC20:XFLC20")
-		(at 223.52 30.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cc833837-babd-56e0-a93c-1912e32268d2")
-		(property "Reference" "D1_4"
-			(at 223.52 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "XFLC20"
-			(at 223.52 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LIB_XFLC20:XFLC20_COB_35mm"
-			(at 223.52 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "XLamp-XFLC.pdf (CLD-DS375 REV 2A)"
-			(at 223.52 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Cree XLamp XFLC20 6V COB LED, 6500K (65E), Dia 35mm"
-			(at 223.52 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "XFLC20-H0-0000-0B000A65E"
-			(at 223.52 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "20baa53f-b11d-5c82-8be4-63987f2849c8")
-		)
-		(pin "2"
-			(uuid "70906e53-8b42-5a03-8609-713abf859cad")
-		)
-		(instances
-			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
-					(reference "D1_4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Thermistor_NTC")
-		(at 38.1 147.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e7c98c00-4d53-5797-a5c3-261aafc35b33")
-		(property "Reference" "TH_LED1"
-			(at 33.655 147.32 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k NTC"
-			(at 41.275 147.32 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 38.1 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10k NTC @ 25C temperature sensor on LED matrix"
-			(at 38.1 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "NCP18XH103F03RB"
-			(at 38.1 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
-		)
-		(pin "1"
-			(uuid "1af71754-6ace-59e2-813f-b3e78b38af53")
-		)
-		(pin "2"
-			(uuid "8f58aec2-758a-53aa-890d-0f8251186398")
-		)
-		(instances
-			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
-					(reference "TH_LED1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 58.42 147.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9f401277-b1e5-5156-b969-10658d10c614")
-		(property "Reference" "C_LED1"
-			(at 60.96 145.415 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF/50V"
-			(at 60.96 149.225 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 58.42 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "MLCC 22uF 50V X7R 1210 decoupling (oil-tolerant)"
-			(at 58.42 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CC1210KKX7R9BB106"
-			(at 58.42 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
-		)
-		(pin "1"
-			(uuid "a98bfe41-2c58-5351-8a09-0fb888215dfe")
-		)
-		(pin "2"
-			(uuid "ad8011db-eec2-5fd1-8f42-d5b86f48a379")
-		)
-		(instances
-			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
-					(reference "C_LED1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 78.74 137.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "604d253e-05d1-5829-b1b6-7064ea0c56ca")
-		(property "Reference" "#FLG02"
-			(at 78.74 135.255 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 78.74 133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 78.74 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "PWR_FLAG for BANK+"
-			(at 78.74 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7b247531-adff-564f-813b-75fb0e225468")
-		)
-		(instances
-			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
-					(reference "#FLG02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 78.74 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "efb6d2fc-bcaf-5899-83a1-ef8d2a7c4884")
-		(property "Reference" "#FLG01"
-			(at 78.74 149.225 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 78.74 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 78.74 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "PWR_FLAG for GND"
-			(at 78.74 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dfaf543c-d2dc-5852-ad1a-f5305eef08b5")
-		)
-		(instances
-			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
-					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 78.74 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f5cc8754-5eec-54f6-a2e8-6c22b5c57a42")
-		(property "Reference" "#PWR02"
-			(at 78.74 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 78.74 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 78.74 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol GND"
-			(at 78.74 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1a7cef6c-541e-53b5-949c-6cd1e2d15c2e")
-		)
-		(instances
-			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
-					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -2529,7 +2672,7 @@
 		)
 		(instances
 			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
 					(reference "R_BANK1")
 					(unit 1)
 				)
@@ -2537,8 +2680,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 226.06 124.46 180)
+		(lib_id "LED:LED_Cree_XHP70_6V")
+		(at 147.32 50.8 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2547,9 +2691,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6717a6b4-1987-537f-82c3-8ca2b0251f14")
-		(property "Reference" "D_BANK1"
-			(at 226.06 121.92 0)
+		(uuid "267b13a0-cd0d-5d01-b377-b7486cffa856")
+		(property "Reference" "D1_1"
+			(at 147.32 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2558,8 +2702,8 @@
 				)
 			)
 		)
-		(property "Value" "RED"
-			(at 226.06 127 0)
+		(property "Value" "XHP70.3 HD 6V"
+			(at 147.32 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2568,8 +2712,8 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 226.06 124.46 0)
+		(property "Footprint" "LED_SMD:LED_Cree-XHP70_6V"
+			(at 147.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2579,8 +2723,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 226.06 124.46 0)
+		(property "Datasheet" "xlampxhp70.3.pdf (CLD-DS266 REV 11A)"
+			(at 147.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2590,8 +2734,8 @@
 				)
 			)
 		)
-		(property "Description" "BANK+ live/armed indicator LED (Red 0603)"
-			(at 226.06 124.46 0)
+		(property "Description" "Cree XLamp XHP70.3 HD 6V LED, P4 bin, 5000K 70CRI, 7.2A max DC, 7x7mm, isolated thermal pad"
+			(at 147.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2601,76 +2745,8 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "9828328a-4a21-5f22-8c6d-06800ee3594c")
-		)
-		(pin "2"
-			(uuid "e6f5f7a4-cfad-5fa9-9b56-91aefc72c4af")
-		)
-		(instances
-			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
-					(reference "D_BANK1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 210.82 133.35 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a00b2701-909c-56b9-be33-eccd802dc31f")
-		(property "Reference" "R_CH1"
-			(at 210.82 130.81 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 210.82 135.89 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 210.82 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10k 0805 resistor for Channel 1 flash blink LED"
-			(at 210.82 133.35 0)
+		(property "MPN" "XHP70D-00-0000-0D0BP450E"
+			(at 147.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2681,15 +2757,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "c3ff37ef-6ac1-52a3-aafb-0b7ed0234245")
+			(uuid "83e71054-587e-51d3-a6fb-d1bd7d6a6d97")
 		)
 		(pin "2"
-			(uuid "ed056e9b-3776-5e7a-87b9-a04b01633784")
+			(uuid "9d649667-1644-5331-a5bb-10bb1d42bf5e")
+		)
+		(pin "3"
+			(uuid "cb1dd0e8-02d2-4a53-bac0-2cbdd027de06")
 		)
 		(instances
 			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
-					(reference "R_CH1")
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
+					(reference "D1_1")
 					(unit 1)
 				)
 			)
@@ -2768,8 +2847,931 @@
 		)
 		(instances
 			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
 					(reference "D_CH1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 78.74 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "604d253e-05d1-5829-b1b6-7064ea0c56ca")
+		(property "Reference" "#FLG02"
+			(at 78.74 135.255 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 78.74 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PWR_FLAG for BANK+"
+			(at 78.74 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b247531-adff-564f-813b-75fb0e225468")
+		)
+		(instances
+			(project "LEDS"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 226.06 124.46 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6717a6b4-1987-537f-82c3-8ca2b0251f14")
+		(property "Reference" "D_BANK1"
+			(at 226.06 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RED"
+			(at 226.06 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 226.06 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "BANK+ live/armed indicator LED (Red 0603)"
+			(at 226.06 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9828328a-4a21-5f22-8c6d-06800ee3594c")
+		)
+		(pin "2"
+			(uuid "e6f5f7a4-cfad-5fa9-9b56-91aefc72c4af")
+		)
+		(instances
+			(project "LEDS"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
+					(reference "D_BANK1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 52.07 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f4fcfe4-298d-556e-852f-1963676aa4fd")
+		(property "Reference" "#PWR01"
+			(at 52.07 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 52.07 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol GND"
+			(at 52.07 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12fdfaa8-a072-5f0d-84b6-87bb891ec50b")
+		)
+		(instances
+			(project "LEDS"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 185.42 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9e33b2af-7dfb-4825-ac80-d407a09a22cb")
+		(property "Reference" "#PWR04"
+			(at 185.42 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 185.42 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol GND"
+			(at 185.42 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "00777ef5-c8f4-409c-9f4b-b67ec62d8bf0")
+		)
+		(instances
+			(project "LEDS"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 58.42 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9f401277-b1e5-5156-b969-10658d10c614")
+		(property "Reference" "C_LED1"
+			(at 60.96 145.415 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF/50V"
+			(at 60.96 149.225 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 58.42 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MLCC 22uF 50V X7R 1210 decoupling (oil-tolerant)"
+			(at 58.42 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC1210KKX7R9BB106"
+			(at 58.42 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a98bfe41-2c58-5351-8a09-0fb888215dfe")
+		)
+		(pin "2"
+			(uuid "ad8011db-eec2-5fd1-8f42-d5b86f48a379")
+		)
+		(instances
+			(project "LEDS"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
+					(reference "C_LED1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 210.82 133.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a00b2701-909c-56b9-be33-eccd802dc31f")
+		(property "Reference" "R_CH1"
+			(at 210.82 130.81 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 210.82 135.89 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 210.82 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k 0805 resistor for Channel 1 flash blink LED"
+			(at 210.82 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3ff37ef-6ac1-52a3-aafb-0b7ed0234245")
+		)
+		(pin "2"
+			(uuid "ed056e9b-3776-5e7a-87b9-a04b01633784")
+		)
+		(instances
+			(project "LEDS"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
+					(reference "R_CH1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:LED_Cree_XHP70_6V")
+		(at 172.72 50.8 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b90ab7f6-6cc9-5037-985c-50f8f736e5bf")
+		(property "Reference" "D1_2"
+			(at 172.72 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "XHP70.3 HD 6V"
+			(at 172.72 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_Cree-XHP70_6V"
+			(at 172.72 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "xlampxhp70.3.pdf (CLD-DS266 REV 11A)"
+			(at 172.72 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XHP70.3 HD 6V LED, P4 bin, 5000K 70CRI, 7.2A max DC, 7x7mm, isolated thermal pad"
+			(at 172.72 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XHP70D-00-0000-0D0BP450E"
+			(at 172.72 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d384d34-3a93-5ff6-bb39-b28c3b67efa8")
+		)
+		(pin "2"
+			(uuid "e48c52a9-a52d-5057-9a63-0270c236d90b")
+		)
+		(pin "3"
+			(uuid "d8c4f9de-5cc6-48c2-b7aa-a34db0e07d3a")
+		)
+		(instances
+			(project "LEDS"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
+					(reference "D1_2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:LED_Cree_XHP70_6V")
+		(at 223.52 50.8 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc833837-babd-56e0-a93c-1912e32268d2")
+		(property "Reference" "D1_4"
+			(at 223.52 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "XHP70.3 HD 6V"
+			(at 223.52 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_Cree-XHP70_6V"
+			(at 223.52 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "xlampxhp70.3.pdf (CLD-DS266 REV 11A)"
+			(at 223.52 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cree XLamp XHP70.3 HD 6V LED, P4 bin, 5000K 70CRI, 7.2A max DC, 7x7mm, isolated thermal pad"
+			(at 223.52 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XHP70D-00-0000-0D0BP450E"
+			(at 223.52 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20baa53f-b11d-5c82-8be4-63987f2849c8")
+		)
+		(pin "2"
+			(uuid "70906e53-8b42-5a03-8609-713abf859cad")
+		)
+		(pin "3"
+			(uuid "78c8dd2a-b8ef-42f8-b159-4c51db7779e6")
+		)
+		(instances
+			(project "LEDS"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
+					(reference "D1_4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Thermistor_NTC")
+		(at 38.1 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e7c98c00-4d53-5797-a5c3-261aafc35b33")
+		(property "Reference" "TH_LED1"
+			(at 33.655 147.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k NTC"
+			(at 41.275 147.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 38.1 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k NTC @ 25C temperature sensor on LED matrix"
+			(at 38.1 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "NCP18XH103F03RB"
+			(at 38.1 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1af71754-6ace-59e2-813f-b3e78b38af53")
+		)
+		(pin "2"
+			(uuid "8f58aec2-758a-53aa-890d-0f8251186398")
+		)
+		(instances
+			(project "LEDS"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
+					(reference "TH_LED1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 78.74 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "efb6d2fc-bcaf-5899-83a1-ef8d2a7c4884")
+		(property "Reference" "#FLG01"
+			(at 78.74 149.225 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 78.74 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PWR_FLAG for GND"
+			(at 78.74 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dfaf543c-d2dc-5852-ad1a-f5305eef08b5")
+		)
+		(instances
+			(project "LEDS"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 78.74 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f5cc8754-5eec-54f6-a2e8-6c22b5c57a42")
+		(property "Reference" "#PWR02"
+			(at 78.74 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 78.74 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol GND"
+			(at 78.74 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a7cef6c-541e-53b5-949c-6cd1e2d15c2e")
+		)
+		(instances
+			(project "LEDS"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -2847,7 +3849,7 @@
 		)
 		(instances
 			(project "LEDS"
-				(path "/1e451d00-1a45-4000-a000-000000000001"
+				(path "/9439c78a-5f24-4d69-a268-907d4284b438"
 					(reference "#PWR03")
 					(unit 1)
 				)
