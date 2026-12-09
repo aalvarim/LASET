@@ -1326,7 +1326,7 @@
 			(uuid "65320dec-edb9-4a05-83e4-e3400c18a110")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../../LIB_LM517701DCPR/LM517701DCPR/3D/LM517701DCPR.stp"
+		(model "${KIPRJMOD}/../../../../../LIB_LM517701DCPR/LM517701DCPR/3D/LM517701DCPR.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1681,7 +1681,7 @@
 			(uuid "07145ab6-1f1a-4e2c-a533-40faeaaf65a9")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../../LIB_NVMFS6H836NLT1G/NVMFS6H836NLT1G/3D/NVMFS6H836NLT1G.stp"
+		(model "${KIPRJMOD}/../../../../../LIB_NVMFS6H836NLT1G/NVMFS6H836NLT1G/3D/NVMFS6H836NLT1G.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4033,7 +4033,7 @@
 			(uuid "60a77896-4afb-4642-be7c-a2b73831d9b1")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../../LIB_NVMFS6H836NLT1G/NVMFS6H836NLT1G/3D/NVMFS6H836NLT1G.stp"
+		(model "${KIPRJMOD}/../../../../../LIB_NVMFS6H836NLT1G/NVMFS6H836NLT1G/3D/NVMFS6H836NLT1G.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6608,7 +6608,7 @@
 			(uuid "0f43756e-3463-4f3e-aece-96762664c617")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_Littelfuse-NANO2-451_453.step"
+		(model "${KIPRJMOD}/3d/Fuse_Littelfuse-NANO2-451_453.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9233,7 +9233,7 @@
 			(uuid "0485784f-1e2d-4803-9313-faf58ff75390")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../../LIB_NVMFS6H836NLT1G/NVMFS6H836NLT1G/3D/NVMFS6H836NLT1G.stp"
+		(model "${KIPRJMOD}/../../../../../LIB_NVMFS6H836NLT1G/NVMFS6H836NLT1G/3D/NVMFS6H836NLT1G.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13108,7 +13108,7 @@
 			(uuid "8378291b-831a-4ecf-8a1b-8cd87fe04285")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../../LIB_SMCJ60A/SMCJ60A/3D/SMCJ60A.stp"
+		(model "${KIPRJMOD}/../../../../../LIB_SMCJ60A/SMCJ60A/3D/SMCJ60A.stp"
 			(offset
 				(xyz 0 0 1.269999962)
 			)
@@ -13462,7 +13462,7 @@
 			(uuid "7961164d-01ce-42c3-9e3d-6358d90eaee2")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../../LIB_NVMFS6H836NLT1G/NVMFS6H836NLT1G/3D/NVMFS6H836NLT1G.stp"
+		(model "${KIPRJMOD}/../../../../../LIB_NVMFS6H836NLT1G/NVMFS6H836NLT1G/3D/NVMFS6H836NLT1G.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17341,7 +17341,7 @@
 			(uuid "b2fcf5bb-7d1d-4185-a232-adc498d247a7")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../../LIB_NVMFS6H836NLT1G/NVMFS6H836NLT1G/3D/NVMFS6H836NLT1G.stp"
+		(model "${KIPRJMOD}/../../../../../LIB_NVMFS6H836NLT1G/NVMFS6H836NLT1G/3D/NVMFS6H836NLT1G.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23492,7 +23492,7 @@
 			(uuid "3c43393e-ad87-4f57-93b1-af464bbbf9ba")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43650-0615_1x06_P3.00mm_Vertical.step"
+		(model "${KIPRJMOD}/3d/Molex_Micro-Fit_3.0_43650-0615_1x06_P3.00mm_Vertical.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24307,7 +24307,7 @@
 			(uuid "9af18584-6aa3-4a71-bee7-e24dc0d19e27")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43650-0815_1x08_P3.00mm_Vertical.step"
+		(model "${KIPRJMOD}/3d/Molex_Micro-Fit_3.0_43650-0815_1x08_P3.00mm_Vertical.wrl"
 			(offset
 				(xyz 0 0 0)
 			)

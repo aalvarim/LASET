@@ -657,7 +657,7 @@
 			(uuid "0a0ed4f8-07fa-494e-b37c-778e5bb76eb5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_Cree-XHP70_6V.step"
+		(model "${KIPRJMOD}/3d/LED_Cree-XHP70.3_HD.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1346,7 +1346,7 @@
 			(uuid "f2e75cbc-8c6b-44cc-9821-532b7d109b61")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_Cree-XHP70_6V.step"
+		(model "${KIPRJMOD}/3d/LED_Cree-XHP70.3_HD.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2035,7 +2035,7 @@
 			(uuid "31c755d1-9bbd-44df-963e-ceb6e2394a24")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_Cree-XHP70_6V.step"
+		(model "${KIPRJMOD}/3d/LED_Cree-XHP70.3_HD.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2617,7 +2617,7 @@
 			(uuid "045d5586-4fef-4b1e-a365-2d4cdb12cc58")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_Cree-XHP70_6V.step"
+		(model "${KIPRJMOD}/3d/LED_Cree-XHP70.3_HD.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4204,7 +4204,7 @@
 			(uuid "ddf8a4a4-f343-4098-b9fe-9c35006a84ae")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43650-0615_1x06_P3.00mm_Vertical.step"
+		(model "${KIPRJMOD}/3d/Molex_Micro-Fit_3.0_43650-0615_1x06_P3.00mm_Vertical.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
