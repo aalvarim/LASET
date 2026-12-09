@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 2,
+    "active_layer": 0,
     "active_layer_preset": "",
     "auto_track_width": false,
     "hidden_netclasses": [],
@@ -33,10 +33,10 @@
       "vias",
       "footprint_text",
       "footprint_anchors",
-      "ratsnest",
       "grid",
       "footprints_front",
       "footprints_back",
+      "footprint_references",
       "tracks",
       "drawing_sheet",
       "bitmaps",
@@ -49,7 +49,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "00000000_00000000_00000002_220a8a79",
+    "visible_layers": "00000000_00000000_00000002_220a8a7d",
     "zone_display_mode": 0
   },
   "git": {
@@ -96,8 +96,6 @@
       134,
       150,
       109,
-      91,
-      91,
       91,
       91
     ],
