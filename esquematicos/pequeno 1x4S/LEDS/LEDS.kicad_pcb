@@ -2672,7 +2672,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "MLCC 22uF 50V X7R 1210 decoupling (oil-tolerant)"
+		(property "Description" "MLCC 10uF 50V X7R 1210 decoupling (oil-tolerant)"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -3041,6 +3041,17 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0aa201ca-6847-4cc7-9980-7f84459af6a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -3203,6 +3214,17 @@
 					(size 1.27 1.27)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "RC0805FR-0715KL"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d215a415-a8e2-48d7-8026-0c2f2e6ad7f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
@@ -3368,6 +3390,17 @@
 					(size 1.27 1.27)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "LTST-C190GKT"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4985fc42-b663-4a52-86e6-2f2ff3434c0e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
@@ -3583,6 +3616,17 @@
 					(size 1.27 1.27)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "LTST-C190KRKT"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3390d402-b51c-4e40-8ccc-5e39986efc75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"

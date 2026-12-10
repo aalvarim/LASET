@@ -201,6 +201,17 @@
 				)
 			)
 		)
+		(property "MPN" "GRM1885C1H181JA01D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ffa6054a-d578-48d1-a132-0c234ee92168")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -466,6 +477,17 @@
 				)
 			)
 		)
+		(property "MPN" "CRE2512-FZ-R004E-2"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e8b484b4-b73e-48c7-99d0-9416e5515fe2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -618,6 +640,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4c877520-370e-4256-8fe9-88459ba4744e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8237f08f-4443-44f9-946f-ffac3f07161b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -778,6 +811,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "18192714-6374-4420-a4b9-d0483488676e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LM517701DCPR"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12105728-c244-483a-9237-d2a02edfe84e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1390,6 +1434,17 @@
 				)
 			)
 		)
+		(property "MPN" "NVMFS6H836NLT1G"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb27f02a-fa73-49d7-8525-7637816b329c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Height" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -1743,6 +1798,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a945a1a-2d5e-425b-9c31-88841fd09b33")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -1896,6 +1962,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2cdb52d3-300c-4301-866b-b2e1718ddcb8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-073RL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "baf6b1ad-ad56-408a-b97d-6d362b3b298f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2060,6 +2137,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL32B475KCVZW6E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ae2d2e3-dbe4-4f6d-b6f9-fba36272adca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -2212,6 +2300,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "af9f9dcb-8e27-42c8-9987-dfaf24c98fe2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b98fb01-28bc-4cbc-808a-9dd59e67bd81")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2376,6 +2475,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0756K2L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b431c5ae-e6c8-47ce-a60f-d43951c1f916")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -2528,6 +2638,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3eb716e1-dfaa-4b9c-b5d5-07d2f073416e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TLV9062IDR"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0f481e8d-261d-437c-af7c-15f74c7259ee")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2923,6 +3044,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-073RL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2934110-40bd-4de6-9da1-03bdcc354bcb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -3076,6 +3208,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "414b193c-dc46-468e-b300-3adac6474189")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3216X5R1C476M160AB"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "85746858-22f7-4ae9-94f2-02f8ab9bd432")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3253,6 +3396,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-07174KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3894a39c-682f-44c2-9ebf-5162b578e2e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -3405,6 +3559,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f6ad69a6-b974-4f61-881c-4c05a9272bee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "NCP18XH103F03RB"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93fb7f0f-e010-49d5-bc74-3a4619e24445")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3583,6 +3748,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-073RL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ebf691fa-5068-496c-a162-4f4006858a26")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -3736,6 +3912,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bc5f9457-df95-4e07-844d-39f22ba8bfbe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "NVMFS6H836NLT1G"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3cf47ebd-19f4-49d6-bcce-8f6bd81b2474")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4254,6 +4441,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-0797K6L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50c03d81-c282-4fe5-b531-b81fba0ca834")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -4413,6 +4611,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09879665-d025-4ea7-9f3b-82a7f2c14933")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -4565,6 +4774,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a39845be-5187-4429-adb4-b0b6543d10eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GMC55X7S156M100NT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be298a0a-f655-40e9-8966-513e4bef47b6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4736,6 +4956,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4163f9c6-d5b6-45f2-b784-1800e550a823")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-075K62L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3bcd702a-170b-459f-b5a3-6ecf86be2566")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5001,6 +5232,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "166cd698-4fa4-42fe-8324-ce6b02c0d49a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "61302021121"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "314c9c9e-72f9-47a4-a410-d2b6c0885587")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5468,6 +5710,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-07100KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6fe8dc10-c362-4998-b135-071b560a3976")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -5722,6 +5975,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ff4ed30b-3139-454c-a59b-e49a9ccc4324")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0743K2L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2c2a49e-573d-40ad-97b8-c77c0310d758")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5987,6 +6251,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7324ecf9-150f-444d-ac67-bd361e97db3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -6146,6 +6421,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-07680RL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41cf5ae7-07f2-44b9-80c7-ab1717790802")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -6299,6 +6585,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3069a7a7-7742-4272-85b8-598604e836c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07182KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6872250-2018-4320-a60b-e4cc59811c4d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6465,6 +6762,17 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CB61F15A-TR1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16e9987d-ed43-4d08-876a-539ccfcc78ca")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -6671,6 +6979,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B332KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b51e06f2-46fa-4b30-83ca-314306d19f5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -6830,6 +7149,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0710RL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "673b0b97-789c-480b-a2ba-b98041b0940c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -6982,6 +7312,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a6abe059-4630-47f7-8560-c8778d9dbee9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GMC55X7S156M100NT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f74269b-80b4-4093-8655-536175a1d719")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7159,6 +7500,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-0763K4L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4346c60f-f6b7-4d5f-8860-28f305061bd3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -7318,6 +7670,17 @@
 				)
 			)
 		)
+		(property "MPN" "GRT188R71E105KE13D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2a2f719-5061-4040-bd60-e2fd949c2275")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -7470,6 +7833,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b4baee12-94e7-40e5-800b-e1cb4cbed510")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "EEH-ZA1H680P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "119a615b-edc2-46d2-bef0-e57728d3349f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7936,6 +8310,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-07158KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55289cc7-dc16-41e5-bcb0-310bf8c0cc3d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -8088,6 +8473,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "33952065-091f-4286-a925-219b6362c247")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LM5017MRX/NOPB"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "afea87a6-2643-4044-a4f8-3638d4e24bc1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8612,6 +9008,17 @@
 				)
 			)
 		)
+		(property "MPN" "C1206C225K5RACTU"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "422484a6-caef-48cc-a553-6dd373e6b1ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -8783,6 +9190,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-0745K3L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "05ea03bc-f12e-4ffb-81a8-d02cd10a782a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -8936,6 +9354,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "74597b59-4a0d-414f-828e-de92592c9f29")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "NVMFS6H836NLT1G"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "363a106e-9e03-478e-a94d-46de9ebf4a37")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9295,6 +9724,17 @@
 				)
 			)
 		)
+		(property "MPN" "SQD40P10-40L_GE3"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8a096ef-49a1-41aa-b739-712c84998bb0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "package/TO_SOT/SMD"
 			(at 0 0 180)
 			(layer "F.SilkS")
@@ -9622,6 +10062,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2846b57c-9f02-4f40-a402-6a9ed115a2de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-075K1L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bced3d99-f8c2-4414-a79e-bff4de5c272b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10002,6 +10453,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-07124KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a1991b8-51c0-4186-a181-2aca28543bbc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -10160,6 +10622,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94a61f61-d8a5-450e-b5c7-2d91d26fac67")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -10312,6 +10785,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "63ca20d0-3fe7-4f2b-8a57-f23d229a9790")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710RL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "452721f9-73d0-4d5d-86a6-91bf27bb677c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10585,6 +11069,17 @@
 				)
 			)
 		)
+		(property "MPN" "LTST-C190KRKT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "246b4ee8-2de3-45ea-9b01-147711800e5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -10807,6 +11302,17 @@
 				)
 			)
 		)
+		(property "MPN" "CSR1206FK25L0"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37e343af-f369-4c59-9271-60844c661d94")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -10959,6 +11465,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8bccac48-65f7-4b5d-ae40-c229766b21a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-077K68L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e834cc4-53ce-4013-8f70-26fea0db221c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11124,6 +11641,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d8e6123-d5ba-4fe6-beef-671689d1d6de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -11282,6 +11810,17 @@
 				)
 			)
 		)
+		(property "MPN" "WSL2512R0350FEA"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc9b0f2c-b26f-4605-99a6-8a1f0e1aed65")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -11434,6 +11973,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eaab98df-76e4-4793-8738-0ffcdffe1f75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-072K67L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6ceac09-cfe0-4159-aa7e-227276fa9c3f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11599,6 +12149,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-073RL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b6cba46-659d-4bd2-845e-eb7bfe41fc8c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -11752,6 +12313,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1645ddd8-9727-4083-8e81-d64eb24bc170")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1206C225K5RACTU"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9bd32470-a1e9-4074-9597-66f0e1a70df8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11929,6 +12501,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B103KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7bd2e35-b159-4b9d-827f-c2d4f369a76e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -12088,6 +12671,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-07100RL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76c8bbab-7f63-409f-8626-46d78dea4134")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -12240,6 +12834,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1fdbafc0-a019-432b-8bea-e49efdce909a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM21BR72A104KA37L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02374af9-0110-423d-a725-1aaf40907f0f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12411,6 +13016,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fecd117a-fdf2-45b2-803b-c901b796eab4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL32B475KCVZW6E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ada1e914-1265-49d6-84e5-dd6a6d5c17f7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12733,6 +13349,17 @@
 				)
 			)
 		)
+		(property "MPN" "ERJ-P06F1692V"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1d2b7c7-da38-47f7-b408-28603cbc518b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -12886,6 +13513,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2d5ea95c-e3d6-498c-adf0-b372b430807c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMCJ60A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81ff8dd5-b93f-4118-9b40-67be941ee743")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13165,6 +13803,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a425d988-085e-4125-8b67-efe3e0903336")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "NVMFS6H836NLT1G"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e2be069-93f5-46eb-af18-36ef9deb4e78")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13528,6 +14177,17 @@
 				)
 			)
 		)
+		(property "MPN" "SRN6045TA-470M"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8793701-2212-4db7-b76d-884d0cecddeb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer_Part_Number" "SRN6045TA-470M"
 			(at 0 0 180)
 			(unlocked yes)
@@ -13779,6 +14439,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "aff327e7-e838-4349-bdc5-e4d69fdf3584")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TLV70233DBVR"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78f9a89b-5003-4964-aa64-f91dfe0d9232")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14201,6 +14872,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0773K2L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "333c1e39-d155-4c12-8332-754d391806f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -14353,6 +15035,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "846fea9b-b738-4c21-a89f-5bbe8e79e819")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B103KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "437cd158-e47b-43ab-8542-e74a7df960d4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14618,6 +15311,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-072K7L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10fc840d-bf34-4c5d-b123-edfc8374b9bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -14776,6 +15480,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0710RL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e35aeda-2c49-4202-aa54-6d7b1fa0fd01")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -14928,6 +15643,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9631161a-a285-4d35-8af0-5ee00cd0f3b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRT188R71E105KE13D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e20c406-778d-4ebe-aaf2-728e9d9dbd77")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15105,6 +15831,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL31A226KOCLFNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2447a72e-84d6-483c-bb0b-9c1f045b3e2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -15276,6 +16013,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL32B475KCVZW6E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed750e39-1a24-4a09-9f59-57d53b9404f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -15428,6 +16176,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7c750614-be92-4f4c-beb5-07b3652bc948")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42aa075c-406d-4c27-9446-27db07836cc4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15593,6 +16352,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-07100RL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dfd22506-ceac-4d5b-9ed1-81119b42626b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -15745,6 +16515,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "87d9d623-b441-4de3-8472-c0d06b19ee0b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1608X5R1V155K080AC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65ac0326-b797-4111-abbe-2b359eefec37")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15922,6 +16703,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-075K1L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "797edcc8-298f-4aab-b9d0-4ed6350b81e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -16074,6 +16866,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eb4e21fd-5d90-4359-8c40-6e31e3b0c1ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GMC55X7S156M100NT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1ccb1ed-eecd-4167-87b8-569ac9c16ccf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16245,6 +17048,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "47af4e2b-e53f-423b-b60a-2f593863f34b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A226KOCLFNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "613f6264-56c1-4710-b16a-8bb163686de1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16423,6 +17237,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL21B335KAFNNNE"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c0f066e-9c64-4463-822d-e2e42ab14f79")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -16575,6 +17400,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6f4b084f-73e2-44ff-aff3-7ce9dd2fb97d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "IHLP5050FDER100M01"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "339e62ac-c1b0-408c-8669-4269219c83f4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16891,6 +17727,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0782K5L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d202e381-306f-41cb-9755-095218c0ed33")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -17044,6 +17891,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9a4b7223-7842-489a-b163-9d369d23e84c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "NVMFS6H836NLT1G"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "18b957a8-17b3-484d-8ce9-a4fd15eb2dfa")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17403,6 +18261,17 @@
 				)
 			)
 		)
+		(property "MPN" "GRT188R71E105KE13D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48955035-d9ed-4fec-afb9-5548fd134a3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -17555,6 +18424,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2d30d123-45ba-489c-abcd-64783361e2e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "EEH-ZA1H680P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "171dee08-05ba-480d-a521-36a48e3ca2b6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18180,6 +19060,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0757K6L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "85f7a39f-4593-44c7-9582-21c228dfb3a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -18333,6 +19224,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fb043a15-28b0-4d37-8d22-48dd1e562b45")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710RL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "617abf9e-5732-4a03-a8d1-3041f1b8bdef")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18497,6 +19399,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d13ee57a-9ff9-4690-8e17-9a502e0832b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -18649,6 +19562,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "26678e5a-cccf-4c93-8718-bc8adc3a7568")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0715KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34d3e3e5-84c7-450f-b438-ddfc02384973")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18814,6 +19738,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "755c6290-256e-45e8-aeb7-5115486c0cf5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -18966,6 +19901,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "08d897aa-3840-42d0-84d7-3576045a8d1c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C190GKT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19ddaeee-2249-43b8-b86a-d9d382f65795")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19196,6 +20142,17 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "MMSZ5242BT1G"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5eea2670-0566-4abc-bf7e-f48f8674943a")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -19498,6 +20455,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd4015ec-0262-4e5f-932d-fae2788c3942")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -19650,6 +20618,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "504e4609-3cf7-4fbe-b3e6-bfb062a290b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e99b40b9-6cb3-4769-8c9e-ba5bd0f52e15")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19809,6 +20788,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ca4b969a-251f-4d80-9575-17adebd9c736")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "411a7257-6bda-49f0-8f2f-6f1f772fd2f7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20339,6 +21329,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc707bf5-2186-4c72-b3cf-7a2bf2ce5a50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -20492,6 +21493,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "66788983-2a2f-4a53-a84c-2a0a04bfd54d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRT188R71E105KE13D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec0ab17b-b6b1-41de-b7c5-5a788f2279e5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20989,6 +22001,17 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "865080663020"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7bb2630b-25d4-4cd9-8285-f9c5c1ebaf9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "capacitor/THT/other"
 			(at 0 0 270)
 			(layer "B.SilkS")
@@ -21327,6 +22350,17 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "CC1210KKX7R9BB106"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "383901e3-6852-4a54-8dc7-f0e9ceba3a4a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 270)
 			(layer "B.SilkS")
@@ -21503,6 +22537,17 @@
 					(size 1.27 1.27)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "865080663020"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "94c635cd-1ad5-43d2-a60e-baaebb540e88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "KiLib_Generator" "capacitor/THT/other"
@@ -21841,6 +22886,17 @@
 					(size 1.27 1.27)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "EMVY101ARA101MLH0S"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3f015fbd-94cb-4a38-8e73-e36024d13186")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "KiLib_Generator" "capacitor/THT/other"
@@ -22537,6 +23593,17 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "865080663020"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4d43afd0-69b3-485f-bf64-ac0f8c3a95ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "capacitor/THT/other"
 			(at 0 0 270)
 			(layer "B.SilkS")
@@ -23103,6 +24170,17 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "43650-0615"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a5ecc020-ff34-473c-8765-e05cef82b312")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "connector/Molex"
 			(at 0 0 90)
 			(layer "B.SilkS")
@@ -23558,6 +24636,17 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "865080663020"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bbba04d2-25fa-4898-b027-5a88a3fcc980")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KiLib_Generator" "capacitor/THT/other"
 			(at 0 0 90)
 			(layer "B.SilkS")
@@ -23894,6 +24983,17 @@
 					(size 1.27 1.27)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "43650-0815"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3ff426c0-79f9-4ef2-80cd-8b4c8650dc0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "KiLib_Generator" "connector/Molex"
@@ -24485,6 +25585,17 @@
 					(size 1.27 1.27)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "865080663020"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e93326c9-3c45-4d6f-8342-da9fe3219ec7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "KiLib_Generator" "capacitor/THT/other"
