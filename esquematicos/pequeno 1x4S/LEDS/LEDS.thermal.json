@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "board": "LEDS.kicad_pcb",
+  "output_dir": "thermal_sim",
+  "case": "167fps_10V",
+  "materials": {
+    "copper_k": 398.0,
+    "dielectric_k": {
+      "dielectric 1": 0.3
+    },
+    "via_plating": 0.025,
+    "via_fill_k": 0.0,
+    "finish": "hasl",
+    "mask_k": 0.25
+  },
+  "geometry": {
+    "copper_source": "kicad",
+    "nets": {
+      "mode": "all"
+    },
+    "include_tracks": true,
+    "include_zones": true,
+    "include_vias": true,
+    "custom_pads": true,
+    "region": null,
+    "solder_mask": "board"
+  },
+  "body_outline": "fab",
+  "sources": [
+    {
+      "ref": "D1_1",
+      "power": 5.3,
+      "preset": "exposed_pad",
+      "contact": "pads",
+      "body": {
+        "w": 7.0,
+        "h": 7.0,
+        "cx": 0.0,
+        "cy": 0.0,
+        "t": 0.56,
+        "k": 60
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58.0
+      }
+    },
+    {
+      "ref": "D1_2",
+      "power": 5.3,
+      "preset": "exposed_pad",
+      "contact": "pads",
+      "body": {
+        "w": 7.0,
+        "h": 7.0,
+        "cx": 0.0,
+        "cy": 0.0,
+        "t": 0.56,
+        "k": 60
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58.0
+      }
+    },
+    {
+      "ref": "D1_3",
+      "power": 5.3,
+      "preset": "exposed_pad",
+      "contact": "pads",
+      "body": {
+        "w": 7.0,
+        "h": 7.0,
+        "cx": 0.0,
+        "cy": 0.0,
+        "t": 0.56,
+        "k": 60
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58.0
+      }
+    },
+    {
+      "ref": "D1_4",
+      "power": 5.3,
+      "preset": "exposed_pad",
+      "contact": "pads",
+      "body": {
+        "w": 7.0,
+        "h": 7.0,
+        "cx": 0.0,
+        "cy": 0.0,
+        "t": 0.56,
+        "k": 60
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58.0
+      }
+    }
+  ],
+  "boundaries": [
+    {
+      "name": "Face de baixo no corpo de alum\u00ednio (pad t\u00e9rmico 0,5 mm, k = 3)",
+      "type": "fixed",
+      "T": 10.0,
+      "interface": [
+        {
+          "name": "pad t\u00e9rmico",
+          "t": 0.5,
+          "k": 3.0
+        }
+      ],
+      "surfaces": [
+        "bottom_cu",
+        "bottom_bare"
+      ]
+    },
+    {
+      "name": "Face de cima em \u00f3leo (convec\u00e7\u00e3o natural, h = 50)",
+      "type": "convection",
+      "h_mode": "fixed",
+      "h": 50,
+      "emissivity": 0.0,
+      "surfaces": [
+        "top_cu",
+        "top_bare",
+        "edges",
+        "sources_top",
+        "sources_sides"
+      ]
+    }
+  ],
+  "ambient_C": 10.0,
+  "solver": {
+    "linear_tolerance": "auto"
+  },
+  "mesh": {
+    "fine": 0.1,
+    "copper": 0.45,
+    "max": 1.5,
+    "copper_far": 0.53,
+    "grade_mm": [
+      3.0,
+      15.0
+    ],
+    "per_part": true
+  }
+}
