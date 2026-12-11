@@ -18026,6 +18026,17 @@
 				)
 			)
 		)
+		(property "MPN" "74LVC1G17W5-7"
+			(at 542.29 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer_Part_Number" "SN74LVC1G17DBVT"
 			(at 542.29 128.27 0)
 			(hide yes)
@@ -18286,6 +18297,17 @@
 				)
 			)
 		)
+		(property "MPN" "TMUX1134PWR"
+			(at 353.06 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer_Part_Number" "TMUX1134PWR"
 			(at 353.06 327.66 0)
 			(hide yes)
@@ -18424,6 +18446,17 @@
 			)
 		)
 		(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 256KB flash, 112KB RAM, 170 MHz, 1.71-3.6V, 38 GPIO, LQFP48"
+			(at 417.83 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "STM32G491CCT6"
 			(at 417.83 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -18730,6 +18763,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-07680RL"
+			(at 734.06 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b18dfa5a-228f-4c90-bba6-9e804f12f332")
 		)
@@ -18960,6 +19004,17 @@
 			)
 		)
 		(property "Description" "Quad SPDT CMOS Analog Switch, 2.5Ohm Ron, TSSOP-20"
+			(at 401.32 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TMUX1134PWR"
 			(at 401.32 283.21 0)
 			(hide yes)
 			(show_name no)
@@ -19351,6 +19406,17 @@
 				)
 			)
 		)
+		(property "MPN" "THVD1400VDRCR"
+			(at 595.63 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer_Part_Number" "THVD1400VDRCR"
 			(at 595.63 133.35 0)
 			(hide yes)
@@ -19470,6 +19536,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 579.12 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "660a6edd-2928-4e8c-acbd-0077e477deed")
 		)
@@ -19539,6 +19616,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 544.83 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 544.83 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -19785,6 +19873,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 581.66 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cb8dfb3a-d20d-436f-9770-f4c87ea0a419")
 		)
@@ -19864,6 +19963,17 @@
 				)
 			)
 		)
+		(property "MPN" "GRT188R71E105KE13D"
+			(at 322.58 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2a6dea87-ffae-43b8-bb21-e88ecfdbdd0a")
 		)
@@ -19933,6 +20043,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 561.34 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 561.34 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -20416,6 +20537,17 @@
 				)
 			)
 		)
+		(property "MPN" "BAT54WS-7-F"
+			(at 547.37 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Sim.Device" "D"
 			(at 547.37 184.15 0)
 			(hide yes)
@@ -20511,6 +20643,17 @@
 			)
 		)
 		(property "Description" "Quad SPDT CMOS Analog Switch, 2.5Ohm Ron, TSSOP-20"
+			(at 401.32 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TMUX1134PWR"
 			(at 401.32 327.66 0)
 			(hide yes)
 			(show_name no)
@@ -20811,6 +20954,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 308.61 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "61300411121"
 			(at 308.61 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -21141,6 +21295,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 571.5 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d78d8c9b-9857-46ea-936e-1fd917418a90")
 		)
@@ -21292,6 +21457,17 @@
 			)
 		)
 		(property "Description" "Quad SPDT CMOS Analog Switch, 2.5Ohm Ron, TSSOP-20"
+			(at 354.33 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TMUX1134PWR"
 			(at 354.33 283.21 0)
 			(hide yes)
 			(show_name no)
@@ -21758,6 +21934,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 524.51 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "84d837db-86c2-4b96-8813-f1d41479f7c7")
 		)
@@ -21837,6 +22024,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0715KL"
+			(at 547.37 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "22baa1d3-9997-4ca9-bdca-a5d6dc69a00a")
 		)
@@ -21906,6 +22104,17 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
+			(at 722.63 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C190TBKT"
 			(at 722.63 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -22162,6 +22371,17 @@
 				)
 			)
 		)
+		(property "MPN" "SN74LVC1G08DBVR"
+			(at 557.53 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "2e1ed93e-7f5d-479a-a57f-32be15c2d9bd")
 		)
@@ -22250,6 +22470,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 322.58 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ceb5cdf6-475f-48b4-88c7-764b3fddfc37")
 		)
@@ -22319,6 +22550,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 734.06 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
 			(at 734.06 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -22408,6 +22650,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 392.43 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f7d314d9-0684-4340-92ed-c7475c105fdf")
 		)
@@ -22480,6 +22733,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 364.49 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
 			(at 364.49 283.21 0)
 			(hide yes)
 			(show_name no)
@@ -22804,6 +23068,17 @@
 				)
 			)
 		)
+		(property "MPN" "ABM8-24.000MHZ-B2-T"
+			(at 373.38 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
 			(at 360.68 80.01 0)
 			(hide yes)
@@ -22911,6 +23186,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 392.43 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c456f74d-9a78-4fcf-bcf7-3b00c3e3f78e")
 		)
@@ -22982,6 +23268,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 497.84 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 497.84 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -23152,6 +23449,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 411.48 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b0fa3604-ada8-4cd8-8717-99f6d8e80ceb")
 		)
@@ -23300,6 +23608,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 734.06 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07680RL"
 			(at 734.06 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -23468,6 +23787,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 601.98 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0957fd19-7ff3-4320-ac7b-8555263d5c1b")
 		)
@@ -23606,6 +23936,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 165.1 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ESQ-110-12-G-D"
 			(at 165.1 127 0)
 			(hide yes)
 			(show_name no)
@@ -23764,6 +24105,17 @@
 				)
 			)
 		)
+		(property "MPN" "THVD1400VDRCR"
+			(at 603.25 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer_Part_Number" "THVD1400VDRCR"
 			(at 603.25 62.23 0)
 			(hide yes)
@@ -23883,6 +24235,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10C180JB8NNNC"
+			(at 383.54 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ce8dc38c-5655-4484-8feb-a3f8a9d4c423")
 		)
@@ -23952,6 +24315,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 364.49 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07121KL"
 			(at 364.49 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -24109,6 +24483,17 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
+			(at 722.63 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C190KRKT"
 			(at 722.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -24445,6 +24830,17 @@
 				)
 			)
 		)
+		(property "MPN" "SN74LVC08ADR"
+			(at 486.41 306.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "fbfa7f50-0534-4ee2-bb03-83391bbba796")
 		)
@@ -24632,6 +25028,17 @@
 			)
 		)
 		(property "Description" "High-Speed CAN Transceiver, separate VIO, silent mode, SOIC-8"
+			(at 518.16 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TJA1051T/3/1J"
 			(at 518.16 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -24889,6 +25296,17 @@
 			)
 		)
 		(property "Description" "Quad SPDT CMOS Analog Switch, 2.5Ohm Ron, TSSOP-20"
+			(at 375.92 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TMUX1134PWR"
 			(at 375.92 361.95 0)
 			(hide yes)
 			(show_name no)
@@ -25511,6 +25929,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 322.58 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "016ad505-f0a2-449a-8484-bbc2d7f6f555")
 		)
@@ -25580,6 +26009,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 609.6 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 609.6 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -25669,6 +26109,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-07120RL"
+			(at 629.92 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2e78185d-d56d-4fb8-8cf8-8b8f2d6793a7")
 		)
@@ -25740,6 +26191,17 @@
 			)
 		)
 		(property "Description" "Quad And2"
+			(at 483.87 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC08ADR"
 			(at 483.87 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -25946,6 +26408,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 530.86 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "28e3e71b-edf6-41df-93a0-c79ae8679a6e")
 		)
@@ -26015,6 +26488,17 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
+			(at 722.63 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C190YKT"
 			(at 722.63 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -26106,6 +26590,17 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 332.74 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 322.58 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26262,6 +26757,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 483.87 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 483.87 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -26498,6 +27004,17 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 332.74 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 322.58 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26744,6 +27261,17 @@
 				)
 			)
 		)
+		(property "MPN" "SN74LVC08ADR"
+			(at 486.41 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "fbfa7f50-0534-4ee2-bb03-83391bbba798")
 		)
@@ -26929,6 +27457,17 @@
 			)
 		)
 		(property "Description" "Quad And2"
+			(at 486.41 321.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC08ADR"
 			(at 486.41 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -27133,6 +27672,17 @@
 				)
 			)
 		)
+		(property "MPN" "LTST-C190YKT"
+			(at 722.63 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 722.63 116.84 0)
 			(hide yes)
@@ -27226,6 +27776,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B103KB8NNNC"
+			(at 382.27 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0bcc9f71-5818-44b5-a32b-cb6cd98f0916")
 		)
@@ -27295,6 +27856,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 373.38 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
 			(at 373.38 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -27375,6 +27947,17 @@
 			)
 		)
 		(property "Description" "Quad And2"
+			(at 486.41 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC08ADR"
 			(at 486.41 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -27658,6 +28241,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-07120RL"
+			(at 539.75 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7475ae75-a6f8-4b5d-817c-398de32c875e")
 		)
@@ -27727,6 +28321,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 624.84 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07120RL"
 			(at 624.84 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -27884,6 +28489,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 734.06 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07680RL"
 			(at 734.06 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -28129,6 +28745,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 392.43 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "00bc9939-871c-43d4-9b9a-1feba619ddf0")
 		)
@@ -28198,6 +28825,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 375.92 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 375.92 370.84 0)
 			(hide yes)
 			(show_name no)
@@ -28445,6 +29083,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10C180JB8NNNC"
+			(at 383.54 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2473d137-831e-4e40-99fa-4a85ba912a8b")
 		)
@@ -28514,6 +29163,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 588.01 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 588.01 48.26 0)
 			(hide yes)
 			(show_name no)

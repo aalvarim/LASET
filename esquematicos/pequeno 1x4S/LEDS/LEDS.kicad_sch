@@ -2664,6 +2664,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-0715KL"
+			(at 210.82 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b1b4ca94-bbf9-509e-bf79-2883ca1d37f1")
 		)
@@ -2839,6 +2850,17 @@
 				)
 			)
 		)
+		(property "MPN" "LTST-C190GKT"
+			(at 226.06 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "33075476-e3ef-58b7-8072-270c39bde148")
 		)
@@ -2987,6 +3009,17 @@
 			)
 		)
 		(property "Description" "BANK+ live/armed indicator LED (Red 0603)"
+			(at 226.06 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C190KRKT"
 			(at 226.06 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -3224,7 +3257,7 @@
 				)
 			)
 		)
-		(property "Description" "MLCC 22uF 50V X7R 1210 decoupling (oil-tolerant)"
+		(property "Description" "MLCC 10uF 50V X7R 1210 decoupling (oil-tolerant)"
 			(at 58.42 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3315,6 +3348,17 @@
 			)
 		)
 		(property "Description" "10k 0805 resistor for Channel 1 flash blink LED"
+			(at 210.82 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
 			(at 210.82 133.35 0)
 			(hide yes)
 			(show_name no)
