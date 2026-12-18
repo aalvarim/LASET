@@ -13214,10 +13214,6 @@
 		(uuid "feb762af-dc6b-41cd-9071-9756e85478c0")
 	)
 	(no_connect
-		(at 400.05 99.06)
-		(uuid "1af137ea-a0ed-46bb-afc5-e1d00a654e4a")
-	)
-	(no_connect
 		(at 401.32 320.04)
 		(uuid "32d64eb2-9bf4-4f82-a338-ced8571b8a23")
 	)
@@ -13248,10 +13244,6 @@
 	(no_connect
 		(at 435.61 93.98)
 		(uuid "b7d43799-a641-426d-b036-6d8aeadc0cb5")
-	)
-	(no_connect
-		(at 435.61 106.68)
-		(uuid "bfeb960d-b598-4a3f-8cd9-6c46c8cd8f2c")
 	)
 	(no_connect
 		(at 400.05 104.14)
@@ -13418,16 +13410,6 @@
 			(type default)
 		)
 		(uuid "0e70dcee-8f60-43fa-ad42-c2b9cd9ce8d3")
-	)
-	(wire
-		(pts
-			(xy 180.34 139.7) (xy 180.34 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "106db211-ddeb-4b4b-b5e2-8078f2a01a48")
 	)
 	(wire
 		(pts
@@ -14041,16 +14023,6 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 119.38) (xy 144.78 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49898175-7926-4cd4-9088-1c12b85045aa")
-	)
-	(wire
-		(pts
 			(xy 311.15 133.35) (xy 311.15 143.51)
 		)
 		(stroke
@@ -14411,16 +14383,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 139.7) (xy 180.34 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b569f7e-972d-4fa0-8ac7-023befa67927")
-	)
-	(wire
-		(pts
 			(xy 544.83 63.5) (xy 551.18 63.5)
 		)
 		(stroke
@@ -14498,6 +14460,16 @@
 			(type default)
 		)
 		(uuid "7230a8be-cacc-4271-bd33-7961b09c9e98")
+	)
+	(wire
+		(pts
+			(xy 160.02 119.38) (xy 144.78 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72d33752-652f-4fc4-8f1c-63fb5dfebf8e")
 	)
 	(wire
 		(pts
@@ -15191,13 +15163,13 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 119.38) (xy 144.78 119.38)
+			(xy 144.78 119.38) (xy 144.78 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b1fbd49e-8048-48ec-86b8-192db716f9c8")
+		(uuid "b06fba9f-cdec-4050-a987-442a92505b45")
 	)
 	(wire
 		(pts
@@ -15821,6 +15793,16 @@
 	)
 	(wire
 		(pts
+			(xy 435.61 106.68) (xy 443.23 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec8fd9b1-c664-4b79-a5e3-29a09681f3e6")
+	)
+	(wire
+		(pts
 			(xy 417.83 54.61) (xy 420.37 54.61)
 		)
 		(stroke
@@ -16028,6 +16010,30 @@
 			(type default)
 		)
 		(uuid "ff537f65-1dbc-4139-949a-128fbd067fee")
+	)
+	(global_label "ADC_VDRAIN"
+		(shape input)
+		(at 400.05 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0767e5f5-456b-405f-8361-b406c1416a90")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 385.8161 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(global_label "OP_IN2+"
 		(shape bidirectional)
@@ -16409,6 +16415,30 @@
 			)
 		)
 	)
+	(global_label "ADC_VDRAIN"
+		(shape input)
+		(at 172.72 139.7 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "218fa35f-0c85-445f-9ad2-0450a6cab474")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 186.9539 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "TRIG_A"
 		(shape bidirectional)
 		(at 152.4 129.54 180)
@@ -16525,6 +16555,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "DTRK"
+		(shape input)
+		(at 443.23 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3c0c6c70-4c18-4be7-8ecf-7f51035e0c1b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 450.9928 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -16882,6 +16936,30 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+	)
+	(global_label "DTRK"
+		(shape input)
+		(at 144.78 115.57 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "75a22b98-b02e-467d-86bf-dda8aafaa009")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.0172 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -18146,84 +18224,6 @@
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
 					(reference "#PWR033")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 180.34 144.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "06fb36ef-9865-4093-b9db-0725b70072b1")
-		(property "Reference" "#PWR912"
-			(at 180.34 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 180.34 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 180.34 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 180.34 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 180.34 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a7737d2e-ecb1-47e9-9ae3-8efb7dea348f")
-		)
-		(instances
-			(project "buck"
-				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "#PWR912")
 					(unit 1)
 				)
 			)
@@ -23946,7 +23946,7 @@
 				)
 			)
 		)
-		(property "MPN" "ESQ-110-12-G-D"
+		(property "Description" "Conector inter-placas 2x10 (Potencia <-> Controlo)"
 			(at 165.1 127 0)
 			(hide yes)
 			(show_name no)
@@ -23957,7 +23957,7 @@
 				)
 			)
 		)
-		(property "Description" "Conector inter-placas 2x10 (Potencia <-> Controlo)"
+		(property "MPN" "ESQ-110-12-G-D"
 			(at 165.1 127 0)
 			(hide yes)
 			(show_name no)
@@ -27034,84 +27034,6 @@
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
 					(reference "C_MCU1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 144.78 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d3010adc-cec6-46bb-b0af-5be716e3fb21")
-		(property "Reference" "#PWR908"
-			(at 144.78 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 144.78 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 144.78 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 144.78 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fc805ecb-b240-4787-9abe-8d5e4b2a2f84")
-		)
-		(instances
-			(project "buck"
-				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "#PWR908")
 					(unit 1)
 				)
 			)

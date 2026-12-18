@@ -13046,6 +13046,12 @@
 		(uuid "314e4ba3-718e-4db3-ac13-6663c8f5fccb")
 	)
 	(junction
+		(at 701.04 327.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "340d211c-8c1e-41b3-a688-9fb61920d622")
+	)
+	(junction
 		(at 185.42 276.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13206,6 +13212,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6f908991-d8a6-4186-b53c-ac94dcf594b0")
+	)
+	(junction
+		(at 684.53 327.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "70387841-f9c2-4ea1-8c5b-9ea315658838")
 	)
 	(junction
 		(at 168.91 358.14)
@@ -13422,6 +13434,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b7a3b359-e086-476f-8c2a-8a6ef2a5134e")
+	)
+	(junction
+		(at 161.29 415.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba97b3fb-91cd-45f8-a5d5-73231f41cc34")
 	)
 	(junction
 		(at 549.91 411.48)
@@ -13705,7 +13723,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 383.54) (xy 87.63 383.54)
+			(xy 85.09 383.54) (xy 97.79 383.54)
 		)
 		(stroke
 			(width 0)
@@ -14035,16 +14053,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 378.46) (xy 97.79 378.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0eb2c628-8c37-4ee8-bd2c-08a32af7147a")
-	)
-	(wire
-		(pts
 			(xy 123.19 76.2) (xy 128.27 76.2)
 		)
 		(stroke
@@ -14072,6 +14080,16 @@
 			(type default)
 		)
 		(uuid "0f8164bb-b8f2-4310-9f72-daf439b1c253")
+	)
+	(wire
+		(pts
+			(xy 701.04 327.66) (xy 707.39 327.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fb1188d-8de7-44a3-b764-faf5d68fb5c4")
 	)
 	(wire
 		(pts
@@ -14235,16 +14253,6 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 532.13) (xy 372.11 532.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a7cb121-f1b0-426e-908a-6f8e9fae0a75")
-	)
-	(wire
-		(pts
 			(xy 725.17 281.94) (xy 725.17 292.1)
 		)
 		(stroke
@@ -14385,6 +14393,16 @@
 	)
 	(wire
 		(pts
+			(xy 351.79 511.81) (xy 334.01 511.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2632b335-540f-4742-bca3-47563a3ee928")
+	)
+	(wire
+		(pts
 			(xy 52.07 177.8) (xy 27.94 177.8)
 		)
 		(stroke
@@ -14472,6 +14490,16 @@
 			(type default)
 		)
 		(uuid "2e31f8f3-68ea-4bd5-b479-61a4dce48b99")
+	)
+	(wire
+		(pts
+			(xy 167.64 415.29) (xy 161.29 415.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e8be3d9-c67c-4f7e-a841-4b932acf7f3e")
 	)
 	(wire
 		(pts
@@ -14985,6 +15013,16 @@
 	)
 	(wire
 		(pts
+			(xy 684.53 323.85) (xy 684.53 327.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a482953-1fc5-47c7-b937-248d76febf48")
+	)
+	(wire
+		(pts
 			(xy 179.07 160.02) (xy 179.07 133.35)
 		)
 		(stroke
@@ -15032,16 +15070,6 @@
 			(type default)
 		)
 		(uuid "4f54b4fe-99a9-467a-8c18-858f45873f8e")
-	)
-	(wire
-		(pts
-			(xy 351.79 511.81) (xy 336.55 511.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50e3bb87-00c0-4982-8484-387d54385270")
 	)
 	(wire
 		(pts
@@ -15112,6 +15140,16 @@
 			(type default)
 		)
 		(uuid "53fbcb6d-92df-48b4-a298-dce08ed0ffb7")
+	)
+	(wire
+		(pts
+			(xy 334.01 511.81) (xy 334.01 506.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54659c79-0537-44da-96f5-57e52855cddd")
 	)
 	(wire
 		(pts
@@ -15405,13 +15443,13 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 511.81) (xy 336.55 501.65)
+			(xy 684.53 327.66) (xy 701.04 327.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "637a5510-d6d2-4405-9074-29dfad8ddd87")
+		(uuid "6355ce1c-2f92-44bd-a714-370719b94242")
 	)
 	(wire
 		(pts
@@ -15435,7 +15473,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 378.46) (xy 93.98 378.46)
+			(xy 55.88 378.46) (xy 97.79 378.46)
 		)
 		(stroke
 			(width 0)
@@ -15575,6 +15613,16 @@
 	)
 	(wire
 		(pts
+			(xy 684.53 336.55) (xy 684.53 340.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f120bb2-38fe-49a2-9d28-9a85377694eb")
+	)
+	(wire
+		(pts
 			(xy 240.03 393.7) (xy 250.19 393.7)
 		)
 		(stroke
@@ -15602,6 +15650,16 @@
 			(type default)
 		)
 		(uuid "70be0b66-3fe5-42fb-89ed-544f8010e243")
+	)
+	(wire
+		(pts
+			(xy 161.29 415.29) (xy 161.29 419.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70de8e75-12ce-4667-a390-3516d5450bff")
 	)
 	(wire
 		(pts
@@ -15772,6 +15830,16 @@
 			(type default)
 		)
 		(uuid "7e2279d3-dc98-4df8-882a-8dc75797374e")
+	)
+	(wire
+		(pts
+			(xy 161.29 426.72) (xy 161.29 427.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7eba79a2-5756-4193-9d01-18223a909f43")
 	)
 	(wire
 		(pts
@@ -16012,6 +16080,16 @@
 			(type default)
 		)
 		(uuid "8dfe071c-53e9-47a6-98fb-ba8d54f8b4b7")
+	)
+	(wire
+		(pts
+			(xy 701.04 335.28) (xy 701.04 337.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8eb0e4e6-96a3-43d2-9ae2-1205546fb457")
 	)
 	(wire
 		(pts
@@ -16445,16 +16523,6 @@
 	)
 	(wire
 		(pts
-			(xy 372.11 532.13) (xy 372.11 537.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab7f4308-5af4-441f-b01b-720dec7bdb8c")
-	)
-	(wire
-		(pts
 			(xy 148.59 342.9) (xy 160.02 342.9)
 		)
 		(stroke
@@ -16582,6 +16650,16 @@
 			(type default)
 		)
 		(uuid "b0ce4f44-1538-481b-8e6b-0760dea7bea5")
+	)
+	(wire
+		(pts
+			(xy 684.53 312.42) (xy 684.53 316.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b125cb9e-a403-4311-b5fa-9013980e3b6a")
 	)
 	(wire
 		(pts
@@ -17495,16 +17573,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 383.54) (xy 97.79 383.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ead36c21-fdc3-4a19-b910-075ef951714a")
-	)
-	(wire
-		(pts
 			(xy 135.89 363.22) (xy 133.35 363.22)
 		)
 		(stroke
@@ -17582,6 +17650,16 @@
 			(type default)
 		)
 		(uuid "ef16c974-8a6a-4be0-92d2-0c45f5c99305")
+	)
+	(wire
+		(pts
+			(xy 142.24 415.29) (xy 147.32 415.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f011c3d6-b3fc-4984-b890-0125721be275")
 	)
 	(wire
 		(pts
@@ -17695,6 +17773,16 @@
 	)
 	(wire
 		(pts
+			(xy 684.53 327.66) (xy 684.53 328.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7c51104-ff30-448d-b2c8-6977ac59ff79")
+	)
+	(wire
+		(pts
 			(xy 361.95 175.26) (xy 364.49 175.26)
 		)
 		(stroke
@@ -17712,6 +17800,16 @@
 			(type default)
 		)
 		(uuid "f8285eb4-c3d1-4148-850b-10a90292e836")
+	)
+	(wire
+		(pts
+			(xy 154.94 415.29) (xy 161.29 415.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f889a281-4878-4fdf-a27e-989ed2d00777")
 	)
 	(wire
 		(pts
@@ -18081,6 +18179,30 @@
 			)
 		)
 	)
+	(global_label "DTRK"
+		(shape input)
+		(at 167.64 415.29 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1c3c009d-6963-4e81-b878-b51301674043")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.4028 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "OP_IN2+"
 		(shape bidirectional)
 		(at 344.17 532.13 180)
@@ -18386,6 +18508,30 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+	)
+	(global_label "DTRK"
+		(shape input)
+		(at 97.79 363.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "435401a0-401e-469d-9e28-f35d62626b87")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 90.0272 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -18807,6 +18953,30 @@
 		(uuid "70663f30-f4d8-4917-b503-6532fa593681")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 24.8944 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "DTRK_CON"
+		(shape input)
+		(at 142.24 415.29 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "71626ef5-4639-4517-869f-fcf6131885aa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 131.5744 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19248,6 +19418,30 @@
 			)
 		)
 	)
+	(global_label "ADC_VDRAIN"
+		(shape input)
+		(at 364.49 532.13 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ac1f3af3-6bd6-4f09-9e65-5017ef188ea0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 378.7239 532.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "Vin"
 		(shape input)
 		(at 350.52 175.26 180)
@@ -19293,6 +19487,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "DTRK_CON"
+		(shape input)
+		(at 334.01 506.73 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ae12d320-99bc-4f64-a0e6-c43491a8a51f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 323.3444 506.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -19412,6 +19630,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "AGND"
+		(shape input)
+		(at 161.29 427.99 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bbf2b05d-db11-46bc-b71c-93266fea90e1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 153.3457 427.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -19579,6 +19821,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "LED1-"
+		(shape input)
+		(at 684.53 312.42 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ce3b4b9b-d569-45ca-9f44-368b1f166e85")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 675.3158 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -20037,6 +20303,30 @@
 			)
 		)
 	)
+	(global_label "ADC_VDRAIN"
+		(shape input)
+		(at 707.39 327.66 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f9e9e8af-c0d1-4cb2-9259-15a7c5b98d97")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 721.6239 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "TRIG_A"
 		(shape input)
 		(at 129.54 223.52 0)
@@ -20108,30 +20398,6 @@
 			)
 		)
 	)
-	(global_label "AGND"
-		(shape input)
-		(at 97.79 363.22 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ffc53602-4f49-444c-bf6c-c67b97b72b37")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 89.8457 363.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x08")
 		(at 121.92 233.68 180)
@@ -20187,17 +20453,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 121.92 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "43650-0815"
 			(at 121.92 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -20305,17 +20560,6 @@
 				)
 			)
 		)
-		(property "MPN" "GRT188R71E105KE13D"
-			(at 153.67 382.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "2fe2cbb6-ca0b-4c84-b078-8e7e205dd7c6")
 		)
@@ -20388,17 +20632,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 247.65 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "EEH-ZA1H680P"
 			(at 247.65 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -20489,17 +20722,6 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 167.64 386.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-07100RL"
 			(at 167.64 386.08 0)
 			(hide yes)
 			(show_name no)
@@ -20745,17 +20967,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0756K2L"
-			(at 81.28 383.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "57fd756c-2a4f-49c8-b70d-3795e4279037")
 		)
@@ -20825,17 +21036,6 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 722.63 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "LTST-C190GKT"
 			(at 722.63 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -20936,17 +21136,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
-			(at 496.57 411.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "4b4de187-c227-4e49-907a-bc72c44f0579")
 		)
@@ -21028,17 +21217,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07182KL"
-			(at 71.12 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "2d5efeb3-642b-4066-91ae-00852e14be0f")
 		)
@@ -21111,17 +21289,6 @@
 			)
 		)
 		(property "Description" "N-Channel 80 V 16A (Ta), 77A (Tc) 3.7W (Ta), 89W (Tc) Surface Mount 5-DFN (5x6) (8-SOFL)"
-			(at 52.07 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "NVMFS6H836NLT1G"
 			(at 52.07 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -21370,17 +21537,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B332KB8NNNC"
-			(at 119.38 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "8d7999ae-6077-4891-b79f-81c82133fedc")
 		)
@@ -21450,17 +21606,6 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 41.91 340.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "ERJ-P06F1692V"
 			(at 41.91 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -21627,17 +21772,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B335KAFNNNE"
-			(at 52.07 378.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "cea29a56-b322-49c2-bcd3-f739a14a4538")
 		)
@@ -21707,17 +21841,6 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 64.77 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0805FR-0745K3L"
 			(at 64.77 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -21888,17 +22011,6 @@
 				)
 			)
 		)
-		(property "MPN" "GMC55X7S156M100NT"
-			(at 212.09 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Manufacturer_Part_Number" "GMC55X7S156M100NT"
 			(at 212.09 163.83 0)
 			(hide yes)
@@ -21990,17 +22102,6 @@
 				)
 			)
 		)
-		(property "MPN" "SRN6045TA-470M"
-			(at 118.11 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Manufacturer_Part_Number" "SRN6045TA-470M"
 			(at 118.11 66.04 0)
 			(hide yes)
@@ -22081,17 +22182,6 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 734.06 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-07680RL"
 			(at 734.06 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -22419,17 +22509,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-073RL"
-			(at 139.7 363.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "fbc62b71-541f-47be-a95c-db605d6e0e80")
 		)
@@ -22499,17 +22578,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 104.14 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B103KB8NNNC"
 			(at 104.14 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -22593,17 +22661,6 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 85.09 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-0710KL"
 			(at 85.09 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -22854,17 +22911,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-07100KL"
-			(at 166.37 257.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "3f8d587b-96d5-49ef-828d-5dab8401b04c")
 		)
@@ -22935,17 +22981,6 @@
 			)
 		)
 		(property "Description" "1A synchronous buck converter with ultra-low IQ, 6V - 100V input, adjustable output voltage, HSOP-8"
-			(at 86.36 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "LM5017MRX/NOPB"
 			(at 86.36 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -23070,17 +23105,6 @@
 				)
 			)
 		)
-		(property "MPN" "865080663020"
-			(at 718.82 486.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Manufacturer_Part_Number" "865080663020"
 			(at 718.82 486.41 0)
 			(hide yes)
@@ -23161,17 +23185,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 784.86 295.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CC1210KKX7R9BB106"
 			(at 784.86 295.91 0)
 			(hide yes)
 			(show_name no)
@@ -23351,17 +23364,6 @@
 				)
 			)
 		)
-		(property "MPN" "CB61F15A-TR1"
-			(at 148.59 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "bf07dc82-a494-4391-9116-91325e6bfc87")
 		)
@@ -23519,17 +23521,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
-			(at 591.82 412.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "6145291d-bd9a-4849-bca2-6c79854508d9")
 		)
@@ -23599,17 +23590,6 @@
 			)
 		)
 		(property "Description" "Current sense shunt 35 mOhm 1% 2512 (>=1W, 7.20A max @ VREF=0.252V)"
-			(at 693.42 285.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "WSL2512R0350FEA"
 			(at 693.42 285.75 0)
 			(hide yes)
 			(show_name no)
@@ -23699,17 +23679,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710RL"
-			(at 163.83 342.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "792f9063-5332-40ad-adfa-947cf27fc669")
 		)
@@ -23781,17 +23750,6 @@
 			)
 		)
 		(property "Description" "Zener diode"
-			(at 176.53 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MMSZ5242BT1G"
 			(at 176.53 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -23893,17 +23851,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-0763K4L"
-			(at 419.1 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "3edae9e2-ab9a-4891-9262-660713ddbddb")
 		)
@@ -23973,17 +23920,6 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 553.72 411.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "NCP18XH103F03RB"
 			(at 553.72 411.48 0)
 			(hide yes)
 			(show_name no)
@@ -24243,17 +24179,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
-			(at 161.29 350.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "0f1fc7aa-a217-40a0-8267-0896dadbe7ec")
 		)
@@ -24405,17 +24330,6 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 201.93 257.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "EMVY101ARA101MLH0S"
 			(at 201.93 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -24677,17 +24591,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-073RL"
-			(at 139.7 350.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "57375df3-71f4-4be7-8ba8-609131efec0a")
 		)
@@ -24767,17 +24670,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-075K62L"
-			(at 73.66 393.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "56a675c8-1900-4ef6-9d2b-94f67491c3b4")
 		)
@@ -24847,17 +24739,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 172.72 363.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "C3216X5R1C476M160AB"
 			(at 172.72 363.22 0)
 			(hide yes)
 			(show_name no)
@@ -24948,17 +24829,6 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 722.63 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "LTST-C190KRKT"
 			(at 722.63 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -25140,17 +25010,6 @@
 				)
 			)
 		)
-		(property "MPN" "865080663020"
-			(at 661.67 486.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Manufacturer_Part_Number" "865080663020"
 			(at 661.67 486.41 0)
 			(hide yes)
@@ -25243,17 +25102,6 @@
 				)
 			)
 		)
-		(property "MPN" "GRT188R71E105KE13D"
-			(at 240.03 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "668691a0-e564-4b3a-87af-5dfb2d8b0bd8")
 		)
@@ -25324,17 +25172,6 @@
 			)
 		)
 		(property "Description" "Dual Operational Amplifiers, SOIC-8/TSSOP-8/VSSOP-8"
-			(at 603.25 317.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TLV9062IDR"
 			(at 603.25 317.5 0)
 			(hide yes)
 			(show_name no)
@@ -25442,17 +25279,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710RL"
-			(at 617.22 317.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "6d2190eb-2cea-4b38-9300-a9aedafb3a8a")
 		)
@@ -25522,17 +25348,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 438.15 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B104KB8NNNC"
 			(at 438.15 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -25614,17 +25429,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 179.07 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GMC55X7S156M100NT"
 			(at 179.07 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -25725,17 +25529,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-07174KL"
-			(at 119.38 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "401b638a-c392-4b3d-808e-57621027833f")
 		)
@@ -25805,17 +25598,6 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 114.3 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "IHLP5050FDER100M01"
 			(at 114.3 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -25897,17 +25679,6 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 139.7 355.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-073RL"
 			(at 139.7 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -26154,17 +25925,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710RL"
-			(at 163.83 331.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "9a0b6c76-4691-4a46-852d-82b6a191ea93")
 		)
@@ -26317,17 +26077,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 220.98 257.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL32B475KCVZW6E"
 			(at 220.98 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -26576,17 +26325,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072K7L"
-			(at 52.07 360.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "ff6da3c7-bbeb-46d6-9765-8f5fa608fbf4")
 		)
@@ -26822,17 +26560,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0773K2L"
-			(at 52.07 372.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "ae2c12d9-a3ee-4b12-86dd-5d0b9bf06b1c")
 		)
@@ -27004,6 +26731,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 701.04 337.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "73531117-b099-411a-82be-6ebfd176b1eb")
+		(property "Reference" "#PWR088"
+			(at 701.04 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 701.04 342.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 701.04 337.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 701.04 337.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 701.04 337.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc05097e-ebae-49a8-ab12-e921155bf418")
+		)
+		(instances
+			(project "buck"
+				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
+					(reference "#PWR088")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_FET:Q_PMOS_GDS")
 		(at 166.37 241.3 90)
 		(unit 1)
@@ -27057,17 +26862,6 @@
 			)
 		)
 		(property "Description" "P-MOSFET transistor, gate/drain/source"
-			(at 166.37 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SQD40P10-40L_GE3"
 			(at 166.37 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -27330,17 +27124,6 @@
 				)
 			)
 		)
-		(property "MPN" "TLV9062IDR"
-			(at 552.45 298.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "5"
 			(uuid "d2a90341-a659-4578-ae54-ab169368dc3f")
 		)
@@ -27517,17 +27300,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-0715KL"
-			(at 734.06 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "34c59573-48c0-423e-99ca-0ee1ff34ec48")
 		)
@@ -27677,17 +27449,6 @@
 			)
 		)
 		(property "Description" "N-Channel 80 V 16A (Ta), 77A (Tc) 3.7W (Ta), 89W (Tc) Surface Mount 5-DFN (5x6) (8-SOFL)"
-			(at 699.77 292.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "NVMFS6H836NLT1G"
 			(at 699.77 292.1 0)
 			(hide yes)
 			(show_name no)
@@ -27860,17 +27621,6 @@
 				)
 			)
 		)
-		(property "MPN" "GCM21BR72A104KA37L"
-			(at 81.28 342.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Manufacturer_Part_Number" "GCM21BR72A104KA37L"
 			(at 81.28 342.9 0)
 			(hide yes)
@@ -27892,6 +27642,96 @@
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
 					(reference "C_VIN_HF1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 701.04 331.47 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "82ae3bf5-9dbb-47a3-ba50-1d919230636c")
+		(property "Reference" "C_VD1"
+			(at 697.23 336.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1nF"
+			(at 705.866 332.232 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 700.0748 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 701.04 331.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 701.04 331.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CC1210KKX7R9BB106"
+			(at 701.04 331.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5b12babd-762e-446a-9641-d811264ec12f")
+		)
+		(pin "2"
+			(uuid "291cfb1c-5a13-48f7-9d50-bdff088aa31c")
+		)
+		(instances
+			(project "buck"
+				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
+					(reference "C_VD1")
 					(unit 1)
 				)
 			)
@@ -27954,17 +27794,6 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 680.72 486.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "865080663020"
 			(at 680.72 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -28318,6 +28147,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 161.29 422.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8b7b6ca9-7aab-420b-a7e9-f4587ee3a3b7")
+		(property "Reference" "R_DTRK_PD1"
+			(at 163.83 421.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1588)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 163.83 424.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 159.512 422.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 422.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 161.29 422.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e925bfa1-98ed-4ffc-93f6-a405feb9d266")
+		)
+		(pin "1"
+			(uuid "853159dd-be74-4b5c-aaaf-ec546748ec2a")
+		)
+		(instances
+			(project "buck"
+				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
+					(reference "R_DTRK_PD1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 739.14 486.41 0)
 		(unit 1)
@@ -28374,17 +28286,6 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 739.14 486.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "865080663020"
 			(at 739.14 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -28566,17 +28467,6 @@
 				)
 			)
 		)
-		(property "MPN" "865080663020"
-			(at 699.77 486.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Manufacturer_Part_Number" "865080663020"
 			(at 699.77 486.41 0)
 			(hide yes)
@@ -28669,17 +28559,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-073RL"
-			(at 139.7 368.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "89e614b3-47a8-4e73-9d99-1d75c9d5e5e5")
 		)
@@ -28750,17 +28629,6 @@
 			)
 		)
 		(property "Description" "Dual Operational Amplifiers, SOIC-8/TSSOP-8/VSSOP-8"
-			(at 603.25 280.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TLV9062IDR"
 			(at 603.25 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -28858,17 +28726,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 58.42 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "C1206C225K5RACTU"
 			(at 58.42 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -29039,17 +28896,6 @@
 			)
 		)
 		(property "Description" "N-Channel 80 V 16A (Ta), 77A (Tc) 3.7W (Ta), 89W (Tc) Surface Mount 5-DFN (5x6) (8-SOFL)"
-			(at 128.27 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "NVMFS6H836NLT1G"
 			(at 128.27 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -29382,17 +29228,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B475KCVZW6E"
-			(at 256.54 257.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "f1a3503c-f53f-42cd-838c-3dbb0fe0769a")
 		)
@@ -29472,17 +29307,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07124KL"
-			(at 52.07 365.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "e0dcef62-59c7-47e4-a60b-cb2d2d00be35")
 		)
@@ -29552,17 +29376,6 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 255.27 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CSR1206FK25L0"
 			(at 255.27 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -29734,17 +29547,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
-			(at 58.42 346.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "e4c7b3dc-a26a-4f25-b409-18822c0ee577")
 		)
@@ -29892,17 +29694,6 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 370.84 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-075K1L"
 			(at 370.84 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -30070,17 +29861,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-075K1L"
-			(at 430.53 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "38137ea5-f6be-4622-9e4a-b6529c3e8fdc")
 		)
@@ -30150,17 +29930,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 377.19 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B104KB8NNNC"
 			(at 377.19 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -30243,17 +30012,6 @@
 			)
 		)
 		(property "Description" "Switching Controllers 78V wide-VIN bidirec tional 4-switch buc"
-			(at 97.79 340.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "LM517701DCPR"
 			(at 97.79 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -30515,17 +30273,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-0797K6L"
-			(at 358.14 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "07615f04-9840-4b1e-81da-4523390e6369")
 		)
@@ -30536,6 +30283,88 @@
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
 					(reference "R_VIN_T1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 684.53 320.04 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a8beb119-d4d8-488b-91b1-7a45454f957f")
+		(property "Reference" "R_VD_T1"
+			(at 687.07 318.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100k"
+			(at 687.07 321.3099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 686.308 320.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 684.53 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 684.53 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d109a346-320b-4c15-85c3-976288f2f96c")
+		)
+		(pin "2"
+			(uuid "09654d5a-f7e6-4663-89f5-e4fd9205b75a")
+		)
+		(instances
+			(project "buck"
+				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
+					(reference "R_VD_T1")
 					(unit 1)
 				)
 			)
@@ -30595,17 +30424,6 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 617.22 280.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-0710RL"
 			(at 617.22 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -30774,17 +30592,6 @@
 				)
 			)
 		)
-		(property "MPN" "C1206C225K5RACTU"
-			(at 58.42 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Manufacturer_Part_Number" "C1206C225K5RACTU"
 			(at 58.42 53.34 0)
 			(hide yes)
@@ -30806,6 +30613,86 @@
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
 					(reference "CIN2_5V1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 151.13 415.29 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ad314e0c-dea7-49d9-ba7d-455666945146")
+		(property "Reference" "R_DTRK1"
+			(at 151.13 408.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 151.13 411.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 151.13 417.068 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 151.13 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c23f1a54-cad8-4bc2-aaf5-61b8fcc857b5")
+		)
+		(pin "2"
+			(uuid "796d0e60-fd95-4070-8da7-aed9a209b884")
+		)
+		(instances
+			(project "buck"
+				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
+					(reference "R_DTRK1")
 					(unit 1)
 				)
 			)
@@ -30865,17 +30752,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 67.31 383.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "C1608X5R1V155K080AC"
 			(at 67.31 383.54 0)
 			(hide yes)
 			(show_name no)
@@ -31044,17 +30920,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 565.15 294.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B104KB8NNNC"
 			(at 565.15 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -31304,17 +31169,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072K67L"
-			(at 48.26 346.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "a00668c7-cafe-4bc0-b38e-29de5de5cf3d")
 		)
@@ -31394,17 +31248,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-07158KL"
-			(at 52.07 388.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "a271b2d2-204e-4b08-a66c-a58b58884197")
 		)
@@ -31474,17 +31317,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 598.17 420.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B104KB8NNNC"
 			(at 598.17 420.37 0)
 			(hide yes)
 			(show_name no)
@@ -31576,17 +31408,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0743K2L"
-			(at 85.09 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "c1100494-ccca-4d6a-b0e5-7b3e6ae66032")
 		)
@@ -31656,17 +31477,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 135.89 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL31A226KOCLFNC"
 			(at 135.89 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -31767,17 +31577,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0757K6L"
-			(at 119.38 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "be148816-fa1c-4736-a046-250f8f7c9da5")
 		)
@@ -31850,17 +31649,6 @@
 			)
 		)
 		(property "Description" "N-Channel 80 V 16A (Ta), 77A (Tc) 3.7W (Ta), 89W (Tc) Surface Mount 5-DFN (5x6) (8-SOFL)"
-			(at 52.07 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "NVMFS6H836NLT1G"
 			(at 52.07 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -32024,17 +31812,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 195.58 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GMC55X7S156M100NT"
 			(at 195.58 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -32372,17 +32149,6 @@
 				)
 			)
 		)
-		(property "MPN" "GRT188R71E105KE13D"
-			(at 217.17 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "8049eae9-d522-40f9-8978-76be4d8fe2a9")
 		)
@@ -32532,17 +32298,6 @@
 			)
 		)
 		(property "Description" "Conector inter-placas 2x10 (Potencia <-> Controlo)"
-			(at 356.87 519.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "61302021121"
 			(at 356.87 519.43 0)
 			(hide yes)
 			(show_name no)
@@ -32760,17 +32515,6 @@
 			)
 		)
 		(property "Description" "ESD Suppressors / TVS Diodes 1.5kW 60V 5% Uni-Directional"
-			(at 185.42 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SMCJ60A"
 			(at 185.42 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -32999,17 +32743,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
-			(at 104.14 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "4f6f3158-2953-48a3-be11-81162700a928")
 		)
@@ -33079,17 +32812,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 135.89 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL31A226KOCLFNC"
 			(at 135.89 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -33206,6 +32928,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 684.53 332.74 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "db3fafde-1b9c-4860-8e64-2c0018223575")
+		(property "Reference" "R_VD_B1"
+			(at 687.07 331.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 687.07 334.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 686.308 332.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 684.53 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 684.53 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "361a29e3-cd8e-4ef9-9063-0692c1d8b9ec")
+		)
+		(pin "2"
+			(uuid "7b2d97c3-956e-43b1-9265-324e8c0341cd")
+		)
+		(instances
+			(project "buck"
+				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
+					(reference "R_VD_B1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x06")
 		(at 792.48 353.06 0)
 		(unit 1)
@@ -33262,17 +33066,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 792.48 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "43650-0615"
 			(at 792.48 353.06 0)
 			(hide yes)
 			(show_name no)
@@ -33443,17 +33236,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 161.29 370.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B104KB8NNNC"
 			(at 161.29 370.84 0)
 			(hide yes)
 			(show_name no)
@@ -33701,17 +33483,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-077K68L"
-			(at 49.53 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "6cf845e1-1125-4980-b2ad-8aad1a871c17")
 		)
@@ -33860,17 +33631,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 68.58 353.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B103KB8NNNC"
 			(at 68.58 353.06 0)
 			(hide yes)
 			(show_name no)
@@ -34038,17 +33798,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0782K5L"
-			(at 111.76 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "44ba462d-0310-4372-b5d1-d3551169aa51")
 		)
@@ -34144,84 +33893,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 336.55 501.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ebcf04b6-d33b-4288-8772-6ee97dba932f")
-		(property "Reference" "#PWR902"
-			(at 336.55 501.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 336.55 497.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 336.55 501.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 336.55 501.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 336.55 501.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2c0fd177-3505-4a2a-9857-9e7954e8b724")
-		)
-		(instances
-			(project "buck"
-				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "#PWR902")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 148.59 336.55 180)
 		(unit 1)
@@ -34277,17 +33948,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 148.59 336.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM1885C1H181JA01D"
 			(at 148.59 336.55 0)
 			(hide yes)
 			(show_name no)
@@ -34370,17 +34030,6 @@
 			)
 		)
 		(property "Description" "N-Channel 80 V 16A (Ta), 77A (Tc) 3.7W (Ta), 89W (Tc) Surface Mount 5-DFN (5x6) (8-SOFL)"
-			(at 128.27 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "NVMFS6H836NLT1G"
 			(at 128.27 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -34630,17 +34279,6 @@
 				)
 			)
 		)
-		(property "MPN" "CRE2512-FZ-R004E-2"
-			(at 93.98 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "d04668cf-9dce-48a1-810a-e3fe54353602")
 		)
@@ -34710,17 +34348,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 553.72 417.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B104KB8NNNC"
 			(at 553.72 417.83 0)
 			(hide yes)
 			(show_name no)
@@ -34813,17 +34440,6 @@
 				)
 			)
 		)
-		(property "MPN" "EEH-ZA1H680P"
-			(at 229.87 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Manufacturer_Part_Number" "EEH-ZA1H680P"
 			(at 229.87 163.83 0)
 			(hide yes)
@@ -34845,6 +34461,84 @@
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
 					(reference "Cout1_1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 684.53 340.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f45d589e-577e-44ab-8024-918b8ca37202")
+		(property "Reference" "#PWR087"
+			(at 684.53 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 684.53 345.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 684.53 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 684.53 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 684.53 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c42882c-25bf-4633-83ee-8e7f8db69f18")
+		)
+		(instances
+			(project "buck"
+				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -34983,17 +34677,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 88.9 340.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B104KB8NNNC"
 			(at 88.9 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -35320,17 +35003,6 @@
 				)
 			)
 		)
-		(property "MPN" "GRT188R71E105KE13D"
-			(at 96.52 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Manufacturer_Part_Number" "GRT188R71E105KE13D"
 			(at 96.52 92.71 0)
 			(hide yes)
@@ -35423,17 +35095,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
-			(at 85.09 365.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "60afb9c3-a113-4094-8c09-84d66d21be05")
 		)
@@ -35503,17 +35164,6 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 167.64 378.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-07100RL"
 			(at 167.64 378.46 0)
 			(hide yes)
 			(show_name no)
@@ -35606,17 +35256,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL32B475KCVZW6E"
-			(at 238.76 257.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "7ab47396-034e-4f34-9c01-c1cf3f18c550")
 		)
@@ -35627,84 +35266,6 @@
 			(project "buck"
 				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
 					(reference "Cin2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 372.11 537.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fdca18d8-16b0-4873-9399-d876a6cc6cb8")
-		(property "Reference" "#PWR906"
-			(at 372.11 537.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 372.11 541.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 372.11 537.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 372.11 537.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 372.11 537.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "55e84eaf-be49-4779-b68f-95b13cec66fd")
-		)
-		(instances
-			(project "buck"
-				(path "/4d3c6c1e-410f-4719-96a7-c043418a9d5d"
-					(reference "#PWR906")
 					(unit 1)
 				)
 			)
@@ -35767,17 +35328,6 @@
 			)
 		)
 		(property "Description" "500mA Low Dropout Voltage Regulator, Fixed Output 3.3V, SOT-23-5"
-			(at 228.6 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TLV70233DBVR"
 			(at 228.6 64.77 0)
 			(hide yes)
 			(show_name no)
