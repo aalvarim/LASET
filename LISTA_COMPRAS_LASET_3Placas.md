@@ -1,11 +1,11 @@
 # Lista de Compras Definitiva (BOM) — Projeto LASET (3 Placas • 7,20 A • XHP70.3)
 
 > **100% sincronizada com os 3 esquemáticos e PCBs finais (KiCad 10, `0` erros DRC, `0` erros de paridade):**
-> - **Placa 1 — Potência** (`85 × 45 mm`, 4L, **`2 oz`**): **`101` componentes reais** (+ 4 DNP + 20 cobre/furos)
-> - **Placa 2 — Controlo** (`85 × 45 mm`, 2L, **`1 oz`**): **`52` componentes reais** (+ 7 cobre/furos)
-> - **Placa 3 — LEDs** (`Ø32 mm`, 2L, **`2 oz`**): **`11` componentes reais** (+ 2 furos M2)
-> - **Total consolidado nas 3 PCBs:** **`164` componentes reais** agrupados em **`84` linhas únicas de MPN** (todos os `MPN` já gravados dentro dos esquemáticos e PCBs!).
-> - **Ficheiros para importar na Mouser / DigiKey / Excel:** [`BOM_LASET_3Placas.csv`](BOM_LASET_3Placas.csv) e [`BOM_LASET_3Placas.xlsx`](BOM_LASET_3Placas.xlsx) (6 folhas).
+> - **Placa 1 — Potência** (`85 × 45 mm`, 4L, **`2 oz`**): **`108` componentes reais** (+ 4 DNP + 20 cobre/furos) — inclui `DTRK`, `ADC_VDRAIN` e compensação da malha de `Q3` (`R_G_Q31 = 100 Ω`, `R_F1 = 1 kΩ`, `C_F1 = 470 pF`)
+> - **Placa 2 — Controlo** (`85 × 45 mm`, 2L, **`1 oz`**): **`52` componentes reais** (+ 7 cobre/furos) — inclui `R_VSET_B1 = 11 kΩ`, `DTRK (PA15)` e `ADC_VDRAIN (PB1)`
+> - **Placa 3 — LEDs** (`Ø32 mm`, 2L, **`2 oz`**): **`11` componentes reais** (+ 2 furos M2) — 6 vias térmicas em `D1_3`
+> - **Total consolidado nas 3 PCBs:** **`171` componentes reais** agrupados em **`87` linhas únicas de MPN**.
+> - **Ficheiros para importar na Mouser / DigiKey / Excel:** [`BOM_LASET_3Placas.csv`](BOM_LASET_3Placas.csv), [`BOM_Upload_DigiKey_Mouser.csv`](BOM_Upload_DigiKey_Mouser.csv) e [`Lista_Componentes_LASET_Modelo.csv`](Lista_Componentes_LASET_Modelo.csv).
 
 ## Alertas Críticos Antes de Encomendar
 1. **NÃO usar o carrinho antigo da Mouser de 2 dez (`My Shopping Basket - Mouser Portugal.pdf`):** continha peças de protótipos antigos (`TPS54160`, `LPS5030`, condensadores `THT` `EEU-FR1H102`/`UVZ2A101`, `R_S1 = 50 mΩ` e `XFLC20`) que **não encaixam ou não correspondem** às 3 placas finais.
@@ -71,7 +71,7 @@
 | 33 | Controlo | **2** | 4 | LED_ACT1, LED_FLASH1 | LED Amarelo | 0603 | Lite-On | `LTST-C190YKT` | — | Indicadores atividade e flash |
 | 34 | Controlo | **1** | 3 | LED_HB1 | LED Azul | 0603 | Lite-On | `LTST-C190TBKT` | — | Indicador heartbeat do MCU |
 
-## Condensadores (18 linhas / 63 unid.)
+## Condensadores (20 linhas / 65 unid.)
 
 | # | Placa(s) | Qtd | Sug. Folga | Referência(s) | Valor | Encapsulamento | Fabricante | MPN (Principal) | Alternativa | Notas |
 |---:|---|---:|---:|---|---|---|---|---|---|---|
@@ -83,58 +83,61 @@
 | 40 | Potência+Controlo | **3** | 7 | C_BST5V1, C_VSET1, Cimon1 | 10 nF / 50V X7R | 0603 | Samsung Electro-Mechanics | `CL10B103KB8NNNC` | `GRM188R71H103KA01D` | Unifica 10n (bootstrap LM5017) e 10nF |
 | 41 | Potência+LEDS | **2** | 4 | C_LED1, C_OUT_CH1 | 10 uF / 50V X7R | 1210 | Yageo | `CC1210KKX7R9BB106` | — | Desacoplamento local do canal LED (BANK+) |
 | 42 | Potência | **1** | 3 | C_RIP1 | 3.3 nF / 50V X7R | 0603 | Samsung Electro-Mechanics | `CL10B332KB8NNNC` | — | Injecao de ripple LM5017 |
-| 43 | Potência | **1** | 3 | C_VCC1 | 47 uF / 16V X5R | 1206 | TDK | `C3216X5R1C476M160AB` | `KGM31HR51C476MU` | Desacoplamento VCC do LM51770 |
-| 44 | Potência | **1** | 3 | C_VIN_HF1 | 100 nF / 100V X7R | 0805 | Murata | `GCM21BR72A104KA37L` | — | Desacoplamento HF entrada 60V (100V obrigatorio) |
-| 45 | Controlo | **2** | 4 | C_XTAL1, C_XTAL2 | 18 pF / 50V C0G/NP0 5% | 0603 | Samsung Electro-Mechanics | `CL10C180JB8NNNC` | `GRM1885C1H180JA01D` | Condensadores de carga do cristal 24 MHz |
-| 46 | Potência | **1** | 1 | Cbulk1 | 100 uF / 100V Eletrolitico SMD | D16 x 16.5mm SMD (B.Cu) | Chemi-Con | `EMVY101ARA101MLH0S` | `EEE-FK2A101AM` | Bulk entrada 60V - face traseira B.Cu |
-| 47 | Potência | **1** | 3 | Ccomp1 | 1.5 uF / 35V X5R | 0603 | TDK | `C1608X5R1V155K080AC` | — | Compensacao de malha do LM51770 |
-| 48 | Potência | **1** | 3 | Cdiff1 | 180 pF / 50V C0G/NP0 | 0603 | Murata | `GRM1885C1H181JA01D` | — | Filtro diferencial CSA/CSB do LM51770 |
-| 49 | Potência | **3** | 7 | Cin1, Cin2, Cin3 | 4.7 uF / 100V X7R | 1210 | Samsung Electro-Mechanics | `CL32B475KCVZW6E` | `CL32B475KBUYNNE` | Entrada 60V obrigatorio 100V |
-| 50 | Potência | **2** | 2 | Cout1_1, Cout1_2 | 68 uF / 50V Hibrido SMD | D8 x 10.5mm SMD | Panasonic | `EEH-ZA1H680P` | — | Saida Buck-Boost polimero hibrido baixa ESR |
-| 51 | Potência | **3** | 3 | Cout2_1, Cout2_2, Cout2_3 | 15 uF / 100V X7S | 2220 | Cal-Chip Electronics | `GMC55X7S156M100NT` | `C5750X7S2A156M250KB` | Ceramicos saida alta corrente Buck-Boost |
-| 52 | Potência | **1** | 3 | Css1 | 3.3 uF / 25V X7R | 0805 | Samsung Electro-Mechanics | `CL21B335KAFNNNE` | `GRM21BR71E335KA73L` | Soft-start do LM51770 |
+| 43 | Potência | **1** | 4 | C_VD1 | 1 nF / 50V X7R 10% | 0603 | Samsung Electro-Mechanics | `CL10B102KB8NNNC` | `GRM188R71H102KA01D` | Filtro RC divisor ADC_VDRAIN (dreno Q3_1) |
+| 44 | Potência | **1** | 3 | C_VCC1 | 47 uF / 16V X5R | 1206 | TDK | `C3216X5R1C476M160AB` | `KGM31HR51C476MU` | Desacoplamento VCC do LM51770 |
+| 45 | Potência | **1** | 3 | C_VIN_HF1 | 100 nF / 100V X7R | 0805 | Murata | `GCM21BR72A104KA37L` | — | Desacoplamento HF entrada 60V (100V obrigatorio) |
+| 46 | Controlo | **2** | 4 | C_XTAL1, C_XTAL2 | 18 pF / 50V C0G/NP0 5% | 0603 | Samsung Electro-Mechanics | `CL10C180JB8NNNC` | `GRM1885C1H180JA01D` | Condensadores de carga do cristal 24 MHz |
+| 47 | Potência | **1** | 1 | Cbulk1 | 100 uF / 100V Eletrolitico SMD | D16 x 16.5mm SMD (B.Cu) | Chemi-Con | `EMVY101ARA101MLH0S` | `EEE-FK2A101AM` | Bulk entrada 60V - face traseira B.Cu |
+| 48 | Potência | **1** | 3 | Ccomp1 | 1.5 uF / 35V X5R | 0603 | TDK | `C1608X5R1V155K080AC` | — | Compensacao de malha do LM51770 |
+| 49 | Potência | **1** | 3 | Cdiff1 | 180 pF / 50V C0G/NP0 | 0603 | Murata | `GRM1885C1H181JA01D` | — | Filtro diferencial CSA/CSB do LM51770 |
+| 50 | Potência | **1** | 4 | C_F1 | 470 pF / 50V C0G/NP0 5% | 0603 | Samsung Electro-Mechanics | `CL10C471JB8NNNC` | `GRM1885C1H471JA01D` | Compensacao malha corrente Q3 (U_OP1A) |
+| 51 | Potência | **3** | 7 | Cin1, Cin2, Cin3 | 4.7 uF / 100V X7R | 1210 | Samsung Electro-Mechanics | `CL32B475KCVZW6E` | `CL32B475KBUYNNE` | Entrada 60V obrigatorio 100V |
+| 52 | Potência | **2** | 2 | Cout1_1, Cout1_2 | 68 uF / 50V Hibrido SMD | D8 x 10.5mm SMD | Panasonic | `EEH-ZA1H680P` | — | Saida Buck-Boost polimero hibrido baixa ESR |
+| 53 | Potência | **3** | 3 | Cout2_1, Cout2_2, Cout2_3 | 15 uF / 100V X7S | 2220 | Cal-Chip Electronics | `GMC55X7S156M100NT` | `C5750X7S2A156M250KB` | Ceramicos saida alta corrente Buck-Boost |
+| 54 | Potência | **1** | 3 | Css1 | 3.3 uF / 25V X7R | 0805 | Samsung Electro-Mechanics | `CL21B335KAFNNNE` | `GRM21BR71E335KA73L` | Soft-start do LM51770 |
 
 ## Resistências 0805 (11 linhas / 14 unid.)
 
 | # | Placa(s) | Qtd | Sug. Folga | Referência(s) | Valor | Encapsulamento | Fabricante | MPN (Principal) | Alternativa | Notas |
 |---:|---|---:|---:|---|---|---|---|---|---|---|
-| 53 | Potência | **1** | 4 | RUV1_5V1 | 45.3 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-0745K3L` | — | Divisor UVLO superior da fonte +5V |
-| 54 | Potência+LEDS | **2** | 5 | R_BANK1, R_LED2 | 15 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-0715KL` | — | Limitador LED_BANK1 em BANK+ (~29V) |
-| 55 | Controlo | **3** | 6 | R_CAN1, R_RS485, R_TRIG1 | 120 Ohm 1% 0.125W | 0805 | Yageo | `RC0805FR-07120RL` | — | Terminacao diferencial CAN, RS-485 e Trigger |
-| 56 | LEDS | **1** | 4 | R_CH1 | 10 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-0710KL` | — | Limitador LED D_CH1 (aviso flash) na placa LEDs |
-| 57 | Potência | **1** | 4 | R_FBT1 | 158 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-07158KL` | — | Feedback superior Buck-Boost (define 29.1V) |
-| 58 | Potência | **1** | 4 | R_FBT_5V1 | 174 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-07174KL` | — | Feedback superior fonte auxiliar +5V |
-| 59 | Potência | **1** | 4 | R_REV1 | 100 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-07100KL` | — | Polarizacao gate do MOSFET Q_REV1 (60V) |
-| 60 | Potência | **1** | 4 | R_UV1 | 16.9 kOhm 1% 0.5W Anti-Surge | 0805 | Panasonic | `ERJ-P06F1692V` | `ERJ-P6WF1692V` | OBRIGATORIO >=0.25W (dissipa 0.16W a 60V; NAO usar 0.125W) |
-| 61 | Potência | **1** | 4 | R_VBK_B1 | 5.1 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-075K1L` | — | Divisor ADC tensao banco (baixo) |
-| 62 | Potência | **1** | 4 | R_VBK_T1 | 63.4 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-0763K4L` | — | Divisor ADC tensao banco (topo) |
-| 63 | Potência | **1** | 4 | R_VIN_T1 | 97.6 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-0797K6L` | — | Divisor ADC tensao entrada 60V (topo) |
+| 55 | Potência | **1** | 4 | RUV1_5V1 | 45.3 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-0745K3L` | — | Divisor UVLO superior da fonte +5V |
+| 56 | Potência+LEDS | **2** | 5 | R_BANK1, R_LED2 | 15 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-0715KL` | — | Limitador LED_BANK1 em BANK+ (~29V) |
+| 57 | Controlo | **3** | 6 | R_CAN1, R_RS485, R_TRIG1 | 120 Ohm 1% 0.125W | 0805 | Yageo | `RC0805FR-07120RL` | — | Terminacao diferencial CAN, RS-485 e Trigger |
+| 58 | LEDS | **1** | 4 | R_CH1 | 10 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-0710KL` | — | Limitador LED D_CH1 (aviso flash) na placa LEDs |
+| 59 | Potência | **1** | 4 | R_FBT1 | 158 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-07158KL` | — | Feedback superior Buck-Boost (define 29.1V) |
+| 60 | Potência | **1** | 4 | R_FBT_5V1 | 174 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-07174KL` | — | Feedback superior fonte auxiliar +5V |
+| 61 | Potência | **1** | 4 | R_REV1 | 100 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-07100KL` | — | Polarizacao gate do MOSFET Q_REV1 (60V) |
+| 62 | Potência | **1** | 4 | R_UV1 | 16.9 kOhm 1% 0.5W Anti-Surge | 0805 | Panasonic | `ERJ-P06F1692V` | `ERJ-P6WF1692V` | OBRIGATORIO >=0.25W (dissipa 0.16W a 60V; NAO usar 0.125W) |
+| 63 | Potência | **1** | 4 | R_VBK_B1 | 5.1 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-075K1L` | — | Divisor ADC tensao banco (baixo) |
+| 64 | Potência | **1** | 4 | R_VBK_T1 | 63.4 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-0763K4L` | — | Divisor ADC tensao banco (topo) |
+| 65 | Potência | **1** | 4 | R_VIN_T1 | 97.6 kOhm 1% 0.125W | 0805 | Yageo | `RC0805FR-0797K6L` | — | Divisor ADC tensao entrada 60V (topo) |
 
-## Resistências 0603 (21 linhas / 39 unid.)
+## Resistências 0603 (22 linhas / 44 unid.)
 
 | # | Placa(s) | Qtd | Sug. Folga | Referência(s) | Valor | Encapsulamento | Fabricante | MPN (Principal) | Alternativa | Notas |
 |---:|---|---:|---:|---|---|---|---|---|---|---|
-| 64 | Potência | **1** | 4 | RON_5V1 | 182 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-07182KL` | — | Tempo ON da fonte +5V (LM5017, ~305 kHz) |
-| 65 | Potência | **1** | 4 | RUV2_5V1 | 7.68 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-077K68L` | — | Divisor UVLO inferior fonte +5V |
-| 66 | Potência | **2** | 5 | R_100_N1, R_100_P1 | 100 Ohm 1% 0.1W | 0603 | Yageo | `RC0603FR-07100RL` | — | Filtro Kelvin ISNSP/ISNSN |
-| 67 | Potência | **4** | 9 | R_10CSA1, R_10CSB1, R_G_Q31, R_G_Q32 | 10 Ohm 1% 0.1W | 0603 | Yageo | `RC0603FR-0710RL` | — | Filtro Kelvin CSA/CSB e gate Q3_1 |
-| 68 | Potência | **4** | 9 | R_3ohm1, R_3ohm2, R_3ohm3, R_3ohm4 | 3 Ohm 1% 0.1W | 0603 | Yageo | `RC0603FR-073RL` | — | Resistencias de gate M1-M4 |
-| 69 | Potência | **1** | 4 | R_FBB1 | 5.62 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-075K62L` | — | Feedback inferior Buck-Boost |
-| 70 | Potência | **1** | 4 | R_FBB_5V1 | 57.6 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-0757K6L` | — | Feedback inferior fonte +5V (LM5017) |
-| 71 | Potência+Controlo | **4** | 9 | R_LED1, R_LED4, R_LED5, R_LED6 | 680 Ohm 1% 0.1W | 0603 | Yageo | `RC0603FR-07680RL` | — | Limitadores de corrente LEDs de estado 3.3V |
-| 72 | Controlo | **1** | 4 | R_LED3 | 1 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-071KL` | — | Limitador LED_3V3 |
-| 73 | Potência+Controlo | **8** | 13 | R_NTC_LED_PU1, R_NTC_PU1, R_PP1, R_TRIG_RO1, R_VSET_B1, R_boot0, Rnflt1, Rsync1 | 10 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-0710KL` | — | Pull-ups/pull-downs, NTCs e divisor VSET (unifica 10k e 10K) |
-| 74 | Controlo | **2** | 5 | R_PD1, R_PD2 | 100 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-07100KL` | — | Pull-downs seguros |
-| 75 | Controlo | **1** | 4 | R_PULSE1 | 15 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-0715KL` | — | Temporizacao hardware limitador pulso 1 ms |
-| 76 | Potência | **1** | 4 | R_RIP5V1 | 82.5 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-0782K5L` | — | Resistencia injecao ripple LM5017 |
-| 77 | Potência | **1** | 4 | R_Rt1 | 73.2 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-0773K2L` | — | Frequencia de comutacao LM51770 |
-| 78 | Potência | **1** | 4 | R_UV2 | 2.67 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-072K67L` | — | Divisor UVLO inferior LM51770 |
-| 79 | Potência | **1** | 4 | R_VIN_B1 | 5.1 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-075K1L` | — | Divisor ADC tensao entrada (baixo) |
-| 80 | Controlo | **1** | 4 | R_VSET_T1 | 121 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-07121KL` | — | Divisor referencia corrente LED (topo) |
-| 81 | Potência | **1** | 4 | Rcfg1 | 2.7 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-072K7L` | — | Configuracao modo LM51770 |
-| 82 | Potência | **1** | 4 | Rcomp1 | 56.2 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-0756K2L` | — | Compensacao malha LM51770 |
-| 83 | Potência | **1** | 4 | Rimon1 | 43.2 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-0743K2L` | — | Monitorizacao corrente IMON do LM51770 |
-| 84 | Potência | **1** | 4 | Rslope1 | 124 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-07124KL` | — | Compensacao de rampa (SLOPE) LM51770 |
+| 66 | Potência | **1** | 4 | RON_5V1 | 182 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-07182KL` | — | Tempo ON da fonte +5V (LM5017, ~305 kHz) |
+| 67 | Potência | **1** | 4 | RUV2_5V1 | 7.68 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-077K68L` | — | Divisor UVLO inferior fonte +5V |
+| 68 | Potência | **4** | 10 | R_100_N1, R_100_P1, R_DTRK1, R_G_Q31 | 100 Ohm 1% 0.1W | 0603 | Yageo | `RC0603FR-07100RL` | — | Filtro Kelvin ISNSP/ISNSN, serie DTRK e R_iso gate Q3_1 |
+| 69 | Potência | **3** | 8 | R_10CSA1, R_10CSB1, R_G_Q32 | 10 Ohm 1% 0.1W | 0603 | Yageo | `RC0603FR-0710RL` | — | Filtro Kelvin CSA/CSB e gate Q3_2 (R_G_Q31 passou para 100 Ohm) |
+| 70 | Potência | **4** | 9 | R_3ohm1, R_3ohm2, R_3ohm3, R_3ohm4 | 3 Ohm 1% 0.1W | 0603 | Yageo | `RC0603FR-073RL` | — | Resistencias de gate M1-M4 |
+| 71 | Potência | **1** | 4 | R_FBB1 | 5.62 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-075K62L` | — | Feedback inferior Buck-Boost |
+| 72 | Potência | **1** | 4 | R_FBB_5V1 | 57.6 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-0757K6L` | — | Feedback inferior fonte +5V (LM5017) |
+| 73 | Potência+Controlo | **4** | 9 | R_LED1, R_LED4, R_LED5, R_LED6 | 680 Ohm 1% 0.1W | 0603 | Yageo | `RC0603FR-07680RL` | — | Limitadores de corrente LEDs de estado 3.3V |
+| 74 | Potência+Controlo | **2** | 6 | R_F1, R_LED3 | 1 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-071KL` | — | Compensacao malha corrente Q3 (R_F1) e limitador LED_3V3 |
+| 75 | Potência+Controlo | **8** | 15 | R_NTC_LED_PU1, R_NTC_PU1, R_PP1, R_TRIG_RO1, R_VD_B1, R_boot0, Rnflt1, Rsync1 | 10 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-0710KL` | — | Pull-ups/pull-downs, NTCs e divisor inferior ADC_VDRAIN |
+| 76 | Controlo | **1** | 4 | R_VSET_B1 | 11 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-0711KL` | `ERJ-3EKF1102V` | Divisor inferior VSET (121k/11k -> 0.252V @ V_DAC=3.02V, 7.20A) |
+| 77 | Potência+Controlo | **4** | 10 | R_DTRK_PD1, R_PD1, R_PD2, R_VD_T1 | 100 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-07100KL` | — | Pull-downs seguros (incl. DTRK) e divisor superior ADC_VDRAIN |
+| 78 | Controlo | **1** | 4 | R_PULSE1 | 15 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-0715KL` | — | Temporizacao hardware limitador pulso 1 ms |
+| 79 | Potência | **1** | 4 | R_RIP5V1 | 82.5 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-0782K5L` | — | Resistencia injecao ripple LM5017 |
+| 80 | Potência | **1** | 4 | R_Rt1 | 73.2 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-0773K2L` | — | Frequencia de comutacao LM51770 |
+| 81 | Potência | **1** | 4 | R_UV2 | 2.67 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-072K67L` | — | Divisor UVLO inferior LM51770 |
+| 82 | Potência | **1** | 4 | R_VIN_B1 | 5.1 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-075K1L` | — | Divisor ADC tensao entrada (baixo) |
+| 83 | Controlo | **1** | 4 | R_VSET_T1 | 121 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-07121KL` | — | Divisor referencia corrente LED (topo) |
+| 84 | Potência | **1** | 4 | Rcfg1 | 2.7 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-072K7L` | — | Configuracao modo LM51770 |
+| 85 | Potência | **1** | 4 | Rcomp1 | 56.2 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-0756K2L` | — | Compensacao malha LM51770 |
+| 86 | Potência | **1** | 4 | Rimon1 | 43.2 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-0743K2L` | — | Monitorizacao corrente IMON do LM51770 |
+| 87 | Potência | **1** | 4 | Rslope1 | 124 kOhm 1% 0.1W | 0603 | Yageo | `RC0603FR-07124KL` | — | Compensacao de rampa (SLOPE) LM51770 |
 
 ## Cabos, Conectores Externos, Mecânica e Térmica
 

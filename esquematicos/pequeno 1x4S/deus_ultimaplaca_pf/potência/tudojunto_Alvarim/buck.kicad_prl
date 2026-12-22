@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 2,
+    "active_layer": 6,
     "active_layer_preset": "",
     "auto_track_width": false,
     "hidden_netclasses": [],
@@ -41,7 +41,6 @@
       "bitmaps",
       "pads",
       "zones",
-      "drc_exclusions",
       "locked_item_shadows",
       "conflict_shadows",
       "shapes",

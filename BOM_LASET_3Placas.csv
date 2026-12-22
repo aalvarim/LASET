@@ -41,45 +41,48 @@ Item,Placas,Qtd_1x,Qtd_Sugerida_Folga,Referencias,Categoria,Valor,Encapsulamento
 40,Potência + Controlo,3,7,"C_BST5V1, C_VSET1, Cimon1",Condensadores,10 nF / 50V X7R,0603,Samsung Electro-Mechanics,CL10B103KB8NNNC,GRM188R71H103KA01D,DigiKey / Mouser / Farnell,Unifica 10n (bootstrap LM5017) e 10nF
 41,Potência + LEDS,2,4,"C_LED1, C_OUT_CH1",Condensadores,10 uF / 50V X7R,1210,Yageo,CC1210KKX7R9BB106,,DigiKey / Mouser / Farnell,Desacoplamento local do canal LED (BANK+)
 42,Potência,1,3,C_RIP1,Condensadores,3.3 nF / 50V X7R,0603,Samsung Electro-Mechanics,CL10B332KB8NNNC,,DigiKey / Mouser / Farnell,Injecao de ripple LM5017
-43,Potência,1,3,C_VCC1,Condensadores,47 uF / 16V X5R,1206,TDK,C3216X5R1C476M160AB,KGM31HR51C476MU,DigiKey / Mouser / Farnell,Desacoplamento VCC do LM51770
-44,Potência,1,3,C_VIN_HF1,Condensadores,100 nF / 100V X7R,0805,Murata,GCM21BR72A104KA37L,,DigiKey / Mouser / Farnell,Desacoplamento HF entrada 60V (100V obrigatorio)
-45,Controlo,2,4,"C_XTAL1, C_XTAL2",Condensadores,18 pF / 50V C0G/NP0 5%,0603,Samsung Electro-Mechanics,CL10C180JB8NNNC,GRM1885C1H180JA01D,DigiKey / Mouser / Farnell,Condensadores de carga do cristal 24 MHz
-46,Potência,1,1,Cbulk1,Condensadores,100 uF / 100V Eletrolitico SMD,D16 x 16.5mm SMD (B.Cu),Chemi-Con,EMVY101ARA101MLH0S,EEE-FK2A101AM,DigiKey / Mouser,Bulk entrada 60V - face traseira B.Cu
-47,Potência,1,3,Ccomp1,Condensadores,1.5 uF / 35V X5R,0603,TDK,C1608X5R1V155K080AC,,DigiKey / Mouser / Farnell,Compensacao de malha do LM51770
-48,Potência,1,3,Cdiff1,Condensadores,180 pF / 50V C0G/NP0,0603,Murata,GRM1885C1H181JA01D,,DigiKey / Mouser / Farnell,Filtro diferencial CSA/CSB do LM51770
-49,Potência,3,7,"Cin1, Cin2, Cin3",Condensadores,4.7 uF / 100V X7R,1210,Samsung Electro-Mechanics,CL32B475KCVZW6E,CL32B475KBUYNNE,DigiKey / Mouser,Entrada 60V obrigatorio 100V
-50,Potência,2,2,"Cout1_1, Cout1_2",Condensadores,68 uF / 50V Hibrido SMD,D8 x 10.5mm SMD,Panasonic,EEH-ZA1H680P,,DigiKey / Mouser / Farnell,Saida Buck-Boost polimero hibrido baixa ESR
-51,Potência,3,3,"Cout2_1, Cout2_2, Cout2_3",Condensadores,15 uF / 100V X7S,2220,Cal-Chip Electronics,GMC55X7S156M100NT,C5750X7S2A156M250KB,DigiKey / Mouser,Ceramicos saida alta corrente Buck-Boost
-52,Potência,1,3,Css1,Condensadores,3.3 uF / 25V X7R,0805,Samsung Electro-Mechanics,CL21B335KAFNNNE,GRM21BR71E335KA73L,DigiKey / Mouser,Soft-start do LM51770
-53,Potência,1,4,RUV1_5V1,Resistências 0805,45.3 kOhm 1% 0.125W,0805,Yageo,RC0805FR-0745K3L,,DigiKey / Mouser / Farnell,Divisor UVLO superior da fonte +5V
-54,Potência + LEDS,2,5,"R_BANK1, R_LED2",Resistências 0805,15 kOhm 1% 0.125W,0805,Yageo,RC0805FR-0715KL,,DigiKey / Mouser / Farnell,Limitador LED_BANK1 em BANK+ (~29V)
-55,Controlo,3,6,"R_CAN1, R_RS485, R_TRIG1",Resistências 0805,120 Ohm 1% 0.125W,0805,Yageo,RC0805FR-07120RL,,DigiKey / Mouser / Farnell,"Terminacao diferencial CAN, RS-485 e Trigger"
-56,LEDS,1,4,R_CH1,Resistências 0805,10 kOhm 1% 0.125W,0805,Yageo,RC0805FR-0710KL,,Mouser / DigiKey / Farnell,Limitador LED D_CH1 (aviso flash) na placa LEDs
-57,Potência,1,4,R_FBT1,Resistências 0805,158 kOhm 1% 0.125W,0805,Yageo,RC0805FR-07158KL,,DigiKey / Mouser / Farnell,Feedback superior Buck-Boost (define 29.1V)
-58,Potência,1,4,R_FBT_5V1,Resistências 0805,174 kOhm 1% 0.125W,0805,Yageo,RC0805FR-07174KL,,DigiKey / Mouser / Farnell,Feedback superior fonte auxiliar +5V
-59,Potência,1,4,R_REV1,Resistências 0805,100 kOhm 1% 0.125W,0805,Yageo,RC0805FR-07100KL,,DigiKey / Mouser / Farnell,Polarizacao gate do MOSFET Q_REV1 (60V)
-60,Potência,1,4,R_UV1,Resistências 0805,16.9 kOhm 1% 0.5W Anti-Surge,0805,Panasonic,ERJ-P06F1692V,ERJ-P6WF1692V,DigiKey / Mouser / Farnell,OBRIGATORIO >=0.25W (dissipa 0.16W a 60V; NAO usar 0.125W)
-61,Potência,1,4,R_VBK_B1,Resistências 0805,5.1 kOhm 1% 0.125W,0805,Yageo,RC0805FR-075K1L,,DigiKey / Mouser / Farnell,Divisor ADC tensao banco (baixo)
-62,Potência,1,4,R_VBK_T1,Resistências 0805,63.4 kOhm 1% 0.125W,0805,Yageo,RC0805FR-0763K4L,,DigiKey / Mouser / Farnell,Divisor ADC tensao banco (topo)
-63,Potência,1,4,R_VIN_T1,Resistências 0805,97.6 kOhm 1% 0.125W,0805,Yageo,RC0805FR-0797K6L,,DigiKey / Mouser / Farnell,Divisor ADC tensao entrada 60V (topo)
-64,Potência,1,4,RON_5V1,Resistências 0603,182 kOhm 1% 0.1W,0603,Yageo,RC0603FR-07182KL,,DigiKey / Mouser / Farnell,"Tempo ON da fonte +5V (LM5017, ~305 kHz)"
-65,Potência,1,4,RUV2_5V1,Resistências 0603,7.68 kOhm 1% 0.1W,0603,Yageo,RC0603FR-077K68L,,DigiKey / Mouser / Farnell,Divisor UVLO inferior fonte +5V
-66,Potência,2,5,"R_100_N1, R_100_P1",Resistências 0603,100 Ohm 1% 0.1W,0603,Yageo,RC0603FR-07100RL,,DigiKey / Mouser / Farnell,Filtro Kelvin ISNSP/ISNSN
-67,Potência,4,9,"R_10CSA1, R_10CSB1, R_G_Q31, R_G_Q32",Resistências 0603,10 Ohm 1% 0.1W,0603,Yageo,RC0603FR-0710RL,,DigiKey / Mouser / Farnell,Filtro Kelvin CSA/CSB e gate Q3_1
-68,Potência,4,9,"R_3ohm1, R_3ohm2, R_3ohm3, R_3ohm4",Resistências 0603,3 Ohm 1% 0.1W,0603,Yageo,RC0603FR-073RL,,DigiKey / Mouser / Farnell,Resistencias de gate M1-M4
-69,Potência,1,4,R_FBB1,Resistências 0603,5.62 kOhm 1% 0.1W,0603,Yageo,RC0603FR-075K62L,,DigiKey / Mouser / Farnell,Feedback inferior Buck-Boost
-70,Potência,1,4,R_FBB_5V1,Resistências 0603,57.6 kOhm 1% 0.1W,0603,Yageo,RC0603FR-0757K6L,,DigiKey / Mouser / Farnell,Feedback inferior fonte +5V (LM5017)
-71,Potência + Controlo,4,9,"R_LED1, R_LED4, R_LED5, R_LED6",Resistências 0603,680 Ohm 1% 0.1W,0603,Yageo,RC0603FR-07680RL,,DigiKey / Mouser / Farnell,Limitadores de corrente LEDs de estado 3.3V
-72,Controlo,1,4,R_LED3,Resistências 0603,1 kOhm 1% 0.1W,0603,Yageo,RC0603FR-071KL,,DigiKey / Mouser / Farnell,Limitador LED_3V3
-73,Potência + Controlo,8,13,"R_NTC_LED_PU1, R_NTC_PU1, R_PP1, R_TRIG_RO1, R_VSET_B1, R_boot0, Rnflt1, Rsync1",Resistências 0603,10 kOhm 1% 0.1W,0603,Yageo,RC0603FR-0710KL,,DigiKey / Mouser / Farnell,"Pull-ups/pull-downs, NTCs e divisor VSET (unifica 10k e 10K)"
-74,Controlo,2,5,"R_PD1, R_PD2",Resistências 0603,100 kOhm 1% 0.1W,0603,Yageo,RC0603FR-07100KL,,DigiKey / Mouser / Farnell,Pull-downs seguros
-75,Controlo,1,4,R_PULSE1,Resistências 0603,15 kOhm 1% 0.1W,0603,Yageo,RC0603FR-0715KL,,DigiKey / Mouser / Farnell,Temporizacao hardware limitador pulso 1 ms
-76,Potência,1,4,R_RIP5V1,Resistências 0603,82.5 kOhm 1% 0.1W,0603,Yageo,RC0603FR-0782K5L,,DigiKey / Mouser / Farnell,Resistencia injecao ripple LM5017
-77,Potência,1,4,R_Rt1,Resistências 0603,73.2 kOhm 1% 0.1W,0603,Yageo,RC0603FR-0773K2L,,DigiKey / Mouser / Farnell,Frequencia de comutacao LM51770
-78,Potência,1,4,R_UV2,Resistências 0603,2.67 kOhm 1% 0.1W,0603,Yageo,RC0603FR-072K67L,,DigiKey / Mouser / Farnell,Divisor UVLO inferior LM51770
-79,Potência,1,4,R_VIN_B1,Resistências 0603,5.1 kOhm 1% 0.1W,0603,Yageo,RC0603FR-075K1L,,DigiKey / Mouser / Farnell,Divisor ADC tensao entrada (baixo)
-80,Controlo,1,4,R_VSET_T1,Resistências 0603,121 kOhm 1% 0.1W,0603,Yageo,RC0603FR-07121KL,,DigiKey / Mouser / Farnell,Divisor referencia corrente LED (topo)
-81,Potência,1,4,Rcfg1,Resistências 0603,2.7 kOhm 1% 0.1W,0603,Yageo,RC0603FR-072K7L,,DigiKey / Mouser / Farnell,Configuracao modo LM51770
-82,Potência,1,4,Rcomp1,Resistências 0603,56.2 kOhm 1% 0.1W,0603,Yageo,RC0603FR-0756K2L,,DigiKey / Mouser / Farnell,Compensacao malha LM51770
-83,Potência,1,4,Rimon1,Resistências 0603,43.2 kOhm 1% 0.1W,0603,Yageo,RC0603FR-0743K2L,,DigiKey / Mouser / Farnell,Monitorizacao corrente IMON do LM51770
-84,Potência,1,4,Rslope1,Resistências 0603,124 kOhm 1% 0.1W,0603,Yageo,RC0603FR-07124KL,,DigiKey / Mouser / Farnell,Compensacao de rampa (SLOPE) LM51770
+43,Potência,1,4,C_VD1,Condensadores,1 nF / 50V X7R 10%,0603,Samsung Electro-Mechanics,CL10B102KB8NNNC,GRM188R71H102KA01D,DigiKey / Mouser / Farnell,Filtro RC divisor ADC_VDRAIN (dreno Q3_1)
+44,Potência,1,3,C_VCC1,Condensadores,47 uF / 16V X5R,1206,TDK,C3216X5R1C476M160AB,KGM31HR51C476MU,DigiKey / Mouser / Farnell,Desacoplamento VCC do LM51770
+45,Potência,1,3,C_VIN_HF1,Condensadores,100 nF / 100V X7R,0805,Murata,GCM21BR72A104KA37L,,DigiKey / Mouser / Farnell,Desacoplamento HF entrada 60V (100V obrigatorio)
+46,Controlo,2,4,"C_XTAL1, C_XTAL2",Condensadores,18 pF / 50V C0G/NP0 5%,0603,Samsung Electro-Mechanics,CL10C180JB8NNNC,GRM1885C1H180JA01D,DigiKey / Mouser / Farnell,Condensadores de carga do cristal 24 MHz
+47,Potência,1,1,Cbulk1,Condensadores,100 uF / 100V Eletrolitico SMD,D16 x 16.5mm SMD (B.Cu),Chemi-Con,EMVY101ARA101MLH0S,EEE-FK2A101AM,DigiKey / Mouser,Bulk entrada 60V - face traseira B.Cu
+48,Potência,1,3,Ccomp1,Condensadores,1.5 uF / 35V X5R,0603,TDK,C1608X5R1V155K080AC,,DigiKey / Mouser / Farnell,Compensacao de malha do LM51770
+49,Potência,1,3,Cdiff1,Condensadores,180 pF / 50V C0G/NP0,0603,Murata,GRM1885C1H181JA01D,,DigiKey / Mouser / Farnell,Filtro diferencial CSA/CSB do LM51770
+50,Potência,1,4,C_F1,Condensadores,470 pF / 50V C0G/NP0 5%,0603,Samsung Electro-Mechanics,CL10C471JB8NNNC,GRM1885C1H471JA01D,DigiKey / Mouser / Farnell,Compensacao malha corrente Q3 (entre saida e entrada - de U_OP1A)
+51,Potência,3,7,"Cin1, Cin2, Cin3",Condensadores,4.7 uF / 100V X7R,1210,Samsung Electro-Mechanics,CL32B475KCVZW6E,CL32B475KBUYNNE,DigiKey / Mouser,Entrada 60V obrigatorio 100V
+52,Potência,2,2,"Cout1_1, Cout1_2",Condensadores,68 uF / 50V Hibrido SMD,D8 x 10.5mm SMD,Panasonic,EEH-ZA1H680P,,DigiKey / Mouser / Farnell,Saida Buck-Boost polimero hibrido baixa ESR
+53,Potência,3,3,"Cout2_1, Cout2_2, Cout2_3",Condensadores,15 uF / 100V X7S,2220,Cal-Chip Electronics,GMC55X7S156M100NT,C5750X7S2A156M250KB,DigiKey / Mouser,Ceramicos saida alta corrente Buck-Boost
+54,Potência,1,3,Css1,Condensadores,3.3 uF / 25V X7R,0805,Samsung Electro-Mechanics,CL21B335KAFNNNE,GRM21BR71E335KA73L,DigiKey / Mouser,Soft-start do LM51770
+55,Potência,1,4,RUV1_5V1,Resistências 0805,45.3 kOhm 1% 0.125W,0805,Yageo,RC0805FR-0745K3L,,DigiKey / Mouser / Farnell,Divisor UVLO superior da fonte +5V
+56,Potência + LEDS,2,5,"R_BANK1, R_LED2",Resistências 0805,15 kOhm 1% 0.125W,0805,Yageo,RC0805FR-0715KL,,DigiKey / Mouser / Farnell,Limitador LED_BANK1 em BANK+ (~29V)
+57,Controlo,3,6,"R_CAN1, R_RS485, R_TRIG1",Resistências 0805,120 Ohm 1% 0.125W,0805,Yageo,RC0805FR-07120RL,,DigiKey / Mouser / Farnell,"Terminacao diferencial CAN, RS-485 e Trigger"
+58,LEDS,1,4,R_CH1,Resistências 0805,10 kOhm 1% 0.125W,0805,Yageo,RC0805FR-0710KL,,Mouser / DigiKey / Farnell,Limitador LED D_CH1 (aviso flash) na placa LEDs
+59,Potência,1,4,R_FBT1,Resistências 0805,158 kOhm 1% 0.125W,0805,Yageo,RC0805FR-07158KL,,DigiKey / Mouser / Farnell,Feedback superior Buck-Boost (define 29.1V)
+60,Potência,1,4,R_FBT_5V1,Resistências 0805,174 kOhm 1% 0.125W,0805,Yageo,RC0805FR-07174KL,,DigiKey / Mouser / Farnell,Feedback superior fonte auxiliar +5V
+61,Potência,1,4,R_REV1,Resistências 0805,100 kOhm 1% 0.125W,0805,Yageo,RC0805FR-07100KL,,DigiKey / Mouser / Farnell,Polarizacao gate do MOSFET Q_REV1 (60V)
+62,Potência,1,4,R_UV1,Resistências 0805,16.9 kOhm 1% 0.5W Anti-Surge,0805,Panasonic,ERJ-P06F1692V,ERJ-P6WF1692V,DigiKey / Mouser / Farnell,OBRIGATORIO >=0.25W (dissipa 0.16W a 60V; NAO usar 0.125W)
+63,Potência,1,4,R_VBK_B1,Resistências 0805,5.1 kOhm 1% 0.125W,0805,Yageo,RC0805FR-075K1L,,DigiKey / Mouser / Farnell,Divisor ADC tensao banco (baixo)
+64,Potência,1,4,R_VBK_T1,Resistências 0805,63.4 kOhm 1% 0.125W,0805,Yageo,RC0805FR-0763K4L,,DigiKey / Mouser / Farnell,Divisor ADC tensao banco (topo)
+65,Potência,1,4,R_VIN_T1,Resistências 0805,97.6 kOhm 1% 0.125W,0805,Yageo,RC0805FR-0797K6L,,DigiKey / Mouser / Farnell,Divisor ADC tensao entrada 60V (topo)
+66,Potência,1,4,RON_5V1,Resistências 0603,182 kOhm 1% 0.1W,0603,Yageo,RC0603FR-07182KL,,DigiKey / Mouser / Farnell,"Tempo ON da fonte +5V (LM5017, ~305 kHz)"
+67,Potência,1,4,RUV2_5V1,Resistências 0603,7.68 kOhm 1% 0.1W,0603,Yageo,RC0603FR-077K68L,,DigiKey / Mouser / Farnell,Divisor UVLO inferior fonte +5V
+68,Potência,4,10,"R_100_N1, R_100_P1, R_DTRK1, R_G_Q31",Resistências 0603,100 Ohm 1% 0.1W,0603,Yageo,RC0603FR-07100RL,,DigiKey / Mouser / Farnell,"Filtro Kelvin ISNSP/ISNSN, serie DTRK e R_iso gate Q3_1 (compensacao)"
+69,Potência,3,8,"R_10CSA1, R_10CSB1, R_G_Q32",Resistências 0603,10 Ohm 1% 0.1W,0603,Yageo,RC0603FR-0710RL,,DigiKey / Mouser / Farnell,Filtro Kelvin CSA/CSB e gate Q3_2 (R_G_Q31 passou para 100 Ohm)
+70,Potência,4,9,"R_3ohm1, R_3ohm2, R_3ohm3, R_3ohm4",Resistências 0603,3 Ohm 1% 0.1W,0603,Yageo,RC0603FR-073RL,,DigiKey / Mouser / Farnell,Resistencias de gate M1-M4
+71,Potência,1,4,R_FBB1,Resistências 0603,5.62 kOhm 1% 0.1W,0603,Yageo,RC0603FR-075K62L,,DigiKey / Mouser / Farnell,Feedback inferior Buck-Boost
+72,Potência,1,4,R_FBB_5V1,Resistências 0603,57.6 kOhm 1% 0.1W,0603,Yageo,RC0603FR-0757K6L,,DigiKey / Mouser / Farnell,Feedback inferior fonte +5V (LM5017)
+73,Potência + Controlo,4,9,"R_LED1, R_LED4, R_LED5, R_LED6",Resistências 0603,680 Ohm 1% 0.1W,0603,Yageo,RC0603FR-07680RL,,DigiKey / Mouser / Farnell,Limitadores de corrente LEDs de estado 3.3V
+74,Potência + Controlo,2,6,"R_F1, R_LED3",Resistências 0603,1 kOhm 1% 0.1W,0603,Yageo,RC0603FR-071KL,,DigiKey / Mouser / Farnell,Compensacao malha corrente Q3 (R_F1) e limitador LED_3V3
+75,Potência + Controlo,8,15,"R_NTC_LED_PU1, R_NTC_PU1, R_PP1, R_TRIG_RO1, R_VD_B1, R_boot0, Rnflt1, Rsync1",Resistências 0603,10 kOhm 1% 0.1W,0603,Yageo,RC0603FR-0710KL,,DigiKey / Mouser / Farnell,"Pull-ups/pull-downs, NTCs e divisor inferior ADC_VDRAIN (R_VSET_B1 passou para 11k)"
+76,Controlo,1,4,R_VSET_B1,Resistências 0603,11 kOhm 1% 0.1W,0603,Yageo,RC0603FR-0711KL,ERJ-3EKF1102V,DigiKey / Mouser / Farnell,"Divisor inferior VSET (121k/11k -> 0.252V @ V_DAC=3.02V, 7.20A)"
+77,Potência + Controlo,4,10,"R_DTRK_PD1, R_PD1, R_PD2, R_VD_T1",Resistências 0603,100 kOhm 1% 0.1W,0603,Yageo,RC0603FR-07100KL,,DigiKey / Mouser / Farnell,Pull-downs seguros (incl. DTRK) e divisor superior ADC_VDRAIN
+78,Controlo,1,4,R_PULSE1,Resistências 0603,15 kOhm 1% 0.1W,0603,Yageo,RC0603FR-0715KL,,DigiKey / Mouser / Farnell,Temporizacao hardware limitador pulso 1 ms
+79,Potência,1,4,R_RIP5V1,Resistências 0603,82.5 kOhm 1% 0.1W,0603,Yageo,RC0603FR-0782K5L,,DigiKey / Mouser / Farnell,Resistencia injecao ripple LM5017
+80,Potência,1,4,R_Rt1,Resistências 0603,73.2 kOhm 1% 0.1W,0603,Yageo,RC0603FR-0773K2L,,DigiKey / Mouser / Farnell,Frequencia de comutacao LM51770
+81,Potência,1,4,R_UV2,Resistências 0603,2.67 kOhm 1% 0.1W,0603,Yageo,RC0603FR-072K67L,,DigiKey / Mouser / Farnell,Divisor UVLO inferior LM51770
+82,Potência,1,4,R_VIN_B1,Resistências 0603,5.1 kOhm 1% 0.1W,0603,Yageo,RC0603FR-075K1L,,DigiKey / Mouser / Farnell,Divisor ADC tensao entrada (baixo)
+83,Controlo,1,4,R_VSET_T1,Resistências 0603,121 kOhm 1% 0.1W,0603,Yageo,RC0603FR-07121KL,,DigiKey / Mouser / Farnell,Divisor referencia corrente LED (topo)
+84,Potência,1,4,Rcfg1,Resistências 0603,2.7 kOhm 1% 0.1W,0603,Yageo,RC0603FR-072K7L,,DigiKey / Mouser / Farnell,Configuracao modo LM51770
+85,Potência,1,4,Rcomp1,Resistências 0603,56.2 kOhm 1% 0.1W,0603,Yageo,RC0603FR-0756K2L,,DigiKey / Mouser / Farnell,Compensacao malha LM51770
+86,Potência,1,4,Rimon1,Resistências 0603,43.2 kOhm 1% 0.1W,0603,Yageo,RC0603FR-0743K2L,,DigiKey / Mouser / Farnell,Monitorizacao corrente IMON do LM51770
+87,Potência,1,4,Rslope1,Resistências 0603,124 kOhm 1% 0.1W,0603,Yageo,RC0603FR-07124KL,,DigiKey / Mouser / Farnell,Compensacao de rampa (SLOPE) LM51770

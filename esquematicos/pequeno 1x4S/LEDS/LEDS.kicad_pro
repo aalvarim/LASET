@@ -707,7 +707,7 @@
         "uuid": "9439c78a-5f24-4d69-a268-907d4284b438"
       }
     ],
-    "used_designators": "J_LED_IN1,D4_1-4,TH_LED1,D3_1-4,D1_1-4,C_LED1-4,D2_1-4,#PWR1-2,#FLG1-2",
+    "used_designators": "#FLG1-2,#PWR1-2,C_LED1-4,D1_1-4,D2_1-4,D3_1-4,D4_1-4,J_LED_IN1,TH_LED1",
     "variants": []
   },
   "sheets": [
